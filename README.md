@@ -1,6 +1,8 @@
-# Papo Potiguar — paczka startowa
+# Papo Potiguar
 
 Apka do nauki portugalskiego brazylijskiego z Natal: fiszki „jak Tinder”, Tryb Auto bez rąk, lekcje-dialogi, lektor z Nordeste (ElevenLabs).
+
+**Apka:** https://appoptify.github.io/papo-potiguar/ (na iPhonie: Safari → Udostępnij → „Do ekranu początkowego”). Diagnostyka dźwięku i mikrofonu: `#/test`.
 
 **Start w chmurze (polecane):** `CHMURA.md` — praca z przeglądarki/telefonu na claude.ai/code.
 **Start lokalnie na Macu:** `bash setup.sh` (szczegóły: `KROK-PO-KROKU.md`).
@@ -21,3 +23,7 @@ Apka do nauki portugalskiego brazylijskiego z Natal: fiszki „jak Tinder”, Tr
 | `docs/SLOWNICTWO-BRIEF.md` | Jak powstaje 1000 słówek i lekcje. |
 | `TRYB-AUTO-Z-CLAUDE.md` | Przepytywanie głosowe w aucie w projekcie „Portugalski”. |
 | `.env.example` | Szablon kluczy (setup.sh tworzy `.env` sam). |
+| `docs/DECYZJE.md` | Decyzje podjęte w trakcie budowy. |
+| `docs/RAPORT-NOCNY.md` | Raport z nocnej budowy + checklista testów na iPhonie. |
+| `data/words/` | Źródło 1000 słówek (partie po 100) → `public/data/words.json`. |
+| `src/` | Kod apki (Vite + TypeScript). |
