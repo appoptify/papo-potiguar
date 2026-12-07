@@ -36,11 +36,17 @@ Osobista apka webowa (PWA) do nauki portugalskiego brazylijskiego (Natal / Norde
 - Nie uruchamiaj serwera dev w nieskończoność — w chmurze Radek i tak testuje na adresie GitHub Pages.
 - Jeśli coś wymaga kliknięcia w ustawieniach GitHuba/ElevenLabs/claude.ai — napisz Radkowi dokładnie gdzie i co kliknąć, krok po kroku.
 
-## Polecenia (do uzupełnienia, gdy powstaną)
+## Polecenia
 - `npm run dev` — serwer lokalny (dostępny też z iPhone'a w tej samej sieci: `--host`)
-- `npm run build` — build
-- `npm run validate` — walidacja `words.json` i `lessons.json`
-- `node scripts/generate-audio.mjs --dry-run | --sample 10 | (pełne)`
+- `npm run build` — build (tsc + vite; generuje też `dist/sw.js`)
+- `npm run validate` — składa `public/data/words.json` z `data/words/batch-XX.txt` i waliduje słówka + lekcje (`validate:partial` dopuszcza < 1000)
+- `npm test` — testy vitest (ocena 70%, FSRS, kolejka fiszek, planer Trybu Auto, kopia zapasowa) — tylko lokalnie
+- `node scripts/smoke.mjs <trasy…> --out <katalog>` — lokalny test dymny w Playwright (zrzuty + błędy konsoli, limit 90 s)
+- `node scripts/generate-audio.mjs --dry-run | --sample 10 | --all --confirm`
+
+## Struktura
+- Treść: `data/words/batch-XX.txt` (źródło słówek, format w `scripts/build-words.mjs`) → `public/data/words.json`; `public/data/lessons.json`; `public/data/challenges.json` (wyzwanie mówienia).
+- Kod: `src/lib/*` (logika: SRS, ocena, mowa, magazyn, kopia), `src/views/*` (ekrany), `src/sw-template.js` (service worker).
 
 ## Sposób pracy
 - Pracuj fazami z `PROMPT-START.md`. Po każdej fazie: krótkie podsumowanie po polsku + co Radek ma sprawdzić (najlepiej na iPhonie, z linkiem).
