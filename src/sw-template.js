@@ -48,11 +48,11 @@ self.addEventListener('fetch', (e) => {
           if (res.ok) { const copy = res.clone(); caches.open(APP_CACHE).then((c) => c.put(req.mode === 'navigate' ? './' : req, copy)); }
           return res;
         })
-        .catch(async () => (await caches.match(req.mode === 'navigate' ? './' : req, { ignoreSearch: true })) || caches.match('./'))
+        .catch(async () => (await caches.match(req.mode === 'navigate' ? './' : req, { ignoreSearch: true, ignoreVary: true })) || caches.match('./'))
     );
     return;
   }
 
   // Reszta (pliki z hashem, ikony): najpierw cache.
-  e.respondWith(caches.match(req).then((hit) => hit || fetch(req)));
+  e.respondWith(caches.match(req, { ignoreVary: true }).then((hit) => hit || fetch(req)));
 });

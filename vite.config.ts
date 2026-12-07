@@ -22,10 +22,10 @@ function serviceWorker(): Plugin {
         }
       };
       walk(outDir);
-      const hash = crypto.createHash('sha1');
+      const tpl = fs.readFileSync(path.resolve('src/sw-template.js'), 'utf8');
+      const hash = crypto.createHash('sha1').update(tpl);
       for (const f of files.sort()) hash.update(f).update(fs.readFileSync(path.join(outDir, f)));
       const version = hash.digest('hex').slice(0, 10);
-      const tpl = fs.readFileSync(path.resolve('src/sw-template.js'), 'utf8');
       const out = tpl
         .replace('__VERSION__', version)
         .replace('__PRECACHE__', JSON.stringify(['./', ...files.filter((f) => f !== 'index.html')]));
