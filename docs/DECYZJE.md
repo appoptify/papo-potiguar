@@ -15,3 +15,42 @@ Decyzje, które nie wynikały wprost ze SPEC. Każdą można zmienić — napisz
 
 ## Wdrożenie
 10. **Deploy padał** (`deploy-pages@v4` nie widział artefaktu z `upload-pages-artifact@v3`). Zaktualizowałem tylko wersje akcji Pages (`configure-pages@v6`, `upload-pages-artifact@v5`, `deploy-pages@v5`) — bezpieczniki workflow bez zmian.
+
+## Faza 1 — słownictwo
+11. **Źródło słówek w plikach tekstowych** `data/words/batch-XX.txt` (16 pól rozdzielonych `|`), skrypt `scripts/build-words.mjs` składa z nich `public/data/words.json` (dokładnie wg schematu SPEC 3.1). `id`, `audio`, `ex_audio` są generowane z `rank`; formy z pól `pt/pl/en` trafiają automatycznie do `accept_*`.
+12. **Kolejność 1000 haseł**: najpierw ustaliłem listę haseł (`data/words/master.txt`): ~700 ogólnych w kolejności frekwencji mowy potocznej + ~300 regionalnych (Nordeste/Natal) wplecionych przeplotem — w rangach 1–150 co 10. pozycja, potem ~co 3. (wg briefu). Czasowniki w formie używanej w rozmowie (quero, vou, tô…), bez bezokoliczników, które dublowałyby formy.
+13. **Partie 2–10 pisali równolegle pomocnicy** (podagenci) wg briefu i wzorca partii 1 (którą napisałem sam); całość przeszła `npm run validate`.
+14. **„s” przed „p/k”** zapisane jako „s” (np. *espera* → „es-PE-ra”, *desculpa* → „des-KUŁ-pa”), „sz/ż” tylko przed t/d — tak jak w briefie. Do weryfikacji ze znajomymi z Natal (w RN bywa też „sz” przed innymi spółgłoskami).
+15. **„ô, mulher!”** zamiast „mulher!” (rank 227) — żeby nie dublowało hasła „mulher”.
+16. Hasła z niepewnym lokalnym znaczeniem/wymową mają w `note` dopisek „(do weryfikacji ze znajomymi z Natal)” — lista w raporcie nocnym.
+17. Kilka haseł oznaczonych jako `nordeste` jest raczej ogólnobrazylijskich (rolê, bater um papo, pegar um bronze) — zostawione, bo pasują do życia w Natal; łatwo zmienić w `data/words/master.txt` + partii.
+
+## Faza 2 — fiszki i postępy
+18. **Nowe słówko w fiszkach**: najpierw karta „✨ Nowe słówko” (poznaj: PT + wymowa + lektor + zdanie), wraca jako pytanie po ~30 s, a dalej wg kroków nauki FSRS (1 min, 10 min) w tej samej sesji.
+19. **Dwie karty na słówko** (PL→PT i PT→PL), osobny stan FSRS (`ts-fsrs` 5.x). „Opanowane” = interwał ≥ 21 dni w obu kierunkach.
+20. **Swipe w lewo przed obróceniem** = „nie wiedziałem”: karta się obraca i pokazuje odpowiedź, ocena „Again” już zapisana, dalej przyciskiem/swipe.
+21. **Dane**: IndexedDB (`cards` + `kv`), `navigator.storage.persist()`. Historia dni służy tylko do planu (co 5. dzień powtórka), nigdzie nie jest pokazywana jako seria.
+22. **Przypomnienie o kopii**: baner na Starcie, gdy od ostatniej kopii (albo od pierwszego użycia) minęło > 7 dni i są jakieś postępy. Eksport przez arkusz udostępniania iOS (→ Zachowaj w Plikach), na Macu zwykłe pobranie pliku.
+
+## Faza 3 — Tryb Auto
+23. **Realny test mikrofonu na starcie sesji** („Powiedz: bora”), gdy wynik dla danego trybu (Safari / ekran główny) nie jest jeszcze znany. Błąd usługi → automatycznie **tryb słuchania** + komunikat głosowy; w trybie ekranu głównego dodatkowo „następnym razem otwórz w Safari”.
+24. **3 błędy rozpoznawania z rzędu** (nie licząc ciszy) → przejście w tryb słuchania z komunikatem głosowym (zamiast stania w miejscu) — jazda trwa bez dotykania.
+25. **Pauza**: wznowienie głosem („dalej”, max 40 nasłuchów po 8 s ≈ 5 min), potem albo przy błędach — duży przycisk „Wznów” (tylko na postoju).
+26. **Ocena przed komendą**: najpierw sprawdzam, czy to poprawna odpowiedź, dopiero potem komendy — bo „não sei” i „para” to też słówka z talii. Komenda musi być krótką wypowiedzią (≤ 3 słowa).
+27. **Kierunek PT→PL/EN**: jeden nasłuch `pl-PL`, porównanie jednocześnie z `accept_pl` i `accept_en` (bez drugiego nasłuchu `en-US`, żeby nie wydłużać pętli).
+28. **Zdanie przykładowe w aucie**: przy powtórkach, przy pierwszym pytaniu o nowe słówko i po błędzie (nie przy każdym powrocie — tempo).
+29. **Sesja**: max ~50 min (potem komunikat i koniec), co 10 min „Mais dez minutos. Tá indo bem!”, porcje nowych po 10 — kolejna porcja dopiero, gdy poprzednia przejdzie pierwsze pytania (~30 s).
+30. **Wake Lock**: API `navigator.wakeLock` + zapasowo wyciszone wideo w pętli (starsze iOS).
+
+## Faza 4 — plan dnia i lekcje
+31. **Lekcja odblokowana**, gdy `requires_rank` ≤ najwyższy rank poznanego słówka (lekcja 1 zawsze otwarta).
+32. **Odgrywanie ról**: oceniam łagodniej (próg min(60%, Twój próg)), bo to całe zdania.
+33. **Wyzwanie mówienia**: pytania w `public/data/challenges.json` (24 szt., odblokowywane rangą); zaliczone, gdy padło któreś słowo-klucz albo pełne zdanie (≥ 3 słowa).
+34. **Zwroty dnia**: z kart ćwiczonych dziś (najpierw zwroty i regionalne).
+35. **Dzień powtórki** (co 5. dzień nauki): rozgrzewka, powtórki, trudne słówka, powtórka 2 ostatnich dialogów (od razu etap „Role”), wyzwanie, zwroty.
+36. **Plan dnia pamięta postęp** (zapis w IndexedDB pod kluczem dnia); etapy bez treści (np. brak powtórek) oznacza od razu jako zrobione.
+37. Gdy dziś zrobiono nowe słówka w aucie, plan ręczny pomija etap „Nowe słówka” (METODYKA).
+
+## Faza 6 — szlif
+38. **Kontrast WCAG AA**: przyciski „zielone” używają ciemniejszej zieleni `#007A2E` (biały tekst 5,5:1) zamiast `#009C3B` (3,6:1); nagłówek Startu ciemniejszy turkus→zieleń.
+39. **Aktualizacja apki**: nowy service worker przejmuje stronę i apka przeładowuje się raz — ale nigdy w trakcie jazdy w Trybie Auto.
