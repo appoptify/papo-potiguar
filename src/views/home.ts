@@ -49,6 +49,7 @@ const home: View = async (root) => {
       h('div', { class: 'home-grid' },
         h('a', { class: 'btn teal', href: '#/fiszki' }, '🃏 Fiszki'),
         h('a', { class: 'btn teal', href: '#/lekcje' }, '💬 Lekcje'),
+        h('a', { class: 'btn teal', href: '#/gry' }, '🎲 Gry'),
         h('a', { class: 'btn', href: '#/ustawienia' }, '⚙️ Ustawienia'))),
   ));
 };

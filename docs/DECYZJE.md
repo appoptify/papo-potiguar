@@ -54,3 +54,5 @@ Decyzje, które nie wynikały wprost ze SPEC. Każdą można zmienić — napisz
 ## Faza 6 — szlif
 38. **Kontrast WCAG AA**: przyciski „zielone” używają ciemniejszej zieleni `#007A2E` (biały tekst 5,5:1) zamiast `#009C3B` (3,6:1); nagłówek Startu ciemniejszy turkus→zieleń.
 39. **Aktualizacja apki**: nowy service worker przejmuje stronę i apka przeładowuje się raz — ale nigdy w trakcie jazdy w Trybie Auto.
+40. **Mini-gry (#/gry)** — 6 gier: dopasuj pary, ze słuchu, uzupełnij lukę, ułóż zdanie, prawda/fałsz, dyktando. Bez punktów, serii i rankingów (zasada 5) — tylko dźwięk ok/błąd i podsumowanie „Przećwiczone słówka: N”. Gry **nie zmieniają FSRS** (to ćwiczenie dodatkowe; ocenę pamięci robią fiszki). Pula: ostatnio poznane słówka (do 60), uzupełniana pierwszymi wg rangi, gdy poznanych jest mało.
+41. **Krok „Mini-gra” w Planie dnia** (~4 min) przed wyzwaniem mówienia; gra zmienia się co dzień nauki (rotacja 6 gier). Dyktando zalicza od 80% podobieństwa (literówki/akcenty nie blokują).

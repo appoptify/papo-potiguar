@@ -9,6 +9,7 @@ import { loadWords, loadLessons, wordById } from '../lib/data';
 import { nextLesson, lastCompleted, progressRank } from '../lib/lessons';
 import { mountFlashcards } from './flashcards';
 import { mountDrill } from './drill';
+import { mountGame, GAMES } from './games';
 import { sayPt } from '../lib/voice';
 import { sayAndCheck, keywordScore } from '../lib/speech-check';
 import { sttSupported } from '../lib/stt';
@@ -76,6 +77,10 @@ const plan: View = async (root) => {
   if (reviewDay) {
     const last = lastCompleted(lessons, 2);
     last.forEach((l: Lesson, i) => steps.push({ id: 'relesson' + i, title: 'Powtórka dialogu', min: 6, desc: l.title_pl, href: `#/lekcja?id=${l.id}&plan=1&etap=role` }));
+  }
+  {
+    const g = GAMES[(store.studyDayNumber() - 1) % GAMES.length];
+    steps.push({ id: 'game', title: 'Mini-gra: ' + g.title, min: 4, desc: g.desc + ' (codziennie inna gra)', run: (host, finish) => mountGame(host, g.id, finish) });
   }
   steps.push({ id: 'speak', title: 'Wyzwanie mówienia', min: 3, desc: '3 pytania po portugalsku — odpowiedz pełnym zdaniem', run: (host, finish) => runChallenge(host, rank, finish) });
   steps.push({ id: 'end', title: 'Zwroty dnia', min: 2, desc: '3–5 zwrotów do zapamiętania', run: (host, finish) => runEnd(host, words, finish) });

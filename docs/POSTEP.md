@@ -25,7 +25,7 @@ Ostatnia aktualizacja: WSZYSTKO GOTOWE — raport docs/RAPORT-NOCNY.md zacommito
 - `curl` do appoptify.github.io jest zablokowany przez proxy — deploy sprawdzać przez `gh api repos/appoptify/papo-potiguar/actions/runs`.
 
 ## ETAP 2 (prośba Radka po raporcie) — plan
-1. [ ] Kontrola treści: każde słowo/zdanie kompletne; tylko PT-BR (szukać form z Portugalii: autocarro, comboio, telemóvel, pequeno-almoço, casa de banho, fixe, miúdo, rapariga, estás a fazer…). Poprawić w data/words/batch-XX.txt + lessons.json.
+1. [x] Kontrola treści (OK: 0 form EP, 0 braków, 2 zdublowane zdania poprawione): każde słowo/zdanie kompletne; tylko PT-BR (szukać form z Portugalii: autocarro, comboio, telemóvel, pequeno-almoço, casa de banho, fixe, miúdo, rapariga, estás a fazer…). Poprawić w data/words/batch-XX.txt + lessons.json.
 2. [ ] Mini-gry (#/gry): dopasuj pary, quiz ze słuchu, ułóż zdanie, uzupełnij lukę, dyktando, prawda/fałsz. BEZ punktów/serii/rankingów. Gry nie zmieniają FSRS. Krok „Mini-gra” w Planie dnia. Testy vitest dla logiki gier.
 3. [ ] Warianty layoutów (Canvy brak — robię własne makiety jako artifact/strona do porównania): Start, Fiszka, Tryb Auto, Gry — 3 warianty. Radek wybiera, potem wdrożenie.
 4. [ ] DECYZJE.md, RAPORT-NOCNY.md (dopisać Etap 2), commit+push po każdym punkcie.

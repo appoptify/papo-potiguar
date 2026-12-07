@@ -1,0 +1,65 @@
+import { describe, it, expect } from 'vitest';
+import words from '../public/data/words.json';
+import type { Word } from '../src/lib/types';
+import { gamePool, makeMatch, makeQuiz, makeScramble, scrambleCorrect, makeCloze, findGap, makeTrueFalse, dictationScore, DICTATION_THRESHOLD, distractors } from '../src/lib/games';
+
+const W = words as Word[];
+let seed = 42;
+const rng = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
+
+describe('mini-gry', () => {
+  it('pula: najpierw poznane, dopełnienie najczęstszymi, bez duplikatów', () => {
+    const intro = new Set(['w0001', 'w0002', 'w0003']);
+    const p = gamePool(W, intro, 10, rng);
+    expect(p.length).toBe(10);
+    expect(new Set(p.map((w) => w.id)).size).toBe(10);
+    for (const id of intro) expect(p.some((w) => w.id === id)).toBe(true);
+  });
+  it('dopasuj pary: te same id po obu stronach', () => {
+    const m = makeMatch(W.slice(0, 20), 6, rng);
+    expect(m.left.map((x) => x.id).sort()).toEqual(m.right.map((x) => x.id).sort());
+  });
+  it('quiz: 4 różne opcje z poprawną', () => {
+    for (const q of makeQuiz(W.slice(100, 120), W, 8, rng)) {
+      expect(q.options).toHaveLength(4);
+      expect(new Set(q.options.map((o) => o.id)).size).toBe(4);
+      expect(q.options.some((o) => o.id === q.answerId)).toBe(true);
+      expect(new Set(q.options.map((o) => o.pl)).size).toBe(4);
+    }
+  });
+  it('dystraktory nie mają tego samego znaczenia', () => {
+    const w = W[4];
+    for (const d of distractors(w, W, 3, rng)) expect(d.pl).not.toBe(w.pl);
+  });
+  it('ułóż zdanie: te same słowa, ocena bez akcentów', () => {
+    for (const s of makeScramble(W.slice(0, 50), 5, rng)) {
+      expect([...s.tokens].sort()).toEqual([...s.answer].sort());
+      expect(scrambleCorrect(s.answer, s.answer)).toBe(true);
+    }
+    expect(scrambleCorrect(['Tô', 'bem'], ['to', 'bem'])).toBe(true);
+  });
+  it('luka: wycina całe słowo, a poprawna opcja jest wśród 4', () => {
+    const items = makeCloze(W.slice(0, 200), W, 50, rng);
+    expect(items.length).toBeGreaterThan(30);
+    for (const c of items) {
+      expect(c.before + c.gap + c.after).toBe(c.word.ex_pt);
+      expect(c.options).toContain(c.gap);
+      expect(c.options).toHaveLength(4);
+    }
+  });
+  it('luka: większość talii da się użyć', () => {
+    const ok = W.filter((w) => findGap(w)).length;
+    expect(ok / W.length).toBeGreaterThan(0.6);
+  });
+  it('prawda/fałsz: fałszywe pary mają inne znaczenie', () => {
+    for (const t of makeTrueFalse(W.slice(0, 30), W, 20, rng)) {
+      if (t.isTrue) expect(t.shownPl).toBe(t.pt.pl); else expect(t.shownPl).not.toBe(t.pt.pl);
+    }
+  });
+  it('dyktando: literówka w akcencie przechodzi, inne słowo nie', () => {
+    const obrigado = W.find((w) => w.pt === 'obrigado')!;
+    expect(dictationScore('obrigado', obrigado)).toBe(1);
+    expect(dictationScore('obrigadu', obrigado)).toBeGreaterThanOrEqual(DICTATION_THRESHOLD);
+    expect(dictationScore('cerveja', obrigado)).toBeLessThan(DICTATION_THRESHOLD);
+  });
+});
