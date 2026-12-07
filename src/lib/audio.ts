@@ -50,13 +50,16 @@ export function stopAudio() { if (player) { player.pause(); player.onended = nul
 export type Sound = 'bip' | 'ok' | 'err' | 'start';
 export const playSound = (s: Sound) => playFile(`sounds/${s}.mp3`, 3000);
 
-/** Sprawdza raz, czy istnieją nagrania lektora (MP3 z ElevenLabs). */
+/** Sprawdza raz, czy istnieją nagrania lektora (MP3 z ElevenLabs) — po pliku pierwszego słówka. */
+const PROBE = 'audio/w/w0001.mp3';
 let recordingsAvailable: Promise<boolean> | null = null;
 export function hasRecordings(): Promise<boolean> {
   if (!recordingsAvailable) {
-    recordingsAvailable = fetch(assetUrl('audio/index.json'), { cache: 'no-cache' })
+    recordingsAvailable = fetch(assetUrl(PROBE), { method: 'HEAD', cache: 'no-cache' })
       .then((r) => r.ok)
-      .catch(() => false);
+      .catch(async () => {
+        try { return !!(await caches.match(assetUrl(PROBE))); } catch { return false; }
+      });
   }
   return recordingsAvailable;
 }

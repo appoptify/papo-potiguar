@@ -21,7 +21,15 @@ export async function render(root: HTMLElement) {
   cleanup = undefined;
   const { path, params } = current();
   const load = routes.get(path) || routes.get('')!;
-  const view = await load();
+  let view: View;
+  try { view = await load(); }
+  catch {
+    // Brak pliku po aktualizacji apki — jednorazowe przeładowanie.
+    if (!sessionStorage.getItem('papo.reloaded')) { sessionStorage.setItem('papo.reloaded', '1'); location.reload(); return; }
+    root.textContent = 'Nie udało się wczytać ekranu. Sprawdź internet i odśwież.';
+    return;
+  }
+  sessionStorage.removeItem('papo.reloaded');
   if (my !== token) return;
   clear(root);
   document.body.className = 'route-' + (path || 'home');

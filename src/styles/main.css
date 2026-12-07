@@ -267,3 +267,53 @@ body.route-auto { background: var(--bg); }
 .auto-info { min-height: 1.5em; font-size: 1.1rem; color: var(--muted); }
 .auto-foot { display: flex; justify-content: space-between; gap: 10px; padding-bottom: 8px; }
 .auto-foot .btn.small { min-height: 48px; padding: 8px 18px; }
+
+/* --- Lekcje --- */
+.lesson-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.lesson-item { display: flex; align-items: center; gap: 12px; padding: 14px; border-radius: 18px; background: var(--surface); border: 1px solid var(--border); box-shadow: var(--shadow); color: var(--text); text-decoration: none; }
+.lesson-item.locked { opacity: .55; box-shadow: none; }
+.lesson-item.done .lesson-num { background: var(--green); color: #fff; }
+.lesson-num { flex: none; width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; background: var(--sand); color: var(--navy); font-weight: 800; }
+.lesson-txt { display: grid; }
+.lesson-txt small { color: var(--muted); }
+.situation { margin: -6px 0 10px; color: var(--muted); }
+.tabs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-bottom: 12px; }
+.tab { border: 2px solid var(--border); background: var(--surface); color: var(--text); border-radius: 12px; padding: 8px 4px; font: inherit; font-size: .82rem; font-weight: 700; min-height: 44px; }
+.tab.on { background: var(--teal-dark); border-color: var(--teal-dark); color: #fff; }
+.dialog { display: grid; gap: 10px; margin-top: 12px; }
+.line { padding: 10px 12px; border-radius: 16px; background: var(--surface); border: 2px solid var(--border); max-width: 88%; }
+.line-B { justify-self: end; background: #E6F7EE; border-color: #BFE8CF; }
+@media (prefers-color-scheme: dark) { .line-B { background: #0B3B2A; border-color: #165C40; } }
+.line.active { border-color: var(--yellow); box-shadow: 0 0 0 3px rgba(255,223,0,.35); }
+.line-who { font-size: .75rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+.line-pt { font-weight: 700; font-size: 1.08rem; }
+.line-pron { color: var(--accent); font-size: .9rem; }
+.line-pl { color: var(--muted); font-size: .92rem; }
+.hidden { display: none !important; }
+
+/* --- Dryl / wyzwanie --- */
+.drill { display: grid; gap: 12px; }
+.drill-head .pattern { font-size: 1.4rem; font-weight: 800; color: var(--green-dark); }
+@media (prefers-color-scheme: dark) { .drill-head .pattern { color: #3DDC84; } }
+.drill-card { display: grid; gap: 10px; }
+.drill-pl { font-size: 1.35rem; font-weight: 700; }
+.drill-pt { font-size: 1.3rem; font-weight: 800; color: var(--green-dark); }
+@media (prefers-color-scheme: dark) { .drill-pt { color: #3DDC84; } }
+.drill-result { min-height: 1.3em; font-weight: 600; }
+.drill-result.ok { color: var(--ok); } .drill-result.bad { color: var(--bad); }
+.btn.listening { animation: pulse 1s infinite; }
+.phrases { list-style: none; padding: 0; margin: 0 0 14px; display: grid; gap: 12px; }
+
+/* --- Plan dnia --- */
+.plan-steps { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.plan-step-btn { width: 100%; display: flex; align-items: center; gap: 12px; text-align: left; padding: 12px 14px; border-radius: 16px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font: inherit; cursor: pointer; }
+.plan-step.next .plan-step-btn { border: 2px solid var(--green); }
+.plan-step.done .plan-step-btn { opacity: .65; }
+.plan-check { flex: none; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: var(--sand); color: var(--navy); font-weight: 800; }
+.plan-step.done .plan-check { background: var(--green); color: #fff; }
+.plan-txt { flex: 1; display: grid; }
+.plan-txt small { color: var(--muted); }
+.plan-min { color: var(--muted); font-size: .85rem; white-space: nowrap; }
+.plan-head .btn.big { margin-top: 6px; }
+.plan-run-head { display: flex; align-items: center; gap: 12px; }
+.field.toggle > span { display: block; }

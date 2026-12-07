@@ -15,12 +15,12 @@ export function spoken(text: string): string {
 }
 
 /** Mówi tekst PT; jeśli jest nagranie — odtwarza MP3. */
-export async function sayPt(text: string, audio?: string): Promise<void> {
+export async function sayPt(text: string, audio?: string, opts: { pitch?: number } = {}): Promise<void> {
   if (audio && (await recordingsReady())) {
     const ok = await playFile(audio);
     if (ok) return;
   }
-  await speak(spoken(text), 'pt-BR', { rate: safe(() => getSettings().ptRate, 0.9) });
+  await speak(spoken(text), 'pt-BR', { rate: safe(() => getSettings().ptRate, 0.9), pitch: opts.pitch });
 }
 
 export const sayPl = (text: string) => speak(spoken(text), 'pl-PL', { rate: safe(() => getSettings().ttsRate, 1) });

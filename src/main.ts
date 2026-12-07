@@ -1,17 +1,26 @@
 import './styles/main.css';
 import { route, startRouter } from './router';
 
-const soon = () => import('./views/soon').then((m) => m.default);
 route('', () => import('./views/home').then((m) => m.default));
 route('test', () => import('./views/test').then((m) => m.default));
 route('fiszki', () => import('./views/cards').then((m) => m.default));
 route('ustawienia', () => import('./views/settings').then((m) => m.default));
-route('plan', soon);
+route('plan', () => import('./views/plan').then((m) => m.default));
 route('auto', () => import('./views/auto').then((m) => m.default));
-route('lekcje', soon);
+route('lekcje', () => import('./views/lessons').then((m) => m.lessonList));
+route('lekcja', () => import('./views/lessons').then((m) => m.lessonPlayer));
 
 startRouter(document.getElementById('app')!);
 
 if ('serviceWorker' in navigator && import.meta.env.PROD) {
+  const hadController = !!navigator.serviceWorker.controller;
   navigator.serviceWorker.register(import.meta.env.BASE_URL + 'sw.js').catch(() => { /* offline niedostępny */ });
+  // Nowa wersja apki: przeładuj raz (ale nie w trakcie jazdy w Trybie Auto).
+  let reloaded = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (!hadController || reloaded) return;
+    if (document.body.classList.contains('auto-running')) return;
+    reloaded = true;
+    location.reload();
+  });
 }

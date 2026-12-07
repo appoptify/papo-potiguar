@@ -4,6 +4,7 @@ import { topbar, toast } from './ui';
 import * as store from '../lib/store';
 import { exportBackup, readBackupFile, applyBackup } from '../lib/backup';
 import { recordingsReady } from '../lib/voice';
+import { downloadAll } from '../lib/offline';
 import type { DirSetting, Settings } from '../lib/types';
 
 const DIRS: [DirSetting, string][] = [['pl2pt', 'PL/EN → PT'], ['pt2pl', 'PT → PL/EN'], ['mixed', 'Mieszany']];
@@ -40,7 +41,19 @@ const settings: View = async (root) => {
   });
 
   const voiceInfo = h('p', { class: 'hint' }, 'Sprawdzam lektora…');
-  recordingsReady().then((ok) => { voiceInfo.textContent = ok ? 'Lektor PT: nagrania (ElevenLabs).' : 'Lektor PT: tymczasowy — głos systemowy iPhone’a (pt-BR). Nagrania z głosem z Nordeste dojdą później.'; });
+  const offlineBox = h('div');
+  recordingsReady().then((ok) => {
+    voiceInfo.textContent = ok ? 'Lektor PT: nagrania (ElevenLabs).' : 'Lektor PT: tymczasowy — głos systemowy iPhone’a (pt-BR). Nagrania z głosem z Nordeste dojdą później.';
+    if (!ok) { offlineBox.append(h('p', { class: 'hint' }, 'Apka i słówka działają offline po pierwszym otwarciu. Lektor tymczasowy (głos systemowy) też działa bez internetu; rozpoznawanie mowy na iPhonie potrzebuje internetu.')); return; }
+    const status = h('p', { class: 'hint' }, 'Nagrania zapisują się same przy pierwszym odtworzeniu.');
+    const btn = h('button', { class: 'btn', onclick: async () => {
+      btn.setAttribute('disabled', '');
+      const r = await downloadAll((d, t, f) => { status.textContent = `Pobrano ${d} / ${t}${f ? ` (błędy: ${f})` : ''}`; });
+      status.textContent = `Gotowe: ${r.done} nagrań offline${r.failed ? `, nie udało się: ${r.failed}` : ''}.`;
+      btn.removeAttribute('disabled');
+    } }, '⬇︎ Pobierz wszystkie nagrania offline');
+    offlineBox.append(btn, status);
+  });
 
   root.append(h('main', { class: 'page settings' }, topbar('Ustawienia'),
     h('section', { class: 'card-box' }, h('h2', null, 'Fiszki'),
@@ -57,6 +70,7 @@ const settings: View = async (root) => {
       range('Nowe słówka dziennie', 'newPerDay', 5, 50, 5, (v) => String(v)),
       range('Próg oceny wymowy', 'threshold', 0.5, 0.95, 0.05, (v) => Math.round(v * 100) + '%'),
       voiceInfo),
+    h('section', { class: 'card-box' }, h('h2', null, 'Offline'), offlineBox),
     h('section', { class: 'card-box' }, h('h2', null, 'Kopia zapasowa'),
       lastBackup,
       h('div', { class: 'row-btns' },
