@@ -16,7 +16,7 @@
   --text: #13213D;
   --muted: #5A6478;
   --border: #E7D9B8;
-  --primary: var(--green);
+  --primary: var(--green-dark);
   --primary-text: #ffffff;
   --accent: var(--teal-dark);
   --ok: var(--green-dark);
@@ -156,11 +156,11 @@ code { font-size: .85em; word-break: break-all; }
 /* --- Start --- */
 .hero {
   position: relative; overflow: hidden; border-radius: 26px; margin: 0 0 14px; min-height: 210px;
-  background: linear-gradient(180deg, #00A6A6 0%, #009C3B 100%); color: #fff; box-shadow: var(--shadow);
+  background: linear-gradient(180deg, #006F70 0%, #00752C 100%); color: #fff; box-shadow: var(--shadow);
 }
 .hero .art { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 120px; }
 .hero-text { position: relative; padding: 18px 18px 120px; }
-.brand { margin: 0 0 6px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; font-size: .78rem; color: var(--yellow); }
+.brand { margin: 0 0 6px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; font-size: .78rem; color: var(--yellow); text-shadow: 0 1px 2px rgba(0,0,0,.35); }
 .hero h1 { font-size: 1.55rem; margin: 0 0 6px; }
 .hero-pron { margin: 0; font-size: .92rem; opacity: .95; }
 .progress-box { background: var(--surface); border-radius: var(--radius); padding: 14px 16px; margin: 0 0 14px; box-shadow: var(--shadow); border: 1px solid var(--border); }
@@ -245,7 +245,7 @@ body.route-auto { background: var(--bg); }
 .auto-summary { font-size: 1.1rem; font-weight: 600; text-align: center; margin: 8px 0 18px; }
 .auto-go {
   display: grid; place-items: center; width: min(78vw, 320px); aspect-ratio: 1; margin: 12px auto 16px; border-radius: 50%;
-  border: 6px solid var(--yellow); background: radial-gradient(circle at 35% 30%, #19B653, var(--green) 60%, var(--green-dark));
+  border: 6px solid var(--yellow); background: radial-gradient(circle at 35% 30%, #0A8F3C, var(--green-dark) 60%, #005C22);
   color: #fff; font: inherit; font-size: 2.6rem; font-weight: 800; letter-spacing: .02em; cursor: pointer;
   box-shadow: 0 10px 40px rgba(0,0,0,.45); touch-action: manipulation;
 }

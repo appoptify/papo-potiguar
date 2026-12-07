@@ -224,7 +224,7 @@
 224|ô, macho!|nordeste
 225|talvez|geral
 226|acho que sim|geral
-227|mulher!|nordeste
+227|ô, mulher!|nordeste
 228|acho que não|geral
 229|de jeito nenhum|geral
 230|rapaz!|nordeste
