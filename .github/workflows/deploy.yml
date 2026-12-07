@@ -28,8 +28,6 @@ concurrency:
 
 jobs:
   deploy:
-    # nie uruchamiaj, dopóki nie ma projektu Vite (paczka startowa ma same dokumenty)
-    if: ${{ hashFiles('package.json') != '' }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     environment:
@@ -37,17 +35,27 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      # nic nie buduj, dopóki nie ma projektu Vite (paczka startowa ma same dokumenty)
+      - id: check
+        run: |
+          if [ -f package.json ]; then echo "ok=true" >> "$GITHUB_OUTPUT"; else echo "ok=false" >> "$GITHUB_OUTPUT"; echo "Brak package.json — pomijam build i deploy."; fi
+      - if: steps.check.outputs.ok == 'true'
+        uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
-      - run: npm ci
+      - if: steps.check.outputs.ok == 'true'
+        run: npm ci
         timeout-minutes: 4
-      - run: npm run build
+      - if: steps.check.outputs.ok == 'true'
+        run: npm run build
         timeout-minutes: 3
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - if: steps.check.outputs.ok == 'true'
+        uses: actions/configure-pages@v5
+      - if: steps.check.outputs.ok == 'true'
+        uses: actions/upload-pages-artifact@v3
         with:
           path: dist
-      - id: deployment
+      - if: steps.check.outputs.ok == 'true'
+        id: deployment
         uses: actions/deploy-pages@v4
