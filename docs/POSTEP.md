@@ -1,6 +1,6 @@
 # Postęp nocnej budowy (dla Claude — czytaj po resecie/kompakcie)
 
-Ostatnia aktualizacja: Faza 4 zakończona (40 lekcji, test Playwright OK) i wypchnięta. Zostało: raport nocny (pkt 2–5 niżej).
+Ostatnia aktualizacja: WSZYSTKO GOTOWE — raport docs/RAPORT-NOCNY.md zacommitowany i wypchnięty. Następny krok: czekać na wyniki testów Radka z iPhone’a / Fazę 5 po kluczu.
 
 ## Zrobione (wszystko zacommitowane i wypchnięte na main, deploy działa)
 - Faza 0: Vite+TS, PWA, SW (`src/sw-template.js` + wtyczka w vite.config.ts), ikony, `#/test`. Workflow: zaktualizowane wersje akcji Pages (deploy OK od 0fe91b9).
