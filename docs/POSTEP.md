@@ -1,0 +1,25 @@
+# Postęp nocnej budowy (dla Claude — czytaj po resecie/kompakcie)
+
+Ostatnia aktualizacja: Faza 1 zakończona i wypchnięta (commit „komplet 1000 słówek”).
+
+## Zrobione (wszystko zacommitowane i wypchnięte na main, deploy działa)
+- Faza 0: Vite+TS, PWA, SW (`src/sw-template.js` + wtyczka w vite.config.ts), ikony, `#/test`. Workflow: zaktualizowane wersje akcji Pages (deploy OK od 0fe91b9).
+- Faza 1: 1000 słówek (`data/words/batch-01..10.txt` → `npm run validate` OK, 30,3% regionalnych, 33,7% zwrotów).
+- Faza 2: Start, Fiszki, FSRS, IndexedDB, kopia, Ustawienia. Faza 3: Tryb Auto (src/views/auto.ts, src/lib/auto-plan.ts).
+- Faza 4 (kod): Plan dnia (src/views/plan.ts), lekcje (src/views/lessons.ts, drill.ts), challenges.json.
+- Faza 6 częściowo: offline (test OK), kontrast AA, wake lock fallback, DECYZJE.md (pkt 1–39), README.
+- Testy: 27 vitest OK.
+
+## W toku
+- Podagent pisze `public/data/lessons.json` (40 lekcji, najpierw `lessons.draft.json`). Po skończeniu: `npm run validate`, test lekcji w Playwright (scratch skrypty w /tmp/claude-0/s/493148397105/scratchpad: fc-test.mjs, auto-test.mjs, offline-test.mjs — wzór), commit, push.
+
+## Do zrobienia na koniec
+1. Lekcje: walidacja + test ekranów #/lekcje, #/lekcja?id=l01 (4 etapy), Plan dnia z drylem/lekcją.
+2. Przejść SPEC 7 (kryteria gotowości) → docs/RAPORT-NOCNY.md.
+3. RAPORT-NOCNY.md: co zrobione/nie, link https://appoptify.github.io/papo-potiguar/, checklista iPhone/Mac, 20 słówek (rangi 4,10,30,51,85,90,156,200,227,262,330,395,437,470,530,610,693,712,806,853 — wypisać z public/data/words.json), decyzje (skrót z DECYZJE.md), co dalej (Faza 5: model ElevenLabs — sprawdzić docs).
+4. Wątpliwości słownictwa od podagentów (do raportu): brocado, pantim, pirangueiro, botar boneco, apois, da gota, porreta, munganga, leseira, estribado, topique, avexado, painho/mainha w RN, nera?, deixe de onda, tá com a gota, boyzinho, noiva do sol, sereia, chiclete de banana, caranguejada w czwartki, Centro de Turismo, feira do Alecrim, alternativo, cobrador, sorvete de tapioca, beiju, barraqueiro, toda vida, boi de reis, renda de bilro; „s” przed p/k zapisane jako „s”.
+5. Ostatni commit + push, końcowa wiadomość wg punktu 9 prośby Radka.
+
+## Zasady
+- Push tylko po fazie; strażnik pętli; nie czytać .env; Faza 5 pominięta (brak klucza).
+- `curl` do appoptify.github.io jest zablokowany przez proxy — deploy sprawdzać przez `gh api repos/appoptify/papo-potiguar/actions/runs`.
