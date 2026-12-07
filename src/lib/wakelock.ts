@@ -14,10 +14,28 @@ async function acquire(): Promise<boolean> {
 
 const onVisible = () => { if (wanted && document.visibilityState === 'visible' && (!sentinel || sentinel.released)) acquire(); };
 
+// Zapas: niewidoczne, wyciszone wideo w pętli (starsze iOS / gdy API zawiedzie).
+let video: HTMLVideoElement | null = null;
+async function videoFallback(): Promise<boolean> {
+  try {
+    if (!video) {
+      video = document.createElement('video');
+      video.setAttribute('playsinline', ''); video.setAttribute('muted', ''); video.muted = true; video.loop = true;
+      video.src = import.meta.env.BASE_URL + 'sounds/keepawake.mp4';
+      Object.assign(video.style, { position: 'fixed', width: '1px', height: '1px', opacity: '0.01', pointerEvents: 'none', bottom: '0', left: '0' });
+      document.body.appendChild(video);
+    }
+    await video.play();
+    return true;
+  } catch { return false; }
+}
+
+/** Wywołuj w obsłudze stuknięcia. Zwraca true, gdy ekran powinien nie gasnąć. */
 export async function keepAwake(): Promise<boolean> {
   wanted = true;
   document.addEventListener('visibilitychange', onVisible);
-  return acquire();
+  if (await acquire()) return true;
+  return videoFallback();
 }
 
 export async function releaseAwake() {
@@ -25,6 +43,7 @@ export async function releaseAwake() {
   document.removeEventListener('visibilitychange', onVisible);
   try { await sentinel?.release(); } catch { /* */ }
   sentinel = null;
+  if (video) { video.pause(); video.remove(); video = null; }
 }
 
-export const isAwake = () => !!sentinel && !sentinel.released;
+export const isAwake = () => (!!sentinel && !sentinel.released) || (!!video && !video.paused);
