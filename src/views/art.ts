@@ -11,3 +11,12 @@ export function sunWaves(): SVGSVGElement {
   </svg>`;
   return wrap.firstElementChild as SVGSVGElement;
 }
+
+/** Słońce w stylu drzeworytu (Cordel) — trójkątne promienie. */
+export function cordelSun(): HTMLElement {
+  const wrap = document.createElement('span');
+  wrap.className = 'cordel-sun';
+  wrap.setAttribute('aria-hidden', 'true');
+  wrap.innerHTML = `<svg viewBox="0 0 80 80" width="72" height="72"><g fill="currentColor"><circle cx="40" cy="40" r="16"/><path d="M40 4l5 16h-10zM40 76l-5-16h10zM4 40l16-5v10zM76 40l-16 5v-10zM14.5 14.5l14.8 7.9-7 7zM65.5 65.5l-14.8-7.9 7-7zM14.5 65.5l7.9-14.8 7 7zM65.5 14.5l-7.9 14.8-7-7z"/></g><circle cx="40" cy="40" r="9" class="sun-hole"/></svg>`;
+  return wrap;
+}

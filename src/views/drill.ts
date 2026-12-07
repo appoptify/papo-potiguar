@@ -1,5 +1,6 @@
 /** Dryl wzorca (FSI/DLI): podpowiedź PL → powiedz zdanie PT → poprawna wersja. */
 import { h, clear, sleep } from '../lib/dom';
+import { icon } from '../lib/icons';
 import type { DrillItem, Lesson } from '../lib/types';
 import { sayPt, sayPl } from '../lib/voice';
 import { sayAndCheck } from '../lib/speech-check';
@@ -14,7 +15,7 @@ export function mountDrill(host: HTMLElement, lesson: Lesson, onDone: () => void
   const box = h('div', { class: 'drill' });
   host.append(h('div', { class: 'card-box drill-head' },
     h('div', { class: 'muted' }, 'Wzorzec'),
-    h('div', { class: 'pattern', lang: 'pt-BR' }, lesson.pattern, ' ', h('button', { class: 'icon-btn small', 'aria-label': 'Odtwórz wzorzec', onclick: () => sayPt(lesson.pattern) }, '🔊')),
+    h('div', { class: 'pattern', lang: 'pt-BR' }, lesson.pattern, ' ', h('button', { class: 'icon-btn small', 'aria-label': 'Odtwórz wzorzec', onclick: () => sayPt(lesson.pattern) }, icon('speaker'))),
     lesson.pattern_pl ? h('div', { class: 'hint' }, lesson.pattern_pl) : null), box);
 
   async function render() {
@@ -27,26 +28,26 @@ export function mountDrill(host: HTMLElement, lesson: Lesson, onDone: () => void
     const d = items[i];
     const result = h('div', { class: 'drill-result', 'aria-live': 'polite' });
     const answer = h('div', { class: 'drill-answer hidden', lang: 'pt-BR' },
-      h('div', { class: 'drill-pt' }, d.pt, ' ', h('button', { class: 'icon-btn small', 'aria-label': 'Odtwórz', onclick: () => sayPt(d.pt, d.audio) }, '🔊')));
+      h('div', { class: 'drill-pt' }, d.pt, ' ', h('button', { class: 'icon-btn small', 'aria-label': 'Odtwórz', onclick: () => sayPt(d.pt, d.audio) }, icon('speaker'))));
     const reveal = async (ok: boolean | null) => {
       answer.classList.remove('hidden');
       if (ok !== null) playSound(ok ? 'ok' : 'err');
       await sayPt(d.pt, d.audio);
     };
     const micBtn = h('button', { class: 'btn primary', onclick: async () => {
-      micBtn.textContent = '🎤 Słucham…'; micBtn.classList.add('listening');
+      micBtn.replaceChildren(icon('mic'), ' Słucham…'); micBtn.classList.add('listening');
       const r = await sayAndCheck('pt-BR', [d.pt, ...(d.accept_pt || [])]);
-      micBtn.textContent = '🎤 Powiedz'; micBtn.classList.remove('listening');
+      micBtn.replaceChildren(icon('mic'), ' Powiedz'); micBtn.classList.remove('listening');
       result.textContent = r.message; result.className = 'drill-result ' + (r.ok ? 'ok' : 'bad');
       if (r.heard || r.ok) await reveal(r.ok);
-    } }, '🎤 Powiedz');
+    } }, icon('mic'), ' Powiedz');
     box.append(h('div', { class: 'card-box drill-card' },
       h('div', { class: 'muted' }, `${i + 1} / ${items.length} — powiedz po portugalsku:`),
       h('div', { class: 'drill-pl' }, d.pl, d.en ? h('span', { class: 'fc-en' }, ' · ' + d.en) : null),
       answer, result,
       h('div', { class: 'row-btns' },
         sttSupported() ? micBtn : null,
-        h('button', { class: 'btn', onclick: () => reveal(null) }, '👁 Pokaż'),
+        h('button', { class: 'btn', onclick: () => reveal(null) }, icon('eye'), ' Pokaż'),
         h('button', { class: 'btn teal', onclick: () => { stopSpeaking(); i++; render(); } }, 'Dalej →'))));
     await sayPl(d.pl);
   }

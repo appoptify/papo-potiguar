@@ -1,12 +1,13 @@
 /** Wspólne elementy interfejsu. */
 import { h } from '../lib/dom';
+import { icon } from '../lib/icons';
 
 export function topbar(title: string, back = '#/', ...extra: (HTMLElement | null)[]) {
   return h('header', { class: 'topbar' }, h('a', { href: back, class: 'back', 'aria-label': 'Wróć' }, '←'), h('h1', null, title), ...extra);
 }
 
 export function speakerBtn(label: string, fn: () => unknown, cls = '') {
-  return h('button', { class: 'icon-btn ' + cls, 'aria-label': label, title: label, onclick: (e: Event) => { e.stopPropagation(); fn(); } }, '🔊');
+  return h('button', { class: 'icon-btn ' + cls, 'aria-label': label, title: label, onclick: (e: Event) => { e.stopPropagation(); fn(); } }, icon('speaker'));
 }
 
 export function toast(msg: string, ms = 2500) {

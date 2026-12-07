@@ -1,6 +1,6 @@
 # Postęp nocnej budowy (dla Claude — czytaj po resecie/kompakcie)
 
-Ostatnia aktualizacja: ETAP 2 GOTOWY (gry + warianty layoutu); czekam na wybór wariantu A/B/C. Wcześniej: WSZYSTKO GOTOWE — raport docs/RAPORT-NOCNY.md zacommitowany i wypchnięty. Następny krok: czekać na wyniki testów Radka z iPhone’a / Fazę 5 po kluczu.
+Ostatnia aktualizacja: ETAP 3 (Cordel w całej apce) GOTOWY. Wcześniej: ETAP 2 GOTOWY (gry + warianty layoutu); czekam na wybór wariantu A/B/C. Wcześniej: WSZYSTKO GOTOWE — raport docs/RAPORT-NOCNY.md zacommitowany i wypchnięty. Następny krok: czekać na wyniki testów Radka z iPhone’a / Fazę 5 po kluczu.
 
 ## Zrobione (wszystko zacommitowane i wypchnięte na main, deploy działa)
 - Faza 0: Vite+TS, PWA, SW (`src/sw-template.js` + wtyczka w vite.config.ts), ikony, `#/test`. Workflow: zaktualizowane wersje akcji Pages (deploy OK od 0fe91b9).
@@ -29,3 +29,8 @@ Ostatnia aktualizacja: ETAP 2 GOTOWY (gry + warianty layoutu); czekam na wybór 
 2. [x] Mini-gry (commit 23e01de, wypchnięte) (#/gry): dopasuj pary, quiz ze słuchu, ułóż zdanie, uzupełnij lukę, dyktando, prawda/fałsz. BEZ punktów/serii/rankingów. Gry nie zmieniają FSRS. Krok „Mini-gra” w Planie dnia. Testy vitest dla logiki gier.
 3. [x] Warianty layoutów — płótno https://claude.ai/artifact/NHaSeSgj69QZbcpVNF14k1 (12 ekranów: A Sol de Natal, B Mar à noite, C Cordel). CZEKA na wybór Radka → (Canvy brak — robię własne makiety jako artifact/strona do porównania): Start, Fiszka, Tryb Auto, Gry — 3 warianty. Radek wybiera, potem wdrożenie.
 4. [x] DECYZJE.md, RAPORT-NOCNY.md (dopisać Etap 2), commit+push po każdym punkcie.
+
+## ETAP 3 — Radek wybrał wariant C „Cordel” dla CAŁEJ apki (GOTOWE, wypchnięte)
+Wzór: płótno https://claude.ai/artifact/NHaSeSgj69QZbcpVNF14k1 (C-Start, C-Fiszka, C-Auto, C-Gry; pliki w /tmp/claude-0/s/493148397105/scratchpad/canvas/project/C-*.dc.html).
+Paleta: papier #F3ECDD, karta #FFFBF2, tusz #1A1410, czerwień #B3261E, druga #4A3F35, Auto: tło #1A1410, akcent #F0A04B. Fonty Zilla Slab 600/700 (nagłówki, wersaliki) + IBM Plex Sans 400–700, self-host w public/fonts. Ramki 2.5px, twardy cień 5px 5px 0, brak zaokrągleń.
+Kroki: [x] fonty [x] main.css [x] home.ts [x] ikony SVG zamiast emoji [x] ciemny motyw [x] ikona apki + manifest [x] zrzuty, kontrast, testy (36 vitest, gry, auto) [x] DECYZJE pkt 43

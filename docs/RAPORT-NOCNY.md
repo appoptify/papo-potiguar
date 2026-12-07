@@ -139,3 +139,7 @@ Pełna talia: `public/data/words.json` (źródło do poprawek: `data/words/batch
 - **Treść**: sprawdzone wszystkie 1000 słówek i zdań — każde ma tłumaczenie PL/EN, wymowę, przykład PT/PL/EN i wymowę przykładu; 0 form z Portugalii (szukałem m.in. autocarro, comboio, telemóvel, pequeno-almoço, casa de banho, fixe, rapariga, „estás a fazer”); 2 zdublowane zdania przykładowe zastąpione nowymi.
 - **Mini-gry** (`#/gry`, przycisk „🎲 Gry” na starcie): dopasuj pary, ze słuchu, uzupełnij lukę, ułóż zdanie, prawda czy fałsz, dyktando. Bez punktów — tylko dźwięk ok/błąd i „Przećwiczone słówka: N”. Gry nie ruszają FSRS. Codziennie inna gra jako krok „Mini-gra” w Planie dnia (~4 min). 9 nowych testów (razem 36), test w przeglądarce: wszystkie 6 gier przechodzą do końca bez błędów.
 - **Warianty wyglądu do wyboru**: https://claude.ai/artifact/NHaSeSgj69QZbcpVNF14k1 — 3 style × 4 ekrany. Napisz „A”, „B” albo „C” (albo mieszankę), a przerobię apkę.
+
+## Etap 3 — wygląd „Cordel” (wybrany wariant C)
+Cała apka w stylu Cordel: Start jak okładka broszury (słońce z drzeworytu, „Folheto nº N · Natal”, czerwony „Plan do dia”, menu I–V, tabelka postępu), fiszki z twardym cieniem, Tryb Auto w czerni z pomarańczowym akcentem, gry w siatce I–VI, lekcje i plan jako listy z liniami. Fonty Zilla Slab + IBM Plex Sans są w apce (działają offline). Ikony kreskowe zamiast emoji, nowa ikona na ekran główny. Tryb ciemny iPhone'a też jest w tym stylu.
+**Do sprawdzenia na iPhonie:** po aktualizacji usuń starą ikonę z ekranu głównego i dodaj apkę ponownie (iOS nie odświeża ikony sam).

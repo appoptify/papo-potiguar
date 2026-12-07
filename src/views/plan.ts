@@ -1,5 +1,6 @@
 /** Plan dnia (METODYKA 2): apka prowadzi przez etapy; co 5. dzień nauki — powtórka. */
 import { h, clear } from '../lib/dom';
+import { icon } from '../lib/icons';
 import type { View } from '../router';
 import { topbar } from './ui';
 import * as store from '../lib/store';
@@ -99,7 +100,7 @@ const plan: View = async (root) => {
     const next = steps.find((s) => !done.has(s.id));
     const left = steps.filter((s) => !done.has(s.id)).reduce((a, s) => a + s.min, 0);
     header.append(
-      h('h2', null, reviewDay ? '🔁 Dzień powtórki' : '☀️ Plan na dziś'),
+      h('h2', null, reviewDay ? 'Dzień powtórki' : 'Plan na dziś'),
       h('p', { class: 'hint' }, reviewDay ? 'Co 5. dzień nauki: zero nowych słówek — powtórki, trudne słowa i ostatnie dialogi.' : `Zostało ok. ${left} min. Możesz przerwać i wrócić — apka zapamięta, gdzie jesteś.`),
       next ? h('button', { class: 'btn primary big', onclick: () => open(next) }, `▶︎ ${done.size ? 'Dalej' : 'Zaczynamy'}: ${next.title}`)
         : h('div', { class: 'center' }, h('p', null, h('strong', null, 'Tudo feito! Na dziś wszystko. Tá massa!')), h('a', { class: 'btn', href: '#/' }, 'Na start')));
@@ -141,25 +142,25 @@ async function runChallenge(host: HTMLElement, rank: number, finish: () => void)
     if (i >= qs.length) { host.append(h('div', { class: 'card-box center' }, h('h2', null, 'Arretado!'), h('button', { class: 'btn primary big', onclick: finish }, 'Dalej →'))); return; }
     const q = qs[i];
     const res = h('div', { class: 'drill-result', 'aria-live': 'polite' });
-    const example = h('div', { class: 'hint hidden' }, 'Przykładowa odpowiedź: ', h('strong', { lang: 'pt-BR' }, q.example), ' ', h('button', { class: 'icon-btn small', 'aria-label': 'Odtwórz', onclick: () => sayPt(q.example) }, '🔊'));
+    const example = h('div', { class: 'hint hidden' }, 'Przykładowa odpowiedź: ', h('strong', { lang: 'pt-BR' }, q.example), ' ', h('button', { class: 'icon-btn small', 'aria-label': 'Odtwórz', onclick: () => sayPt(q.example) }, icon('speaker')));
     const mic = h('button', { class: 'btn primary', onclick: async () => {
-      mic.textContent = '🎤 Słucham…';
-      const r = await sayAndCheck('pt-BR', [q.example], { threshold: 2, timeoutMs: 7000, onInterim: (t) => { res.textContent = '🎤 ' + t; } });
-      mic.textContent = '🎤 Odpowiedz';
+      mic.replaceChildren(icon('mic'), ' Słucham…');
+      const r = await sayAndCheck('pt-BR', [q.example], { threshold: 2, timeoutMs: 7000, onInterim: (t) => { res.replaceChildren(icon('mic'), ' ' + t); } });
+      mic.replaceChildren(icon('mic'), ' Odpowiedz');
       if (!r.heard) { res.textContent = r.message; return; }
       const ok = keywordScore(r.heard, q.keywords) > 0 || r.heard.split(' ').length >= 3;
       playSound(ok ? 'ok' : 'err');
       res.textContent = (ok ? '✓ Tá massa! Usłyszałem: ' : '✗ Spróbuj pełnym zdaniem. Usłyszałem: ') + `„${r.heard}”`;
       res.className = 'drill-result ' + (ok ? 'ok' : 'bad');
       example.classList.remove('hidden');
-    } }, '🎤 Odpowiedz');
+    } }, icon('mic'), ' Odpowiedz');
     host.append(h('div', { class: 'card-box drill-card' },
       h('div', { class: 'muted' }, `Pytanie ${i + 1} / ${qs.length}`),
-      h('div', { class: 'drill-pt', lang: 'pt-BR' }, q.pt, ' ', h('button', { class: 'icon-btn small', 'aria-label': 'Odtwórz pytanie', onclick: () => sayPt(q.pt) }, '🔊')),
+      h('div', { class: 'drill-pt', lang: 'pt-BR' }, q.pt, ' ', h('button', { class: 'icon-btn small', 'aria-label': 'Odtwórz pytanie', onclick: () => sayPt(q.pt) }, icon('speaker'))),
       h('div', { class: 'line-pron' }, q.pron_pl), h('div', { class: 'hint' }, q.pl),
       res, example,
       h('div', { class: 'row-btns' }, sttSupported() ? mic : null,
-        h('button', { class: 'btn', onclick: () => { example.classList.remove('hidden'); sayPt(q.example); } }, '👁 Podpowiedź'),
+        h('button', { class: 'btn', onclick: () => { example.classList.remove('hidden'); sayPt(q.example); } }, icon('eye'), ' Podpowiedź'),
         h('button', { class: 'btn teal', onclick: () => { stopSpeaking(); i++; render(); } }, 'Dalej →'))));
     sayPt(q.pt);
   };
@@ -177,7 +178,7 @@ async function runEnd(host: HTMLElement, words: Word[], finish: () => void) {
   host.append(h('div', { class: 'card-box' },
     h('h2', null, 'Zwroty dnia'),
     h('ul', { class: 'phrases' }, ...pick.map((w) => h('li', null,
-      h('div', { class: 'drill-pt', lang: 'pt-BR' }, w.pt, ' ', h('button', { class: 'icon-btn small', 'aria-label': 'Odtwórz', onclick: () => sayPt(w.pt, w.audio) }, '🔊')),
+      h('div', { class: 'drill-pt', lang: 'pt-BR' }, w.pt, ' ', h('button', { class: 'icon-btn small', 'aria-label': 'Odtwórz', onclick: () => sayPt(w.pt, w.audio) }, icon('speaker'))),
       h('div', { class: 'line-pron' }, w.pron_pl), h('div', { class: 'hint' }, `${w.pl} · ${w.en}`)))),
     h('button', { class: 'btn primary big', onclick: finish }, 'Koniec na dziś ✓')));
 }

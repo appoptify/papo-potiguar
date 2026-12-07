@@ -57,8 +57,8 @@ const test: View = (root) => {
   }
 
   async function testListen(lang: SttLang, id: string, prompt: string) {
-    setStatus(id, '🎤 mów teraz: ' + prompt);
-    const r = await listen(lang, { timeoutMs: 5000, extendMs: 7000, onInterim: (t) => setStatus(id, '🎤 ' + t) });
+    setStatus(id, 'mów teraz: ' + prompt);
+    const r = await listen(lang, { timeoutMs: 5000, extendMs: 7000, onInterim: (t) => setStatus(id, '' + t) });
     const st = judgeStt(r);
     if (st !== 'unknown') setSttStatus(st);
     const msg = r.text ? `„${r.text}”` + (r.alternatives.length > 1 ? ` (warianty: ${r.alternatives.slice(0, 4).join(' | ')})` : '') : sttErrorPl(r.error) || 'cisza (start: ' + (r.started ? 'tak' : 'nie') + ')';
@@ -157,17 +157,17 @@ const test: View = (root) => {
         h('h2', null, '1. Dźwięk'),
         row('Odtwórz plik MP3', 'mp3', btn('▶︎ MP3', testMp3)),
         row('Bip / dobrze / źle', 'snd', btn('bip', () => playSound('bip')), btn('✓', () => playSound('ok')), btn('✗', () => playSound('err'))),
-        row('Głos PL (iOS)', 'pl', btn('🔊 PL', () => testVoice('pl-PL', 'Dzień dobry, Radek. Zaczynamy naukę.', 'pl'))),
-        row('Głos EN (iOS)', 'en', btn('🔊 EN', () => testVoice('en-US', 'Good morning. Let us start.', 'en'))),
-        row('Głos PT (tymczasowy lektor)', 'pt', btn('🔊 PT', () => testVoice('pt-BR', 'Oxe, tudo bom? Bora pra praia!', 'pt'))),
+        row('Głos PL (iOS)', 'pl', btn('PL', () => testVoice('pl-PL', 'Dzień dobry, Radek. Zaczynamy naukę.', 'pl'))),
+        row('Głos EN (iOS)', 'en', btn('EN', () => testVoice('en-US', 'Good morning. Let us start.', 'en'))),
+        row('Głos PT (tymczasowy lektor)', 'pt', btn('PT', () => testVoice('pt-BR', 'Oxe, tudo bom? Bora pra praia!', 'pt'))),
         row('Lista głosów', 'voices', btn('pokaż', voicesList)),
       ),
       h('section', { class: 'card-box' },
         h('h2', null, '2. Mikrofon i rozpoznawanie'),
-        row('Mikrofon (poziom 3 s)', 'mic', btn('🎙 test', testMic)),
-        row('Nasłuch pt-BR — powiedz „obrigado”', 'ptbr', btn('🎤 PT', () => testListen('pt-BR', 'ptbr', 'obrigado'))),
-        row('Nasłuch pl-PL — powiedz „dziękuję”', 'plpl', btn('🎤 PL', () => testListen('pl-PL', 'plpl', 'dziękuję'))),
-        row('Nasłuch en-US — powiedz „thank you”', 'enus', btn('🎤 EN', () => testListen('en-US', 'enus', 'thank you'))),
+        row('Mikrofon (poziom 3 s)', 'mic', btn('test', testMic)),
+        row('Nasłuch pt-BR — powiedz „obrigado”', 'ptbr', btn('PT', () => testListen('pt-BR', 'ptbr', 'obrigado'))),
+        row('Nasłuch pl-PL — powiedz „dziękuję”', 'plpl', btn('PL', () => testListen('pl-PL', 'plpl', 'dziękuję'))),
+        row('Nasłuch en-US — powiedz „thank you”', 'enus', btn('EN', () => testListen('en-US', 'enus', 'thank you'))),
       ),
       h('section', { class: 'card-box' },
         h('h2', null, '3. Tryb Auto — próba'),
@@ -183,7 +183,7 @@ const test: View = (root) => {
       ),
       h('section', { class: 'card-box' },
         h('h2', null, 'Wyniki'),
-        row('Kopiuj raport do schowka', 'copy', btn('📋 kopiuj', copyReport, 'primary')),
+        row('Kopiuj raport do schowka', 'copy', btn('kopiuj', copyReport, 'primary')),
         logEl,
         h('p', { class: 'hint' }, `Wyniki rozpoznawania zapisują się osobno dla trybu „${modeKey()}” i Tryb Auto użyje ich do wyboru planu awaryjnego.`),
       ),

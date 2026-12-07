@@ -1,5 +1,6 @@
 /** Fiszki w stylu „Tinder”: tap = obrót, swipe → Sabia / ← Não sabia, przyciski, klawiatura, 🎤. */
 import { h, clear, sleep } from '../lib/dom';
+import { icon } from '../lib/icons';
 import { loadWords, wordById } from '../lib/data';
 import * as store from '../lib/store';
 import { Queue, type QItem } from '../lib/session';
@@ -46,7 +47,7 @@ export async function mountFlashcards(host: HTMLElement, opts: FlashOpts): Promi
   const heard = h('div', { class: 'fc-heard', 'aria-live': 'polite' });
   const btnNo = h('button', { class: 'btn coral fc-btn', 'aria-label': 'Nie wiedziałem', onclick: () => answer(false) }, '✗ Não sabia');
   const btnYes = h('button', { class: 'btn primary fc-btn', 'aria-label': 'Wiedziałem', onclick: () => answer(true) }, '✓ Sabia!');
-  const btnMic = h('button', { class: 'btn fc-mic', 'aria-label': 'Powiedz po portugalsku', onclick: () => sayIt() }, '🎤 Powiedz');
+  const btnMic = h('button', { class: 'btn fc-mic', 'aria-label': 'Powiedz po portugalsku', onclick: () => sayIt() }, icon('mic'), ' Powiedz');
   const btnNext = h('button', { class: 'btn primary fc-btn wide', onclick: () => introDone() }, 'Dalej →');
   const exToggle = h('button', { class: 'chip', 'aria-pressed': String(showExamples), onclick: () => { showExamples = !showExamples; exToggle.setAttribute('aria-pressed', String(showExamples)); exToggle.textContent = showExamples ? 'Zdania: wł.' : 'Zdania: wył.'; store.saveSettings({ showExamples }); if (current) renderCard(); } }, showExamples ? 'Zdania: wł.' : 'Zdania: wył.');
   const controls = h('div', { class: 'fc-controls' });
@@ -59,17 +60,17 @@ export async function mountFlashcards(host: HTMLElement, opts: FlashOpts): Promi
   };
 
   const ptSide = (w: Word) => h('div', { class: 'fc-pt' },
-    h('div', { class: 'fc-pt-word', lang: 'pt-BR' }, w.pt, ' ', h('button', { class: 'icon-btn', 'aria-label': 'Odtwórz', onclick: (e: Event) => { e.stopPropagation(); sayPt(w.pt, w.audio); } }, '🔊')),
+    h('div', { class: 'fc-pt-word', lang: 'pt-BR' }, w.pt, ' ', h('button', { class: 'icon-btn', 'aria-label': 'Odtwórz', onclick: (e: Event) => { e.stopPropagation(); sayPt(w.pt, w.audio); } }, icon('speaker'))),
     s.showPron ? h('div', { class: 'fc-pron' }, '„' + w.pron_pl + '”') : null,
     w.region !== 'geral' ? h('span', { class: 'tag ' + w.region }, w.region === 'natal' ? 'Natal' : 'Nordeste') : null,
   );
   const plSide = (w: Word) => h('div', { class: 'fc-pl' }, h('span', { class: 'fc-pl-word' }, w.pl), h('span', { class: 'fc-dot' }, ' · '), h('span', { class: 'fc-en', lang: 'en' }, w.en));
   const extras = (w: Word) => h('div', { class: 'fc-extra' },
     showExamples ? h('div', { class: 'fc-ex' },
-      h('div', { class: 'fc-ex-pt', lang: 'pt-BR' }, w.ex_pt, ' ', h('button', { class: 'icon-btn small', 'aria-label': 'Odtwórz zdanie', onclick: (e: Event) => { e.stopPropagation(); sayPt(w.ex_pt, w.ex_audio); } }, '🔊')),
+      h('div', { class: 'fc-ex-pt', lang: 'pt-BR' }, w.ex_pt, ' ', h('button', { class: 'icon-btn small', 'aria-label': 'Odtwórz zdanie', onclick: (e: Event) => { e.stopPropagation(); sayPt(w.ex_pt, w.ex_audio); } }, icon('speaker'))),
       s.showPron ? h('div', { class: 'fc-ex-pron' }, w.ex_pron_pl) : null,
       h('div', { class: 'fc-ex-pl' }, w.ex_pl)) : null,
-    w.note ? h('div', { class: 'fc-note' }, 'ℹ️ ' + w.note) : null,
+    w.note ? h('div', { class: 'fc-note' }, 'Wskazówka: ' + w.note) : null,
   );
 
   function renderCard() {
@@ -80,7 +81,7 @@ export async function mountFlashcards(host: HTMLElement, opts: FlashOpts): Promi
     let card: HTMLElement;
     if (item.intro) {
       card = h('div', { class: 'flashcard intro', tabindex: '0' },
-        h('div', { class: 'fc-face' }, h('div', { class: 'fc-label' }, '✨ Nowe słówko'), plSide(w), ptSide(w), extras(w)));
+        h('div', { class: 'fc-face' }, h('div', { class: 'fc-label' }, 'Nowe słówko'), plSide(w), ptSide(w), extras(w)));
     } else {
       const front = h('div', { class: 'fc-face front' }, h('div', { class: 'fc-label' }, isPl ? 'Jak to powiedzieć po portugalsku?' : 'Co to znaczy?'), isPl ? plSide(w) : ptSide(w), h('div', { class: 'fc-tap' }, 'stuknij, żeby obrócić'));
       const back = h('div', { class: 'fc-face back' }, isPl ? ptSide(w) : plSide(w), h('div', { class: 'fc-small' }, isPl ? plSide(w) : ptSide(w)), extras(w));
@@ -162,11 +163,11 @@ export async function mountFlashcards(host: HTMLElement, opts: FlashOpts): Promi
     const w = current.word;
     const target = current.item.dir === 'pl2pt' ? 'pt-BR' : 'pl-PL';
     const accepted = current.item.dir === 'pl2pt' ? w.accept_pt : [...w.accept_pl, ...w.accept_en];
-    btnMic.textContent = '🎤 Słucham…'; btnMic.classList.add('listening');
+    btnMic.replaceChildren(icon('mic'), ' Słucham…'); btnMic.classList.add('listening');
     stopSpeaking();
     let r = await listen(target, { timeoutMs: s.autoAnswerSec * 1000 });
     if (current.item.dir === 'pt2pl' && !r.text && !r.error) r = await listen('en-US', { timeoutMs: s.autoAnswerSec * 1000 });
-    btnMic.textContent = '🎤 Powiedz'; btnMic.classList.remove('listening');
+    btnMic.replaceChildren(icon('mic'), ' Powiedz'); btnMic.classList.remove('listening');
     if (!r.text) { heard.textContent = sttErrorPl(r.error) || 'Nic nie usłyszałem — spróbuj jeszcze raz.'; return; }
     const b = bestScore([r.text, ...r.alternatives], accepted);
     const ok = b.score >= s.threshold;

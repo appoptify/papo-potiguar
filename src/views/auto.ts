@@ -1,5 +1,6 @@
-/** Tryb Auto 🚗 — po „Start” wszystko głosem (SPEC 4). */
+/** Tryb Auto — po „Start” wszystko głosem (SPEC 4). */
 import { h, clear, sleep } from '../lib/dom';
+import { icon } from '../lib/icons';
 import type { View } from '../router';
 import * as store from '../lib/store';
 import { loadWords, loadLessons, wordById } from '../lib/data';
@@ -44,7 +45,7 @@ const auto: View = async (root, params) => {
     h('input', { type: 'checkbox', checked: listenOnly, disabled: !micPossible && !s.autoListenOnly ? true : undefined, onchange: (e: Event) => { listenOnly = (e.target as HTMLInputElement).checked; } }));
 
   root.append(h('main', { class: 'page auto-start' },
-    h('header', { class: 'topbar' }, h('a', { href: '#/', class: 'back', 'aria-label': 'Wróć' }, '←'), h('h1', null, 'Tryb Auto 🚗')),
+    h('header', { class: 'topbar' }, h('a', { href: '#/', class: 'back', 'aria-label': 'Wróć' }, '←'), h('h1', null, 'Tryb Auto')),
     h('p', { class: 'auto-summary' }, `Dziś: ${due} powtórek · ${newCount} nowych słówek${store.isReviewDay() ? ' (dzień powtórki)' : ''}`),
     warnSafari ? h('div', { class: 'banner warn' },
       h('div', null, h('strong', null, sttStatus === 'fail' ? 'Rozpoznawanie mowy nie działa w trybie ekranu głównego.' : 'Na iPhonie rozpoznawanie mowy może nie działać z ekranu głównego.'),
@@ -67,12 +68,12 @@ const auto: View = async (root, params) => {
     const phaseEl = h('div', { class: 'auto-phase' }, 'Start');
     const wordEl = h('div', { class: 'auto-word' }, 'Bora!');
     const subEl = h('div', { class: 'auto-sub' }, '');
-    const micEl = h('div', { class: 'auto-mic', 'aria-hidden': 'true' }, '🎤');
+    const micEl = h('div', { class: 'auto-mic', 'aria-hidden': 'true' }, icon('mic'));
     const barFill = h('div', { class: 'bar-fill' });
     const info = h('div', { class: 'auto-info', 'aria-live': 'polite' }, '');
     const resumeBtn = h('button', { class: 'auto-go resume hidden', 'aria-label': 'Wznów' }, h('span', null, 'Wznów'));
-    const pauseBtn = h('button', { class: 'btn small', onclick: () => { pauseRequested = true; controller?.abort(); } }, '⏸ Pauza');
-    const endBtn = h('button', { class: 'btn small coral', onclick: () => { endRequested = true; controller?.abort(); } }, '⏹ Koniec');
+    const pauseBtn = h('button', { class: 'btn small', onclick: () => { pauseRequested = true; controller?.abort(); } }, icon('pause'), ' Pauza');
+    const endBtn = h('button', { class: 'btn small coral', onclick: () => { endRequested = true; controller?.abort(); } }, icon('stop'), ' Koniec');
     clear(root);
     root.append(h('main', { class: 'page auto-run' },
       h('div', { class: 'auto-head' }, phaseEl, h('div', { class: 'bar' }, barFill)),
@@ -124,7 +125,7 @@ const auto: View = async (root, params) => {
 
     async function waitResume(): Promise<void> {
       pauseRequested = false;
-      phaseEl.textContent = '⏸ Pauza';
+      phaseEl.textContent = 'Pauza';
       setWord('Pauza', listenOnly ? 'Stuknij „Wznów” na postoju' : 'Powiedz „dalej”');
       resumeBtn.classList.remove('hidden');
       let resolveTap: () => void = () => {};

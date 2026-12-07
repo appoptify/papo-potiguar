@@ -58,7 +58,7 @@ const settings: View = async (root) => {
   root.append(h('main', { class: 'page settings' }, topbar('Ustawienia'),
     h('section', { class: 'card-box' }, h('h2', null, 'Fiszki'),
       select('Kierunek', 'cardDir'), toggle('Przykładowe zdania', 'showExamples'), toggle('Wymowa po polsku', 'showPron')),
-    h('section', { class: 'card-box' }, h('h2', null, 'Tryb Auto 🚗'),
+    h('section', { class: 'card-box' }, h('h2', null, 'Tryb Auto'),
       range('Czas na odpowiedź', 'autoAnswerSec', 3, 8, 1, (v) => v + ' s'),
       select('Kierunek', 'autoDir'),
       toggle('Czytaj też po angielsku', 'autoReadEnglish'),
@@ -78,7 +78,7 @@ const settings: View = async (root) => {
         h('button', { class: 'btn', onclick: () => fileInput.click() }, '⬇︎ Wczytaj postępy'), fileInput),
       h('p', { class: 'hint' }, 'Na iPhonie wybierz „Zachowaj w Plikach” → iCloud Drive. Wczytanie zastępuje postępy na tym urządzeniu.')),
     h('section', { class: 'card-box' }, h('h2', null, 'Diagnostyka'),
-      h('a', { class: 'btn', href: '#/test' }, '🔧 Test dźwięku i mikrofonu')),
+      h('a', { class: 'btn', href: '#/test' }, 'Test dźwięku i mikrofonu')),
     h('p', { class: 'hint center' }, 'Papo Potiguar · dane zostają na tym urządzeniu'),
   ));
 };

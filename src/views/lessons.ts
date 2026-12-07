@@ -1,5 +1,6 @@
 /** Lista lekcji i odtwarzacz lekcji: dialog → shadowing → odgrywanie ról → dryl (SPEC 2.4). */
 import { h, clear, sleep } from '../lib/dom';
+import { icon } from '../lib/icons';
 import type { View } from '../router';
 import { topbar, toast } from './ui';
 import * as store from '../lib/store';
@@ -28,7 +29,7 @@ export const lessonList: View = async (root) => {
             h('span', { class: 'lesson-num' }, done.has(l.id) ? '✓' : String(i + 1)),
             h('span', { class: 'lesson-txt' }, h('strong', null, l.title_pl), h('small', null, l.situation)))
         : h('div', { class: 'lesson-item locked', 'aria-disabled': 'true' },
-            h('span', { class: 'lesson-num' }, '🔒'),
+            h('span', { class: 'lesson-num' }, icon('lock')),
             h('span', { class: 'lesson-txt' }, h('strong', null, l.title_pl), h('small', null, `odblokuje się po ${l.requires_rank} słówkach`))));
     }))));
 };
@@ -52,7 +53,7 @@ export const lessonPlayer: View = async (root, params) => {
 
   const lineEl = (l: Lesson['lines'][number], i: number, hidePt = false) => h('div', { class: 'line line-' + l.speaker, 'data-i': String(i) },
     h('div', { class: 'line-who' }, lesson.speakers?.[l.speaker] ?? l.speaker),
-    h('div', { class: 'line-pt' + (hidePt ? ' hidden' : ''), lang: 'pt-BR' }, l.pt, ' ', h('button', { class: 'icon-btn small', 'aria-label': 'Odtwórz kwestię', onclick: () => sayPt(l.pt, l.audio, { pitch: l.speaker === 'A' ? 1 : 1.12 }) }, '🔊')),
+    h('div', { class: 'line-pt' + (hidePt ? ' hidden' : ''), lang: 'pt-BR' }, l.pt, ' ', h('button', { class: 'icon-btn small', 'aria-label': 'Odtwórz kwestię', onclick: () => sayPt(l.pt, l.audio, { pitch: l.speaker === 'A' ? 1 : 1.12 }) }, icon('speaker'))),
     showPron && !hidePt ? h('div', { class: 'line-pron' }, l.pron_pl) : null,
     h('div', { class: 'line-pl' }, l.pl));
   const highlight = (i: number) => body.querySelectorAll('.line').forEach((el) => el.classList.toggle('active', (el as HTMLElement).dataset.i === String(i)));
@@ -75,7 +76,7 @@ export const lessonPlayer: View = async (root, params) => {
     if (stage === 'dialog') {
       let playing = false;
       const list = h('div', { class: 'dialog' }, ...lesson!.lines.map((l, i) => lineEl(l, i)));
-      body.append(h('p', { class: 'hint' }, 'Posłuchaj całego dialogu. Stuknij 🔊 przy kwestii, żeby ją powtórzyć.'),
+      body.append(h('p', { class: 'hint' }, 'Posłuchaj całego dialogu. Stuknij głośnik przy kwestii, żeby ją powtórzyć.'),
         h('div', { class: 'row-btns' },
           h('button', { class: 'btn primary', onclick: async () => { if (playing) return; playing = true; unlockAudio(); unlockSpeech(); await playLines(lesson!.lines, highlight, () => alive && stage === 'dialog'); playing = false; } }, '▶︎ Odtwórz dialog'),
           h('button', { class: 'btn', onclick: nextStage }, 'Dalej →')),
@@ -117,8 +118,8 @@ export const lessonPlayer: View = async (root, params) => {
               el.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
               await playSound('bip');
               if (sttSupported()) {
-                status.textContent = '🎤 Twoja kolej…';
-                const r = await sayAndCheck('pt-BR', [l.pt], { threshold: Math.min(0.6, store.getSettings().threshold), timeoutMs: 6000, onInterim: (t) => { status.textContent = '🎤 ' + t; } });
+                status.replaceChildren(icon('mic'), ' Twoja kolej…');
+                const r = await sayAndCheck('pt-BR', [l.pt], { threshold: Math.min(0.6, store.getSettings().threshold), timeoutMs: 6000, onInterim: (t) => { status.replaceChildren(icon('mic'), ' ' + t); } });
                 status.textContent = r.message; status.className = 'drill-result ' + (r.ok ? 'ok' : 'bad');
                 await playSound(r.ok ? 'ok' : 'err');
               } else { status.textContent = 'Powiedz na głos…'; await sleep(2500 + l.pt.length * 60); }
@@ -136,7 +137,7 @@ export const lessonPlayer: View = async (root, params) => {
   }
 
   root.append(h('main', { class: 'page lesson' }, topbar(lesson.title_pl, back),
-    h('p', { class: 'situation' }, '📍 ' + lesson.situation), tabs, body));
+    h('p', { class: 'situation' }, '' + lesson.situation), tabs, body));
   renderTabs(); renderStage();
   return () => { alive = false; stageCleanup?.(); stopSpeaking(); stopAudio(); };
 };

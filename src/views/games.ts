@@ -1,5 +1,6 @@
 /** Mini-gry do zapamiętywania (#/gry). Bez punktów, serii i rankingów — tylko informacja zwrotna. */
 import { h, clear, sleep } from '../lib/dom';
+import { icon } from '../lib/icons';
 import type { View } from '../router';
 import { topbar } from './ui';
 import * as store from '../lib/store';
@@ -11,12 +12,12 @@ import { gamePool, makeMatch, makeQuiz, makeScramble, scrambleCorrect, makeCloze
 
 export type GameType = 'pary' | 'sluch' | 'zdanie' | 'luka' | 'pf' | 'dyktando';
 export const GAMES: { id: GameType; icon: string; title: string; desc: string }[] = [
-  { id: 'pary', icon: '🧩', title: 'Dopasuj pary', desc: 'Połącz słówko PT z jego znaczeniem.' },
-  { id: 'sluch', icon: '👂', title: 'Ze słuchu', desc: 'Posłuchaj i wybierz znaczenie.' },
-  { id: 'luka', icon: '✏️', title: 'Uzupełnij lukę', desc: 'Wstaw brakujące słowo do zdania.' },
-  { id: 'zdanie', icon: '🔀', title: 'Ułóż zdanie', desc: 'Ułóż rozsypane słowa w zdanie.' },
-  { id: 'pf', icon: '⚖️', title: 'Prawda czy fałsz?', desc: 'Czy tłumaczenie pasuje? Szybko!' },
-  { id: 'dyktando', icon: '⌨️', title: 'Dyktando', desc: 'Posłuchaj i napisz po portugalsku.' },
+  { id: 'pary', icon: 'I', title: 'Dopasuj pary', desc: 'Połącz słówko PT z jego znaczeniem.' },
+  { id: 'sluch', icon: 'II', title: 'Ze słuchu', desc: 'Posłuchaj i wybierz znaczenie.' },
+  { id: 'luka', icon: 'III', title: 'Uzupełnij lukę', desc: 'Wstaw brakujące słowo do zdania.' },
+  { id: 'zdanie', icon: 'IV', title: 'Ułóż zdanie', desc: 'Ułóż rozsypane słowa w zdanie.' },
+  { id: 'pf', icon: 'V', title: 'Prawda czy fałsz?', desc: 'Czy tłumaczenie pasuje? Szybko!' },
+  { id: 'dyktando', icon: 'VI', title: 'Dyktando', desc: 'Posłuchaj i napisz po portugalsku.' },
 ];
 
 /** Uruchamia jedną rundę gry w kontenerze. onDone — po zakończeniu rundy. */
@@ -41,7 +42,7 @@ export async function mountGame(host: HTMLElement, type: GameType, onDone?: () =
       h('p', null, `Przećwiczone słówka: ${practiced.size}.`),
       h('div', { class: 'row-btns center-row' },
         onDone ? h('button', { class: 'btn primary big', onclick: onDone }, 'Dalej →')
-          : h('button', { class: 'btn primary', onclick: () => { clear(host); mountGame(host, type); } }, '🔁 Jeszcze raz'),
+          : h('button', { class: 'btn primary', onclick: () => { clear(host); mountGame(host, type); } }, 'Jeszcze raz'),
         onDone ? null : h('a', { class: 'btn', href: '#/gry' }, 'Inna gra'))));
   }
 
@@ -79,7 +80,7 @@ export async function mountGame(host: HTMLElement, type: GameType, onDone?: () =
       const word = h('div', { class: 'g-hidden', lang: 'pt-BR' }, '?');
       area.append(h('div', { class: 'card-box g-card' },
         h('div', { class: 'muted' }, `${i + 1} / ${items.length} — co słyszysz?`),
-        h('button', { class: 'btn big teal', onclick: () => sayPt(q.word.pt, q.word.audio) }, '🔊 Posłuchaj jeszcze raz'),
+        h('button', { class: 'btn big teal', onclick: () => sayPt(q.word.pt, q.word.audio) }, icon('speaker'), ' Posłuchaj jeszcze raz'),
         word,
         h('div', { class: 'options' }, ...q.options.map((o) => {
           const b = h('button', { class: 'option' }, o.pl, h('small', null, o.en));
@@ -223,7 +224,7 @@ export async function mountGame(host: HTMLElement, type: GameType, onDone?: () =
       input.addEventListener('keydown', (e) => { if (e.key === 'Enter') (area.querySelector('.g-card .btn.primary') as HTMLButtonElement)?.click(); });
       area.append(h('div', { class: 'card-box g-card' },
         h('div', { class: 'muted' }, `${i + 1} / ${items.length} — napisz, co słyszysz`),
-        h('button', { class: 'btn big teal', onclick: () => sayPt(w.pt, w.audio) }, '🔊 Posłuchaj'),
+        h('button', { class: 'btn big teal', onclick: () => sayPt(w.pt, w.audio) }, icon('speaker'), ' Posłuchaj'),
         h('div', { class: 'hint' }, 'Podpowiedź: ' + w.pl),
         input, result, h('div', { class: 'row-btns' }, check)));
       await sleep(250); if (alive) sayPt(w.pt, w.audio);
@@ -249,6 +250,6 @@ export const gameRun: View = async (root, params) => {
   const type = (params.get('typ') as GameType) || 'pary';
   const g = GAMES.find((x) => x.id === type) || GAMES[0];
   const host = h('div');
-  root.append(h('main', { class: 'page' }, topbar(g.icon + ' ' + g.title, '#/gry'), host));
+  root.append(h('main', { class: 'page' }, topbar(g.title, '#/gry'), host));
   return mountGame(host, g.id);
 };
