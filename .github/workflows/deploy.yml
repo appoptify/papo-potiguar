@@ -1,0 +1,53 @@
+# Deploy na GitHub Pages — z bezpiecznikami (limit czasu, brak równoległych
+# uruchomień, brak harmonogramu, workflow nigdy nie pushuje = nie wywoła sam siebie).
+# Claude Code: możesz zaktualizować wersje akcji do najnowszych, ale NIE usuwaj bezpieczników.
+# Tylko standardowy runner `ubuntu-latest` (w publicznym repo darmowy). Żadnych większych
+# runnerów, macierzy (matrix), harmonogramów (schedule) ani osobnych workflow z testami —
+# testy Claude Code uruchamia u siebie, nie w GitHub Actions.
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+    # zmiany tylko w dokumentach nie uruchamiają deployu
+    paths-ignore:
+      - '**.md'
+      - 'docs/**'
+      - 'budget/**'
+      - '.claude/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    # nie uruchamiaj, dopóki nie ma projektu Vite (paczka startowa ma same dokumenty)
+    if: ${{ hashFiles('package.json') != '' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+        timeout-minutes: 4
+      - run: npm run build
+        timeout-minutes: 3
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - id: deployment
+        uses: actions/deploy-pages@v4
