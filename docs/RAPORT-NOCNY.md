@@ -133,3 +133,9 @@ Pełna talia: `public/data/words.json` (źródło do poprawek: `data/words/batch
 4. Nie trzeba zmieniać ścieżek w skrypcie — dane mają pola `audio` / `ex_audio` / `lines[].audio` / `drill[].audio`, których skrypt oczekuje.
 
 Źródła (modele): [ElevenLabs — Models](https://elevenlabs.io/docs/overview/models), [ElevenLabs — Create speech (API)](https://elevenlabs.io/docs/api-reference/text-to-speech/convert)
+
+
+## Etap 2 (druga część nocy)
+- **Treść**: sprawdzone wszystkie 1000 słówek i zdań — każde ma tłumaczenie PL/EN, wymowę, przykład PT/PL/EN i wymowę przykładu; 0 form z Portugalii (szukałem m.in. autocarro, comboio, telemóvel, pequeno-almoço, casa de banho, fixe, rapariga, „estás a fazer”); 2 zdublowane zdania przykładowe zastąpione nowymi.
+- **Mini-gry** (`#/gry`, przycisk „🎲 Gry” na starcie): dopasuj pary, ze słuchu, uzupełnij lukę, ułóż zdanie, prawda czy fałsz, dyktando. Bez punktów — tylko dźwięk ok/błąd i „Przećwiczone słówka: N”. Gry nie ruszają FSRS. Codziennie inna gra jako krok „Mini-gra” w Planie dnia (~4 min). 9 nowych testów (razem 36), test w przeglądarce: wszystkie 6 gier przechodzą do końca bez błędów.
+- **Warianty wyglądu do wyboru**: https://claude.ai/artifact/NHaSeSgj69QZbcpVNF14k1 — 3 style × 4 ekrany. Napisz „A”, „B” albo „C” (albo mieszankę), a przerobię apkę.

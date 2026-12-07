@@ -1,6 +1,6 @@
 # Postęp nocnej budowy (dla Claude — czytaj po resecie/kompakcie)
 
-Ostatnia aktualizacja: WSZYSTKO GOTOWE — raport docs/RAPORT-NOCNY.md zacommitowany i wypchnięty. Następny krok: czekać na wyniki testów Radka z iPhone’a / Fazę 5 po kluczu.
+Ostatnia aktualizacja: ETAP 2 GOTOWY (gry + warianty layoutu); czekam na wybór wariantu A/B/C. Wcześniej: WSZYSTKO GOTOWE — raport docs/RAPORT-NOCNY.md zacommitowany i wypchnięty. Następny krok: czekać na wyniki testów Radka z iPhone’a / Fazę 5 po kluczu.
 
 ## Zrobione (wszystko zacommitowane i wypchnięte na main, deploy działa)
 - Faza 0: Vite+TS, PWA, SW (`src/sw-template.js` + wtyczka w vite.config.ts), ikony, `#/test`. Workflow: zaktualizowane wersje akcji Pages (deploy OK od 0fe91b9).
@@ -26,6 +26,6 @@ Ostatnia aktualizacja: WSZYSTKO GOTOWE — raport docs/RAPORT-NOCNY.md zacommito
 
 ## ETAP 2 (prośba Radka po raporcie) — plan
 1. [x] Kontrola treści (OK: 0 form EP, 0 braków, 2 zdublowane zdania poprawione): każde słowo/zdanie kompletne; tylko PT-BR (szukać form z Portugalii: autocarro, comboio, telemóvel, pequeno-almoço, casa de banho, fixe, miúdo, rapariga, estás a fazer…). Poprawić w data/words/batch-XX.txt + lessons.json.
-2. [ ] Mini-gry (#/gry): dopasuj pary, quiz ze słuchu, ułóż zdanie, uzupełnij lukę, dyktando, prawda/fałsz. BEZ punktów/serii/rankingów. Gry nie zmieniają FSRS. Krok „Mini-gra” w Planie dnia. Testy vitest dla logiki gier.
-3. [ ] Warianty layoutów (Canvy brak — robię własne makiety jako artifact/strona do porównania): Start, Fiszka, Tryb Auto, Gry — 3 warianty. Radek wybiera, potem wdrożenie.
-4. [ ] DECYZJE.md, RAPORT-NOCNY.md (dopisać Etap 2), commit+push po każdym punkcie.
+2. [x] Mini-gry (commit 23e01de, wypchnięte) (#/gry): dopasuj pary, quiz ze słuchu, ułóż zdanie, uzupełnij lukę, dyktando, prawda/fałsz. BEZ punktów/serii/rankingów. Gry nie zmieniają FSRS. Krok „Mini-gra” w Planie dnia. Testy vitest dla logiki gier.
+3. [x] Warianty layoutów — płótno https://claude.ai/artifact/NHaSeSgj69QZbcpVNF14k1 (12 ekranów: A Sol de Natal, B Mar à noite, C Cordel). CZEKA na wybór Radka → (Canvy brak — robię własne makiety jako artifact/strona do porównania): Start, Fiszka, Tryb Auto, Gry — 3 warianty. Radek wybiera, potem wdrożenie.
+4. [x] DECYZJE.md, RAPORT-NOCNY.md (dopisać Etap 2), commit+push po każdym punkcie.

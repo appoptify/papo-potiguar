@@ -56,3 +56,6 @@ Decyzje, które nie wynikały wprost ze SPEC. Każdą można zmienić — napisz
 39. **Aktualizacja apki**: nowy service worker przejmuje stronę i apka przeładowuje się raz — ale nigdy w trakcie jazdy w Trybie Auto.
 40. **Mini-gry (#/gry)** — 6 gier: dopasuj pary, ze słuchu, uzupełnij lukę, ułóż zdanie, prawda/fałsz, dyktando. Bez punktów, serii i rankingów (zasada 5) — tylko dźwięk ok/błąd i podsumowanie „Przećwiczone słówka: N”. Gry **nie zmieniają FSRS** (to ćwiczenie dodatkowe; ocenę pamięci robią fiszki). Pula: ostatnio poznane słówka (do 60), uzupełniana pierwszymi wg rangi, gdy poznanych jest mało.
 41. **Krok „Mini-gra” w Planie dnia** (~4 min) przed wyzwaniem mówienia; gra zmienia się co dzień nauki (rotacja 6 gier). Dyktando zalicza od 80% podobieństwa (literówki/akcenty nie blokują).
+
+## Etap 2 — wygląd
+42. **Warianty layoutu zamiast Canvy**: nie mam dostępu do Canvy, więc zrobiłem płótno z makietami (Claude Design, prywatne dla Radka): 3 warianty × 4 ekrany (Start, Fiszka, Tryb Auto, Gry) — A „Sol de Natal” (obecny styl, dopracowany), B „Mar à noite” (ciemny, dolny pasek nawigacji, duży kontrast — dobry do auta), C „Cordel” (papier, czerń i czerwień, jak nordestyńskie broszury). Apka zostaje na wariancie A, dopóki Radek nie wybierze. Makiety można wysłać do Canvy z menu płótna (Share › Export › Send to).
