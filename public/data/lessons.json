@@ -1,0 +1,5523 @@
+[
+ {
+  "id": "l01",
+  "title_pl": "Oi! Pierwsze spotkanie na plaży",
+  "situation": "Na plaży w Ponta Negra",
+  "requires_rank": 25,
+  "speakers": {
+   "A": "Rafa (znajomy z Natal)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "Oi! Tudo bem?",
+    "pl": "Cześć! Jak się masz?",
+    "en": "Hi! How are you?",
+    "pron_pl": "oj! TU-du bẽj?",
+    "audio": "audio/l/l01-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Oi! Tudo bem. E você?",
+    "pl": "Cześć! Dobrze. A ty?",
+    "en": "Hi! I'm good. And you?",
+    "pron_pl": "oj! TU-du bẽj. i vo-SE?",
+    "audio": "audio/l/l01-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Tudo bem! Eu sou o Rafa.",
+    "pl": "Dobrze! Jestem Rafa.",
+    "en": "Good! I'm Rafa.",
+    "pron_pl": "TU-du bẽj! ew so u HA-fa.",
+    "audio": "audio/l/l01-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "E eu sou o Radek.",
+    "pl": "A ja jestem Radek.",
+    "en": "And I'm Radek.",
+    "pron_pl": "i ew so u RA-dek.",
+    "audio": "audio/l/l01-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Radek? Oxe! E você tá bem aqui?",
+    "pl": "Radek? Ooo! I dobrze ci tutaj?",
+    "en": "Radek? Oh! And are you doing well here?",
+    "pron_pl": "RA-dek? O-szi! i vo-SE ta bẽj a-KI?",
+    "audio": "audio/l/l01-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Sim! Aqui é muito bom!",
+    "pl": "Tak! Tutaj jest bardzo dobrze!",
+    "en": "Yes! It's really nice here!",
+    "pron_pl": "sĩ! a-KI e MŨJ-tu bõ!",
+    "audio": "audio/l/l01-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Eita, é! Aqui é tudo de bom!",
+    "pl": "No pewnie! Tutaj wszystko jest super!",
+    "en": "Oh yeah! Everything's great here!",
+    "pron_pl": "EJ-ta, e! a-KI e TU-du di bõ!",
+    "audio": "audio/l/l01-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Isso! Muito bom!",
+    "pl": "No właśnie! Bardzo dobrze!",
+    "en": "Exactly! Really good!",
+    "pron_pl": "I-su! MŨJ-tu bõ!",
+    "audio": "audio/l/l01-08.mp3"
+   }
+  ],
+  "pattern": "Oi, ___! Tudo bem?",
+  "pattern_pl": "Cześć, ___! Jak się masz?",
+  "drill": [
+   {
+    "pl": "Cześć, Rafa! Jak się masz?",
+    "en": "Hi, Rafa! How are you?",
+    "pt": "Oi, Rafa! Tudo bem?",
+    "accept_pt": [
+     "Rafa, tudo bem?",
+     "Oi, Rafa!"
+    ],
+    "audio": "audio/d/l01-1.mp3"
+   },
+   {
+    "pl": "Cześć, Bia! Jak się masz?",
+    "en": "Hi, Bia! How are you?",
+    "pt": "Oi, Bia! Tudo bem?",
+    "accept_pt": [
+     "Bia, tudo bem?",
+     "Oi, Bia!"
+    ],
+    "audio": "audio/d/l01-2.mp3"
+   },
+   {
+    "pl": "Cześć, Thiago! Jak się masz?",
+    "en": "Hi, Thiago! How are you?",
+    "pt": "Oi, Thiago! Tudo bem?",
+    "accept_pt": [
+     "Thiago, tudo bem?",
+     "Oi, Thiago!"
+    ],
+    "audio": "audio/d/l01-3.mp3"
+   },
+   {
+    "pl": "Cześć, Júlia! Jak się masz?",
+    "en": "Hi, Júlia! How are you?",
+    "pt": "Oi, Júlia! Tudo bem?",
+    "accept_pt": [
+     "Júlia, tudo bem?",
+     "Oi, Júlia!"
+    ],
+    "audio": "audio/d/l01-4.mp3"
+   },
+   {
+    "pl": "Dzień dobry, panie Zé! Jak się pan ma?",
+    "en": "Hi, Mr. Zé! How are you?",
+    "pt": "Oi, Seu Zé! Tudo bem?",
+    "accept_pt": [
+     "Seu Zé, tudo bem?",
+     "Oi, Seu Zé!"
+    ],
+    "audio": "audio/d/l01-5.mp3"
+   },
+   {
+    "pl": "Dzień dobry, pani Neide! Jak się pani ma?",
+    "en": "Hi, Mrs. Neide! How are you?",
+    "pt": "Oi, Dona Neide! Tudo bem?",
+    "accept_pt": [
+     "Dona Neide, tudo bem?",
+     "Oi, Dona Neide!"
+    ],
+    "audio": "audio/d/l01-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l02",
+  "title_pl": "Cadê o Rafa? Szukamy znajomych",
+  "situation": "Na zatłoczonej plaży w Ponta Negra",
+  "requires_rank": 50,
+  "speakers": {
+   "A": "Bia (znajoma Rafy)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "Oi, Radek! Tudo bem?",
+    "pl": "Cześć, Radek! Jak tam?",
+    "en": "Hi, Radek! How's it going?",
+    "pron_pl": "oj, RA-dek! TU-du bẽj?",
+    "audio": "audio/l/l02-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Tudo bem! Cadê o Rafa?",
+    "pl": "Dobrze! Gdzie jest Rafa?",
+    "en": "Good! Where's Rafa?",
+    "pron_pl": "TU-du bẽj! ka-DE u HA-fa?",
+    "audio": "audio/l/l02-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "O Rafa? Tá com o Thiago.",
+    "pl": "Rafa? Jest z Thiago.",
+    "en": "Rafa? He's with Thiago.",
+    "pron_pl": "u HA-fa? ta kõ u ti-A-gu.",
+    "audio": "audio/l/l02-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "E onde tá o Thiago?",
+    "pl": "A gdzie jest Thiago?",
+    "en": "And where's Thiago?",
+    "pron_pl": "i Õ-di ta u ti-A-gu?",
+    "audio": "audio/l/l02-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Oxe! Tá com o Rafa!",
+    "pl": "No co ty! Jest z Rafą!",
+    "en": "Come on! He's with Rafa!",
+    "pron_pl": "O-szi! ta kõ u HA-fa!",
+    "audio": "audio/l/l02-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Tá... mas onde?",
+    "pl": "No dobra... ale gdzie?",
+    "en": "Okay... but where?",
+    "pron_pl": "ta... majs Õ-di?",
+    "audio": "audio/l/l02-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Aqui, ó! Rafa! Thiago!",
+    "pl": "Tutaj, patrz! Rafa! Thiago!",
+    "en": "Right here, look! Rafa! Thiago!",
+    "pron_pl": "a-KI, o! HA-fa! ti-A-gu!",
+    "audio": "audio/l/l02-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Eita! Oi, Rafa! Oi, Thiago!",
+    "pl": "O rety! Cześć, Rafa! Cześć, Thiago!",
+    "en": "Whoa! Hi, Rafa! Hi, Thiago!",
+    "pron_pl": "EJ-ta! oj, HA-fa! oj, ti-A-gu!",
+    "audio": "audio/l/l02-08.mp3"
+   }
+  ],
+  "pattern": "Cadê ___?",
+  "pattern_pl": "Gdzie jest ___?",
+  "drill": [
+   {
+    "pl": "Gdzie jest Rafa?",
+    "en": "Where's Rafa?",
+    "pt": "Cadê o Rafa?",
+    "accept_pt": [
+     "cadê Rafa?",
+     "onde tá o Rafa?"
+    ],
+    "audio": "audio/d/l02-1.mp3"
+   },
+   {
+    "pl": "Gdzie jest Bia?",
+    "en": "Where's Bia?",
+    "pt": "Cadê a Bia?",
+    "accept_pt": [
+     "cadê Bia?",
+     "onde tá a Bia?"
+    ],
+    "audio": "audio/d/l02-2.mp3"
+   },
+   {
+    "pl": "Gdzie on jest?",
+    "en": "Where is he?",
+    "pt": "Cadê ele?",
+    "accept_pt": [
+     "onde tá ele?",
+     "onde ele tá?"
+    ],
+    "audio": "audio/d/l02-3.mp3"
+   },
+   {
+    "pl": "Gdzie ona jest?",
+    "en": "Where is she?",
+    "pt": "Cadê ela?",
+    "accept_pt": [
+     "onde tá ela?",
+     "onde ela tá?"
+    ],
+    "audio": "audio/d/l02-4.mp3"
+   },
+   {
+    "pl": "Gdzie jesteś?",
+    "en": "Where are you?",
+    "pt": "Cadê você?",
+    "accept_pt": [
+     "cadê tu?",
+     "onde você tá?"
+    ],
+    "audio": "audio/d/l02-5.mp3"
+   },
+   {
+    "pl": "Gdzie są Thiago i Bia?",
+    "en": "Where are Thiago and Bia?",
+    "pt": "Cadê o Thiago e a Bia?",
+    "accept_pt": [
+     "cadê Thiago e Bia?"
+    ],
+    "audio": "audio/d/l02-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l03",
+  "title_pl": "Tem água de coco? W barraca na plaży",
+  "situation": "Przy barraca de praia w Ponta Negra",
+  "requires_rank": 75,
+  "speakers": {
+   "A": "Seu Zé (barraqueiro)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "Boa tarde! Tudo bom?",
+    "pl": "Dzień dobry! Co słychać?",
+    "en": "Good afternoon! How's it going?",
+    "pron_pl": "BO-a TAH-di! TU-du bõ?",
+    "audio": "audio/l/l03-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Tudo bom! Tem água de coco?",
+    "pl": "Dobrze! Jest woda kokosowa?",
+    "en": "Good! Do you have coconut water?",
+    "pron_pl": "TU-du bõ! tẽj A-gua di KO-ku?",
+    "audio": "audio/l/l03-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Tem, claro! Quer uma?",
+    "pl": "Jest, jasne! Chcesz jedną?",
+    "en": "Sure! Want one?",
+    "pron_pl": "tẽj, KLA-ru! ke(h) U-ma?",
+    "audio": "audio/l/l03-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Quero, por favor. E tem tapioca?",
+    "pl": "Chcę, poproszę. A jest tapioca?",
+    "en": "Yes, please. And do you have tapioca?",
+    "pron_pl": "KE-ru, poh fa-VO(h). i tẽj ta-pi-O-ka?",
+    "audio": "audio/l/l03-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Tapioca não tem, visse? Mas tem camarão!",
+    "pl": "Tapioki nie ma, wiesz? Ale są krewetki!",
+    "en": "No tapioca, you know? But there's shrimp!",
+    "pron_pl": "ta-pi-O-ka nãu tẽj, VI-si? majs tẽj ka-ma-RÃU!",
+    "audio": "audio/l/l03-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Beleza! Quanto custa o camarão?",
+    "pl": "Super! Ile kosztują krewetki?",
+    "en": "Great! How much is the shrimp?",
+    "pron_pl": "be-LE-za! KUÃ-tu KUSZ-ta u ka-ma-RÃU?",
+    "audio": "audio/l/l03-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Trinta. Tá bom?",
+    "pl": "Trzydzieści. Może być?",
+    "en": "Thirty. Okay?",
+    "pron_pl": "TRĨ-ta. ta bõ?",
+    "audio": "audio/l/l03-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Tá bom! Obrigado, visse?",
+    "pl": "Dobra! Dzięki, naprawdę!",
+    "en": "Okay! Thanks a lot!",
+    "pron_pl": "ta bõ! o-bri-GA-du, VI-si?",
+    "audio": "audio/l/l03-08.mp3"
+   }
+  ],
+  "pattern": "Tem ___?",
+  "pattern_pl": "Jest ___? / Macie ___?",
+  "drill": [
+   {
+    "pl": "Jest woda?",
+    "en": "Do you have water?",
+    "pt": "Tem água?",
+    "accept_pt": [
+     "tem água aí?"
+    ],
+    "audio": "audio/d/l03-1.mp3"
+   },
+   {
+    "pl": "Jest woda kokosowa?",
+    "en": "Do you have coconut water?",
+    "pt": "Tem água de coco?",
+    "accept_pt": [
+     "tem coco?"
+    ],
+    "audio": "audio/d/l03-2.mp3"
+   },
+   {
+    "pl": "Jest piwo?",
+    "en": "Do you have beer?",
+    "pt": "Tem cerveja?",
+    "accept_pt": [
+     "tem cerveja aí?",
+     "tem gelada?"
+    ],
+    "audio": "audio/d/l03-3.mp3"
+   },
+   {
+    "pl": "Jest tapioca?",
+    "en": "Do you have tapioca?",
+    "pt": "Tem tapioca?",
+    "accept_pt": [
+     "tem tapioca aí?"
+    ],
+    "audio": "audio/d/l03-4.mp3"
+   },
+   {
+    "pl": "Są krewetki?",
+    "en": "Do you have shrimp?",
+    "pt": "Tem camarão?",
+    "accept_pt": [
+     "tem camarão aí?"
+    ],
+    "audio": "audio/d/l03-5.mp3"
+   },
+   {
+    "pl": "Jest kawa?",
+    "en": "Do you have coffee?",
+    "pt": "Tem café?",
+    "accept_pt": [
+     "tem cafezinho?"
+    ],
+    "audio": "audio/d/l03-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l04",
+  "title_pl": "Não entendi! Mów wolniej, proszę",
+  "situation": "Śniadanie przy budce Dony Neide",
+  "requires_rank": 100,
+  "speakers": {
+   "A": "Dona Neide (sprzedawczyni)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "Bom dia! Vai querer o quê?",
+    "pl": "Dzień dobry! Co podać?",
+    "en": "Good morning! What'll you have?",
+    "pron_pl": "bõ DI-a! vaj ke-RE(h) u KE?",
+    "audio": "audio/l/l04-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Desculpa, não entendi. Pode repetir?",
+    "pl": "Przepraszam, nie zrozumiałem. Może pani powtórzyć?",
+    "en": "Sorry, I didn't understand. Can you repeat?",
+    "pron_pl": "des-KUŁ-pa, nãu ẽ-tẽ-DI. PO-di he-pe-TI(h)?",
+    "audio": "audio/l/l04-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Claro! O que você quer? Café? Água?",
+    "pl": "Jasne! Co chcesz? Kawę? Wodę?",
+    "en": "Sure! What do you want? Coffee? Water?",
+    "pron_pl": "KLA-ru! u ki vo-SE ke(h)? ka-FE? A-gua?",
+    "audio": "audio/l/l04-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Ah, entendi! Quero um café.",
+    "pl": "Aha, rozumiem! Chcę kawę.",
+    "en": "Ah, got it! I want a coffee.",
+    "pron_pl": "a, ẽ-tẽ-DI! KE-ru ũ ka-FE.",
+    "audio": "audio/l/l04-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Beleza! E cuscuz com manteiga da terra, quer?",
+    "pl": "Super! A kuskus z masłem klarowanym, chcesz?",
+    "en": "Great! And cuscuz with clarified butter, want some?",
+    "pron_pl": "be-LE-za! i kus-KUS kõ mã-TEJ-ga da TEH-ha, ke(h)?",
+    "audio": "audio/l/l04-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Vixe! Não sei o que é. Fala devagar, por favor.",
+    "pl": "O rety! Nie wiem, co to jest. Mów wolniej, proszę.",
+    "en": "Whoa! I don't know what that is. Speak slowly, please.",
+    "pron_pl": "VI-szi! nãu sej u ki e. FA-la de-va-GA(h), poh fa-VO(h).",
+    "audio": "audio/l/l04-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Cus-cuz. É de milho. É bom demais!",
+    "pl": "Kus-kus. Jest z kukurydzy. Przepyszny!",
+    "en": "Cus-cuz. It's made of corn. It's so good!",
+    "pron_pl": "kus-KUS. e di MI-liu. e bõ di-MAJS!",
+    "audio": "audio/l/l04-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Tá bom, eu quero! Obrigado!",
+    "pl": "Dobra, chcę! Dziękuję!",
+    "en": "Okay, I want it! Thanks!",
+    "pron_pl": "ta bõ, ew KE-ru! o-bri-GA-du!",
+    "audio": "audio/l/l04-08.mp3"
+   }
+  ],
+  "pattern": "Eu não ___",
+  "pattern_pl": "(Ja) nie ___",
+  "drill": [
+   {
+    "pl": "Nie wiem.",
+    "en": "I don't know.",
+    "pt": "Eu não sei.",
+    "accept_pt": [
+     "não sei",
+     "sei não"
+    ],
+    "audio": "audio/d/l04-1.mp3"
+   },
+   {
+    "pl": "Nie zrozumiałem.",
+    "en": "I didn't understand.",
+    "pt": "Eu não entendi.",
+    "accept_pt": [
+     "não entendi"
+    ],
+    "audio": "audio/d/l04-2.mp3"
+   },
+   {
+    "pl": "Nie chcę.",
+    "en": "I don't want it.",
+    "pt": "Eu não quero.",
+    "accept_pt": [
+     "não quero",
+     "quero não"
+    ],
+    "audio": "audio/d/l04-3.mp3"
+   },
+   {
+    "pl": "Nie mogę.",
+    "en": "I can't.",
+    "pt": "Eu não posso.",
+    "accept_pt": [
+     "não posso",
+     "posso não"
+    ],
+    "audio": "audio/d/l04-4.mp3"
+   },
+   {
+    "pl": "Nie mam.",
+    "en": "I don't have it.",
+    "pt": "Eu não tenho.",
+    "accept_pt": [
+     "não tenho",
+     "tenho não"
+    ],
+    "audio": "audio/d/l04-5.mp3"
+   },
+   {
+    "pl": "Nie idę.",
+    "en": "I'm not going.",
+    "pt": "Eu não vou.",
+    "accept_pt": [
+     "não vou",
+     "vou não"
+    ],
+    "audio": "audio/d/l04-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l05",
+  "title_pl": "Como você se chama? Poznajemy się",
+  "situation": "Wieczorem na deptaku w Ponta Negra",
+  "requires_rank": 125,
+  "speakers": {
+   "A": "Júlia (studentka z Natal)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "Oi! Como você se chama?",
+    "pl": "Cześć! Jak masz na imię?",
+    "en": "Hi! What's your name?",
+    "pron_pl": "oj! KO-mu vo-SE si SZA-ma?",
+    "audio": "audio/l/l05-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Meu nome é Radek. E você?",
+    "pl": "Mam na imię Radek. A ty?",
+    "en": "My name is Radek. And you?",
+    "pron_pl": "mew NO-mi e RA-dek. i vo-SE?",
+    "audio": "audio/l/l05-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Júlia. Prazer! De onde você é?",
+    "pl": "Júlia. Miło mi! Skąd jesteś?",
+    "en": "Júlia. Nice to meet you! Where are you from?",
+    "pron_pl": "ŻU-lia. pra-ZE(h)! di Õ-di vo-SE e?",
+    "audio": "audio/l/l05-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Prazer! Sou da Polônia.",
+    "pl": "Miło mi! Jestem z Polski.",
+    "en": "Nice to meet you! I'm from Poland.",
+    "pron_pl": "pra-ZE(h)! so da po-LO-nia.",
+    "audio": "audio/l/l05-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Oxe, da Polônia? Que massa! E tá gostando de Natal?",
+    "pl": "Z Polski? Ale super! I podoba ci się Natal?",
+    "en": "From Poland? How cool! And are you enjoying Natal?",
+    "pron_pl": "O-szi, da po-LO-nia? ki MA-sa! i ta gosz-TÃ-du di na-TAŁ?",
+    "audio": "audio/l/l05-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Muito! Natal é massa!",
+    "pl": "Bardzo! Natal jest super!",
+    "en": "A lot! Natal is awesome!",
+    "pron_pl": "MŨJ-tu! na-TAŁ e MA-sa!",
+    "audio": "audio/l/l05-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Eu sou daqui, sou potiguar!",
+    "pl": "Ja jestem stąd, jestem potiguar!",
+    "en": "I'm from here, I'm potiguar!",
+    "pron_pl": "ew so da-KI, so po-ti-GUA(h)!",
+    "audio": "audio/l/l05-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Potiguar? O que é isso?",
+    "pl": "Potiguar? Co to jest?",
+    "en": "Potiguar? What's that?",
+    "pron_pl": "po-ti-GUA(h)? u ki e I-su?",
+    "audio": "audio/l/l05-08.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "É quem é do Rio Grande do Norte, visse?",
+    "pl": "To ktoś z Rio Grande do Norte, wiesz?",
+    "en": "It's someone from Rio Grande do Norte, you know?",
+    "pron_pl": "e kẽj e du HI-u GRÃ-di du NOH-ti, VI-si?",
+    "audio": "audio/l/l05-09.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Ah, entendi! Muito prazer, Júlia!",
+    "pl": "Aha, rozumiem! Bardzo mi miło, Júlia!",
+    "en": "Ah, got it! Very nice to meet you, Júlia!",
+    "pron_pl": "a, ẽ-tẽ-DI! MŨJ-tu pra-ZE(h), ŻU-lia!",
+    "audio": "audio/l/l05-10.mp3"
+   }
+  ],
+  "pattern": "Eu sou de ___",
+  "pattern_pl": "Jestem z ___",
+  "drill": [
+   {
+    "pl": "Jestem z Natal.",
+    "en": "I'm from Natal.",
+    "pt": "Eu sou de Natal.",
+    "accept_pt": [
+     "sou de Natal"
+    ],
+    "audio": "audio/d/l05-1.mp3"
+   },
+   {
+    "pl": "Jestem z Warszawy.",
+    "en": "I'm from Warsaw.",
+    "pt": "Eu sou de Varsóvia.",
+    "accept_pt": [
+     "sou de Varsóvia"
+    ],
+    "audio": "audio/d/l05-2.mp3"
+   },
+   {
+    "pl": "Jestem z Krakowa.",
+    "en": "I'm from Kraków.",
+    "pt": "Eu sou de Cracóvia.",
+    "accept_pt": [
+     "sou de Cracóvia"
+    ],
+    "audio": "audio/d/l05-3.mp3"
+   },
+   {
+    "pl": "Jestem z Mossoró.",
+    "en": "I'm from Mossoró.",
+    "pt": "Eu sou de Mossoró.",
+    "accept_pt": [
+     "sou de Mossoró"
+    ],
+    "audio": "audio/d/l05-4.mp3"
+   },
+   {
+    "pl": "Jestem z Recife.",
+    "en": "I'm from Recife.",
+    "pt": "Eu sou de Recife.",
+    "accept_pt": [
+     "sou de Recife"
+    ],
+    "audio": "audio/d/l05-5.mp3"
+   },
+   {
+    "pl": "Jestem z São Paulo.",
+    "en": "I'm from São Paulo.",
+    "pt": "Eu sou de São Paulo.",
+    "accept_pt": [
+     "sou de São Paulo",
+     "sou de Sampa"
+    ],
+    "audio": "audio/d/l05-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l06",
+  "title_pl": "Tapioca na śniadanie",
+  "situation": "Rano przy budce z tapioką w Ponta Negra",
+  "requires_rank": 150,
+  "speakers": {
+   "A": "Dona Socorro (tapioqueira)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "Bom dia! Vai uma tapioca hoje?",
+    "pl": "Dzień dobry! Tapioca dzisiaj?",
+    "en": "Good morning! A tapioca today?",
+    "pron_pl": "bõ DI-a! vaj U-ma ta-pi-O-ka O-żi?",
+    "audio": "audio/l/l06-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Bom dia! Vai, sim. Tem de quê?",
+    "pl": "Dzień dobry! Tak, poproszę. Z czym są?",
+    "en": "Good morning! Yes. What kinds do you have?",
+    "pron_pl": "bõ DI-a! vaj, sĩ. tẽj di KE?",
+    "audio": "audio/l/l06-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Tem de queijo, de coco, de camarão...",
+    "pl": "Jest z serem, z kokosem, z krewetkami...",
+    "en": "There's cheese, coconut, shrimp...",
+    "pron_pl": "tẽj di KEJ-żu, di KO-ku, di ka-ma-RÃU...",
+    "audio": "audio/l/l06-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Quero uma de queijo, por favor.",
+    "pl": "Poproszę jedną z serem.",
+    "en": "I'd like a cheese one, please.",
+    "pron_pl": "KE-ru U-ma di KEJ-żu, poh fa-VO(h).",
+    "audio": "audio/l/l06-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "E pra beber? Café ou água de coco?",
+    "pl": "A do picia? Kawa czy woda kokosowa?",
+    "en": "And to drink? Coffee or coconut water?",
+    "pron_pl": "i pra be-BE(h)? ka-FE ow A-gua di KO-ku?",
+    "audio": "audio/l/l06-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Um café, por favor. Pequeno.",
+    "pl": "Kawę, poproszę. Małą.",
+    "en": "A coffee, please. A small one.",
+    "pron_pl": "ũ ka-FE, poh fa-VO(h). pe-KE-nu.",
+    "audio": "audio/l/l06-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Tá aqui! Cuidado, tá quente, visse?",
+    "pl": "Proszę! Uważaj, gorące, wiesz?",
+    "en": "Here you go! Careful, it's hot, okay?",
+    "pron_pl": "ta a-KI! kuj-DA-du, ta KẼ-ti, VI-si?",
+    "audio": "audio/l/l06-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Eita, que bom! Tá massa!",
+    "pl": "O rety, jakie dobre! Super!",
+    "en": "Wow, so good! Awesome!",
+    "pron_pl": "EJ-ta, ki bõ! ta MA-sa!",
+    "audio": "audio/l/l06-08.mp3"
+   }
+  ],
+  "pattern": "Uma tapioca de ___, por favor",
+  "pattern_pl": "Poproszę tapiocę z ___",
+  "drill": [
+   {
+    "pl": "Poproszę tapiocę z serem.",
+    "en": "A cheese tapioca, please.",
+    "pt": "Uma tapioca de queijo, por favor.",
+    "accept_pt": [
+     "uma de queijo",
+     "tapioca de queijo"
+    ],
+    "audio": "audio/d/l06-1.mp3"
+   },
+   {
+    "pl": "Poproszę tapiocę z kokosem.",
+    "en": "A coconut tapioca, please.",
+    "pt": "Uma tapioca de coco, por favor.",
+    "accept_pt": [
+     "uma de coco",
+     "tapioca de coco"
+    ],
+    "audio": "audio/d/l06-2.mp3"
+   },
+   {
+    "pl": "Poproszę tapiocę z kurczakiem.",
+    "en": "A chicken tapioca, please.",
+    "pt": "Uma tapioca de frango, por favor.",
+    "accept_pt": [
+     "uma de frango",
+     "tapioca de frango"
+    ],
+    "audio": "audio/d/l06-3.mp3"
+   },
+   {
+    "pl": "Poproszę tapiocę z suszoną wołowiną.",
+    "en": "A sun-dried beef tapioca, please.",
+    "pt": "Uma tapioca de carne de sol, por favor.",
+    "accept_pt": [
+     "uma de carne de sol",
+     "tapioca de carne de sol"
+    ],
+    "audio": "audio/d/l06-4.mp3"
+   },
+   {
+    "pl": "Poproszę tapiocę z krewetkami.",
+    "en": "A shrimp tapioca, please.",
+    "pt": "Uma tapioca de camarão, por favor.",
+    "accept_pt": [
+     "uma de camarão",
+     "tapioca de camarão"
+    ],
+    "audio": "audio/d/l06-5.mp3"
+   },
+   {
+    "pl": "Poproszę tapiocę z bananem.",
+    "en": "A banana tapioca, please.",
+    "pt": "Uma tapioca de banana, por favor.",
+    "accept_pt": [
+     "uma de banana",
+     "tapioca de banana"
+    ],
+    "audio": "audio/d/l06-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l07",
+  "title_pl": "Que sol! Pogoda i słońce",
+  "situation": "Popołudnie na plaży, rozmowa o pogodzie",
+  "requires_rank": 175,
+  "speakers": {
+   "A": "Rafa (znajomy z Natal)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "Oxe, que sol! Tá quente demais hoje!",
+    "pl": "Ale słońce! Dziś jest strasznie gorąco!",
+    "en": "Wow, what sun! It's way too hot today!",
+    "pron_pl": "O-szi, ki soł! ta KẼ-ti di-MAJS O-żi!",
+    "audio": "audio/l/l07-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Muito quente! Na Polônia agora tá frio.",
+    "pl": "Bardzo gorąco! W Polsce jest teraz zimno.",
+    "en": "Very hot! In Poland it's cold now.",
+    "pron_pl": "MŨJ-tu KẼ-ti! na po-LO-nia a-GO-ra ta FRI-u.",
+    "audio": "audio/l/l07-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Frio? Eu nunca vi frio de verdade!",
+    "pl": "Zimno? Nigdy nie widziałem prawdziwego zimna!",
+    "en": "Cold? I've never seen real cold!",
+    "pron_pl": "FRI-u? ew NŨ-ka vi FRI-u di veh-DA-di!",
+    "audio": "audio/l/l07-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Aqui é sempre quente?",
+    "pl": "Tu jest zawsze gorąco?",
+    "en": "Is it always hot here?",
+    "pron_pl": "a-KI e SẼ-pri KẼ-ti?",
+    "audio": "audio/l/l07-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Sempre! Às vezes chove, mas logo vem o sol.",
+    "pl": "Zawsze! Czasem pada, ale zaraz wychodzi słońce.",
+    "en": "Always! Sometimes it rains, but the sun comes right back.",
+    "pron_pl": "SẼ-pri! as VE-zis SZO-vi, majs LO-gu vẽj u soł.",
+    "audio": "audio/l/l07-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "E amanhã? Vai ser bonito?",
+    "pl": "A jutro? Będzie ładnie?",
+    "en": "And tomorrow? Will it be nice?",
+    "pron_pl": "i a-ma-NIÃ? vaj se(h) bo-NI-tu?",
+    "audio": "audio/l/l07-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Amanhã cedo tá bonito. Bora pra praia?",
+    "pl": "Jutro rano będzie ładnie. Idziemy na plażę?",
+    "en": "Tomorrow morning will be nice. Beach?",
+    "pron_pl": "a-ma-NIÃ SE-du ta bo-NI-tu. BO-ra pra PRA-ja?",
+    "audio": "audio/l/l07-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Bora! Mas antes, água de coco!",
+    "pl": "Idziemy! Ale najpierw woda kokosowa!",
+    "en": "Let's go! But first, coconut water!",
+    "pron_pl": "BO-ra! majs Ã-tis, A-gua di KO-ku!",
+    "audio": "audio/l/l07-08.mp3"
+   }
+  ],
+  "pattern": "Hoje tá ___, visse?",
+  "pattern_pl": "Dziś jest ___, wiesz?",
+  "drill": [
+   {
+    "pl": "Dziś jest gorąco, wiesz?",
+    "en": "It's hot today, you know?",
+    "pt": "Hoje tá quente, visse?",
+    "accept_pt": [
+     "hoje tá quente",
+     "tá quente hoje"
+    ],
+    "audio": "audio/d/l07-1.mp3"
+   },
+   {
+    "pl": "Dziś jest zimno, wiesz?",
+    "en": "It's cold today, you know?",
+    "pt": "Hoje tá frio, visse?",
+    "accept_pt": [
+     "hoje tá frio",
+     "tá frio hoje"
+    ],
+    "audio": "audio/d/l07-2.mp3"
+   },
+   {
+    "pl": "Dziś jest ładnie, wiesz?",
+    "en": "It's nice today, you know?",
+    "pt": "Hoje tá bonito, visse?",
+    "accept_pt": [
+     "hoje tá bonito",
+     "tá bonito hoje"
+    ],
+    "audio": "audio/d/l07-3.mp3"
+   },
+   {
+    "pl": "Dziś jest bardzo gorąco, wiesz?",
+    "en": "It's very hot today, you know?",
+    "pt": "Hoje tá muito quente, visse?",
+    "accept_pt": [
+     "hoje tá muito quente",
+     "tá muito quente"
+    ],
+    "audio": "audio/d/l07-4.mp3"
+   },
+   {
+    "pl": "Dziś jest za gorąco, wiesz?",
+    "en": "It's way too hot today, you know?",
+    "pt": "Hoje tá quente demais, visse?",
+    "accept_pt": [
+     "hoje tá quente demais",
+     "tá quente demais"
+    ],
+    "audio": "audio/d/l07-5.mp3"
+   },
+   {
+    "pl": "Dziś jest super, wiesz?",
+    "en": "It's great today, you know?",
+    "pt": "Hoje tá massa, visse?",
+    "accept_pt": [
+     "hoje tá massa",
+     "tá massa hoje"
+    ],
+    "audio": "audio/d/l07-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l08",
+  "title_pl": "Bora pra um forró? Umawiamy się",
+  "situation": "Thiago zaprasza cię wieczorem na forró",
+  "requires_rank": 200,
+  "speakers": {
+   "A": "Thiago (kumpel z Natal)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "Oi, Radek! Bora pra um forró hoje de noite?",
+    "pl": "Cześć, Radek! Idziemy dziś wieczorem na forró?",
+    "en": "Hi, Radek! Up for some forró tonight?",
+    "pron_pl": "oj, RA-dek! BO-ra pra ũ fo-HO O-żi di NOJ-ti?",
+    "audio": "audio/l/l08-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Forró? Mas eu não sei como é!",
+    "pl": "Forró? Ale ja nie wiem, jak to się tańczy!",
+    "en": "Forró? But I don't know how it goes!",
+    "pron_pl": "fo-HO? majs ew nãu sej KO-mu e!",
+    "audio": "audio/l/l08-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "É fácil, visse? A gente vai junto.",
+    "pl": "To łatwe, wiesz? Pójdziemy razem.",
+    "en": "It's easy, you know? We'll go together.",
+    "pron_pl": "e FA-sił, VI-si? a ŻẼ-ti vaj ŻŨ-tu.",
+    "audio": "audio/l/l08-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Tá bom! Quando?",
+    "pl": "Dobra! Kiedy?",
+    "en": "Okay! When?",
+    "pron_pl": "ta bõ! KUÃ-du?",
+    "audio": "audio/l/l08-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Hoje de noite, às dez.",
+    "pl": "Dziś wieczorem, o dziesiątej.",
+    "en": "Tonight, at ten.",
+    "pron_pl": "O-żi di NOJ-ti, as des.",
+    "audio": "audio/l/l08-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Às dez? Não é tarde demais?",
+    "pl": "O dziesiątej? To nie za późno?",
+    "en": "At ten? Isn't that too late?",
+    "pron_pl": "as des? nãu e TAH-di di-MAJS?",
+    "audio": "audio/l/l08-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Oxe! Forró bom é de noite, cabra!",
+    "pl": "Weź! Dobre forró jest w nocy, stary!",
+    "en": "Come on! Good forró happens at night, man!",
+    "pron_pl": "O-szi! fo-HO bõ e di NOJ-ti, KA-bra!",
+    "audio": "audio/l/l08-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Beleza! Então bora!",
+    "pl": "Super! No to idziemy!",
+    "en": "Great! Let's go then!",
+    "pron_pl": "be-LE-za! ẽ-TÃU BO-ra!",
+    "audio": "audio/l/l08-08.mp3"
+   }
+  ],
+  "pattern": "Bora pra ___?",
+  "pattern_pl": "Idziemy na / do ___?",
+  "drill": [
+   {
+    "pl": "Idziemy na plażę?",
+    "en": "Shall we go to the beach?",
+    "pt": "Bora pra praia?",
+    "accept_pt": [
+     "vamos pra praia?",
+     "bora praia?"
+    ],
+    "audio": "audio/d/l08-1.mp3"
+   },
+   {
+    "pl": "Idziemy na forró?",
+    "en": "Shall we go to a forró?",
+    "pt": "Bora pra um forró?",
+    "accept_pt": [
+     "bora pro forró?",
+     "vamos pro forró?"
+    ],
+    "audio": "audio/d/l08-2.mp3"
+   },
+   {
+    "pl": "Idziemy do domu?",
+    "en": "Shall we go home?",
+    "pt": "Bora pra casa?",
+    "accept_pt": [
+     "vamos pra casa?"
+    ],
+    "audio": "audio/d/l08-3.mp3"
+   },
+   {
+    "pl": "Idziemy do Ponta Negra?",
+    "en": "Shall we go to Ponta Negra?",
+    "pt": "Bora pra Ponta Negra?",
+    "accept_pt": [
+     "vamos pra Ponta Negra?"
+    ],
+    "audio": "audio/d/l08-4.mp3"
+   },
+   {
+    "pl": "Idziemy na imprezę?",
+    "en": "Shall we go to the party?",
+    "pt": "Bora pra festa?",
+    "accept_pt": [
+     "vamos pra festa?"
+    ],
+    "audio": "audio/d/l08-5.mp3"
+   },
+   {
+    "pl": "Jedziemy do Pipy?",
+    "en": "Shall we go to Pipa?",
+    "pt": "Bora pra Pipa?",
+    "accept_pt": [
+     "vamos pra Pipa?"
+    ],
+    "audio": "audio/d/l08-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l09",
+  "title_pl": "Tô brocado! Co jemy?",
+  "situation": "Po plaży, głodni szukacie jedzenia",
+  "requires_rank": 225,
+  "speakers": {
+   "A": "Bia (znajoma z Natal)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "Eita, tô brocada! E você?",
+    "pl": "O rety, umieram z głodu! A ty?",
+    "en": "Whoa, I'm starving! And you?",
+    "pron_pl": "EJ-ta, to bro-KA-da! i vo-SE?",
+    "audio": "audio/l/l09-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Também! Tô brocado!",
+    "pl": "Ja też! Głodny jak wilk!",
+    "en": "Me too! I'm starving!",
+    "pron_pl": "tã-BẼJ! to bro-KA-du!",
+    "audio": "audio/l/l09-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Camarão ou tapioca?",
+    "pl": "Krewetki czy tapioca?",
+    "en": "Shrimp or tapioca?",
+    "pron_pl": "ka-ma-RÃU ow ta-pi-O-ka?",
+    "audio": "audio/l/l09-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Pode ser camarão!",
+    "pl": "Mogą być krewetki!",
+    "en": "Shrimp works!",
+    "pron_pl": "PO-di se(h) ka-ma-RÃU!",
+    "audio": "audio/l/l09-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Massa! Mas é caro, visse? Tem dinheiro?",
+    "pl": "Super! Ale drogie, wiesz? Masz kasę?",
+    "en": "Cool! But it's pricey, you know? Got money?",
+    "pron_pl": "MA-sa! majs e KA-ru, VI-si? tẽj dĩ-NIEJ-ru?",
+    "audio": "audio/l/l09-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Sério? Caro? Então pode ser tapioca.",
+    "pl": "Serio? Drogie? To może być tapioca.",
+    "en": "Really? Expensive? Then tapioca's fine.",
+    "pron_pl": "SE-riu? KA-ru? ẽ-TÃU PO-di se(h) ta-pi-O-ka.",
+    "audio": "audio/l/l09-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Oxe, tô mangando! O camarão aqui é barato!",
+    "pl": "Weź, nabijam się! Krewetki są tu tanie!",
+    "en": "Come on, I'm kidding! The shrimp here is cheap!",
+    "pron_pl": "O-szi, to mã-GÃ-du! u ka-ma-RÃU a-KI e ba-RA-tu!",
+    "audio": "audio/l/l09-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Vixe, que bom! Então bora!",
+    "pl": "Uff, to dobrze! No to idziemy!",
+    "en": "Phew, good! Let's go then!",
+    "pron_pl": "VI-szi, ki bõ! ẽ-TÃU BO-ra!",
+    "audio": "audio/l/l09-08.mp3"
+   }
+  ],
+  "pattern": "Pode ser ___",
+  "pattern_pl": "Może być ___",
+  "drill": [
+   {
+    "pl": "Mogą być krewetki.",
+    "en": "Shrimp is fine.",
+    "pt": "Pode ser camarão.",
+    "accept_pt": [
+     "camarão pode ser"
+    ],
+    "audio": "audio/d/l09-1.mp3"
+   },
+   {
+    "pl": "Może być tapioca.",
+    "en": "Tapioca is fine.",
+    "pt": "Pode ser tapioca.",
+    "accept_pt": [
+     "tapioca pode ser"
+    ],
+    "audio": "audio/d/l09-2.mp3"
+   },
+   {
+    "pl": "Może być jutro.",
+    "en": "Tomorrow is fine.",
+    "pt": "Pode ser amanhã.",
+    "accept_pt": [
+     "amanhã pode ser"
+    ],
+    "audio": "audio/d/l09-3.mp3"
+   },
+   {
+    "pl": "Może być teraz.",
+    "en": "Now is fine.",
+    "pt": "Pode ser agora.",
+    "accept_pt": [
+     "agora pode ser"
+    ],
+    "audio": "audio/d/l09-4.mp3"
+   },
+   {
+    "pl": "Może być tutaj.",
+    "en": "Here is fine.",
+    "pt": "Pode ser aqui.",
+    "accept_pt": [
+     "aqui pode ser"
+    ],
+    "audio": "audio/d/l09-5.mp3"
+   },
+   {
+    "pl": "Może być woda kokosowa.",
+    "en": "Coconut water is fine.",
+    "pt": "Pode ser água de coco.",
+    "accept_pt": [
+     "pode ser coco"
+    ],
+    "audio": "audio/d/l09-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l10",
+  "title_pl": "Tô com calor! Upał po plaży",
+  "situation": "Koniec długiego dnia na słońcu",
+  "requires_rank": 250,
+  "speakers": {
+   "A": "Rafa (znajomy z Natal)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "Rapaz! Tá tudo bem?",
+    "pl": "Chłopie! Wszystko w porządku?",
+    "en": "Dude! Everything okay?",
+    "pron_pl": "ha-PAS! ta TU-du bẽj?",
+    "audio": "audio/l/l10-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Mais ou menos. Tô com calor.",
+    "pl": "Tak sobie. Jest mi gorąco.",
+    "en": "So-so. I'm hot.",
+    "pron_pl": "majs ow ME-nus. to kõ ka-LO(h).",
+    "audio": "audio/l/l10-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Pense num calor! Tá com sede?",
+    "pl": "No upał jak nie wiem! Chce ci się pić?",
+    "en": "Talk about heat! Are you thirsty?",
+    "pron_pl": "PẼ-si nũ ka-LO(h)! ta kõ SE-di?",
+    "audio": "audio/l/l10-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Tô com sede e tô com fome.",
+    "pl": "Chce mi się pić i jestem głodny.",
+    "en": "I'm thirsty and hungry.",
+    "pron_pl": "to kõ SE-di i to kõ FO-mi.",
+    "audio": "audio/l/l10-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "E tá cansado também?",
+    "pl": "I zmęczony też jesteś?",
+    "en": "And are you tired too?",
+    "pron_pl": "i ta kã-SA-du tã-BẼJ?",
+    "audio": "audio/l/l10-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Sim, tô cansado demais.",
+    "pl": "Tak, jestem strasznie zmęczony.",
+    "en": "Yes, I'm super tired.",
+    "pron_pl": "sĩ, to kã-SA-du di-MAJS.",
+    "audio": "audio/l/l10-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Apois bora: água de coco e depois casa!",
+    "pl": "No to chodź: woda kokosowa, a potem do domu!",
+    "en": "Well then let's go: coconut water, then home!",
+    "pron_pl": "a-POJS BO-ra: A-gua di KO-ku i de-POJS KA-za!",
+    "audio": "audio/l/l10-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Bom que só! Bora!",
+    "pl": "Najlepiej! Chodźmy!",
+    "en": "Perfect! Let's go!",
+    "pron_pl": "bõ ki so! BO-ra!",
+    "audio": "audio/l/l10-08.mp3"
+   }
+  ],
+  "pattern": "Tô com ___",
+  "pattern_pl": "Jest mi ___ / Mam ___",
+  "drill": [
+   {
+    "pl": "Jest mi gorąco.",
+    "en": "I'm hot.",
+    "pt": "Tô com calor.",
+    "accept_pt": [
+     "estou com calor",
+     "tô com muito calor"
+    ],
+    "audio": "audio/d/l10-1.mp3"
+   },
+   {
+    "pl": "Jest mi zimno.",
+    "en": "I'm cold.",
+    "pt": "Tô com frio.",
+    "accept_pt": [
+     "estou com frio"
+    ],
+    "audio": "audio/d/l10-2.mp3"
+   },
+   {
+    "pl": "Jestem głodny.",
+    "en": "I'm hungry.",
+    "pt": "Tô com fome.",
+    "accept_pt": [
+     "estou com fome",
+     "tô brocado"
+    ],
+    "audio": "audio/d/l10-3.mp3"
+   },
+   {
+    "pl": "Chce mi się pić.",
+    "en": "I'm thirsty.",
+    "pt": "Tô com sede.",
+    "accept_pt": [
+     "estou com sede"
+    ],
+    "audio": "audio/d/l10-4.mp3"
+   },
+   {
+    "pl": "Chce mi się spać.",
+    "en": "I'm sleepy.",
+    "pt": "Tô com sono.",
+    "accept_pt": [
+     "estou com sono"
+    ],
+    "audio": "audio/d/l10-5.mp3"
+   },
+   {
+    "pl": "Spieszę się.",
+    "en": "I'm in a hurry.",
+    "pt": "Tô com pressa.",
+    "accept_pt": [
+     "estou com pressa",
+     "tô avexado"
+    ],
+    "audio": "audio/d/l10-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l11",
+  "title_pl": "Mainha e painho: rodzina znajomego",
+  "situation": "Obiad w domu rodziny Rafy",
+  "requires_rank": 275,
+  "speakers": {
+   "A": "Rafa (znajomy z Natal)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "Radek, essa é minha mãe. A gente chama de mainha!",
+    "pl": "Radek, to moja mama. Mówimy na nią mainha!",
+    "en": "Radek, this is my mom. We call her mainha!",
+    "pron_pl": "RA-dek, E-sa e MI-nia mãj. a ŻẼ-ti SZA-ma di ma-I-nia!",
+    "audio": "audio/l/l11-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Boa tarde! Muito prazer!",
+    "pl": "Dzień dobry! Bardzo mi miło!",
+    "en": "Good afternoon! Very nice to meet you!",
+    "pron_pl": "BO-a TAH-di! MŨJ-tu pra-ZE(h)!",
+    "audio": "audio/l/l11-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "E esse aqui é meu pai, o painho.",
+    "pl": "A to jest mój tata, painho.",
+    "en": "And this is my dad, painho.",
+    "pron_pl": "i E-si a-KI e mew paj, u pa-I-niu.",
+    "audio": "audio/l/l11-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Prazer! Vocês são uma família grande?",
+    "pl": "Miło mi! Macie dużą rodzinę?",
+    "en": "Nice to meet you! Are you a big family?",
+    "pron_pl": "pra-ZE(h)! vo-SES sãu U-ma fa-MI-lia GRÃ-di?",
+    "audio": "audio/l/l11-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Oxe, grande demais! Tenho três irmãos e dez primos.",
+    "pl": "No pewnie, ogromną! Mam trzech braci i dziesięciu kuzynów.",
+    "en": "Oh, huge! I have three brothers and ten cousins.",
+    "pron_pl": "O-szi, GRÃ-di di-MAJS! TE-niu tres ih-MÃUS i des PRI-mus.",
+    "audio": "audio/l/l11-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Eita! Eu só tenho uma irmã.",
+    "pl": "O rety! Ja mam tylko jedną siostrę.",
+    "en": "Wow! I only have one sister.",
+    "pron_pl": "EJ-ta! ew so TE-niu U-ma ih-MÃ.",
+    "audio": "audio/l/l11-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "E namorada? Tem?",
+    "pl": "A dziewczyna? Masz?",
+    "en": "And a girlfriend? Got one?",
+    "pron_pl": "i na-mo-RA-da? tẽj?",
+    "audio": "audio/l/l11-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Oxe, ainda não!",
+    "pl": "No co ty, jeszcze nie!",
+    "en": "Oh, not yet!",
+    "pron_pl": "O-szi, a-Ĩ-da nãu!",
+    "audio": "audio/l/l11-08.mp3"
+   }
+  ],
+  "pattern": "Esse é meu ___",
+  "pattern_pl": "To jest mój ___",
+  "drill": [
+   {
+    "pl": "To jest mój tata.",
+    "en": "This is my dad.",
+    "pt": "Esse é meu pai.",
+    "accept_pt": [
+     "é meu pai",
+     "esse é painho"
+    ],
+    "audio": "audio/d/l11-1.mp3"
+   },
+   {
+    "pl": "To jest mój brat.",
+    "en": "This is my brother.",
+    "pt": "Esse é meu irmão.",
+    "accept_pt": [
+     "é meu irmão"
+    ],
+    "audio": "audio/d/l11-2.mp3"
+   },
+   {
+    "pl": "To jest mój syn.",
+    "en": "This is my son.",
+    "pt": "Esse é meu filho.",
+    "accept_pt": [
+     "é meu filho"
+    ],
+    "audio": "audio/d/l11-3.mp3"
+   },
+   {
+    "pl": "To jest mój kuzyn.",
+    "en": "This is my cousin.",
+    "pt": "Esse é meu primo.",
+    "accept_pt": [
+     "é meu primo"
+    ],
+    "audio": "audio/d/l11-4.mp3"
+   },
+   {
+    "pl": "To jest mój dziadek.",
+    "en": "This is my grandpa.",
+    "pt": "Esse é meu avô.",
+    "accept_pt": [
+     "é meu avô",
+     "esse é meu vô"
+    ],
+    "audio": "audio/d/l11-5.mp3"
+   },
+   {
+    "pl": "To jest mój wujek.",
+    "en": "This is my uncle.",
+    "pt": "Esse é meu tio.",
+    "accept_pt": [
+     "é meu tio"
+    ],
+    "audio": "audio/d/l11-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l12",
+  "title_pl": "Onde fica? Pytamy o drogę",
+  "situation": "Na ulicy w dzielnicy Ponta Negra",
+  "requires_rank": 300,
+  "speakers": {
+   "A": "Seu Francisco (przechodzień)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "Bom dia! Tudo bem? Precisa de alguma coisa?",
+    "pl": "Dzień dobry! Wszystko dobrze? Potrzebujesz czegoś?",
+    "en": "Good morning! All good? Do you need something?",
+    "pron_pl": "bõ DI-a! TU-du bẽj? pre-SI-za di ał-GU-ma KO-za?",
+    "audio": "audio/l/l12-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Bom dia! Onde fica a farmácia?",
+    "pl": "Dzień dobry! Gdzie jest apteka?",
+    "en": "Good morning! Where's the pharmacy?",
+    "pron_pl": "bõ DI-a! Õ-di FI-ka a fah-MA-sia?",
+    "audio": "audio/l/l12-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "A farmácia? É perto, ali na rua do mercado.",
+    "pl": "Apteka? Blisko, tam, na ulicy przy sklepie.",
+    "en": "The pharmacy? It's close, over there on the market street.",
+    "pron_pl": "a fah-MA-sia? e PEH-tu, a-LI na HU-a du meh-KA-du.",
+    "audio": "audio/l/l12-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "E o banco? É longe?",
+    "pl": "A bank? Daleko?",
+    "en": "And the bank? Is it far?",
+    "pron_pl": "i u BÃ-ku? e LÕ-żi?",
+    "audio": "audio/l/l12-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Não. O banco fica perto da farmácia.",
+    "pl": "Nie. Bank jest blisko apteki.",
+    "en": "No. The bank is near the pharmacy.",
+    "pron_pl": "nãu. u BÃ-ku FI-ka PEH-tu da fah-MA-sia.",
+    "audio": "audio/l/l12-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Ótimo! E tem hotel por aqui?",
+    "pl": "Świetnie! A jest tu jakiś hotel?",
+    "en": "Great! And is there a hotel around here?",
+    "pron_pl": "O-ti-mu! i tẽj o-TEŁ poh a-KI?",
+    "audio": "audio/l/l12-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Tem uma pousada bonita na outra rua. Bem barata!",
+    "pl": "Jest ładna pousada na drugiej ulicy. Bardzo tania!",
+    "en": "There's a nice guesthouse on the other street. Really cheap!",
+    "pron_pl": "tẽj U-ma po-ZA-da bo-NI-ta na O-tra HU-a. bẽj ba-RA-ta!",
+    "audio": "audio/l/l12-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Massa! Muito obrigado, visse?",
+    "pl": "Super! Bardzo dziękuję!",
+    "en": "Awesome! Thanks a lot!",
+    "pron_pl": "MA-sa! MŨJ-tu o-bri-GA-du, VI-si?",
+    "audio": "audio/l/l12-08.mp3"
+   }
+  ],
+  "pattern": "Onde fica ___?",
+  "pattern_pl": "Gdzie jest ___?",
+  "drill": [
+   {
+    "pl": "Gdzie jest apteka?",
+    "en": "Where's the pharmacy?",
+    "pt": "Onde fica a farmácia?",
+    "accept_pt": [
+     "cadê a farmácia?",
+     "onde é a farmácia?"
+    ],
+    "audio": "audio/d/l12-1.mp3"
+   },
+   {
+    "pl": "Gdzie jest bank?",
+    "en": "Where's the bank?",
+    "pt": "Onde fica o banco?",
+    "accept_pt": [
+     "cadê o banco?",
+     "onde é o banco?"
+    ],
+    "audio": "audio/d/l12-2.mp3"
+   },
+   {
+    "pl": "Gdzie jest sklep spożywczy?",
+    "en": "Where's the grocery store?",
+    "pt": "Onde fica o mercado?",
+    "accept_pt": [
+     "cadê o mercado?",
+     "onde é o mercado?"
+    ],
+    "audio": "audio/d/l12-3.mp3"
+   },
+   {
+    "pl": "Gdzie jest hotel?",
+    "en": "Where's the hotel?",
+    "pt": "Onde fica o hotel?",
+    "accept_pt": [
+     "cadê o hotel?",
+     "onde é o hotel?"
+    ],
+    "audio": "audio/d/l12-4.mp3"
+   },
+   {
+    "pl": "Gdzie jest plaża?",
+    "en": "Where's the beach?",
+    "pt": "Onde fica a praia?",
+    "accept_pt": [
+     "cadê a praia?",
+     "onde é a praia?"
+    ],
+    "audio": "audio/d/l12-5.mp3"
+   },
+   {
+    "pl": "Gdzie jest centrum?",
+    "en": "Where's downtown?",
+    "pt": "Onde fica o centro?",
+    "accept_pt": [
+     "cadê o centro?",
+     "onde é o centro?"
+    ],
+    "audio": "audio/d/l12-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l13",
+  "title_pl": "Pokój w pousadzie",
+  "situation": "Wieczorem w recepcji małej pousady",
+  "requires_rank": 325,
+  "speakers": {
+   "A": "Dona Lúcia (właścicielka pousady)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "Boa noite! Precisa de um quarto?",
+    "pl": "Dobry wieczór! Potrzebujesz pokoju?",
+    "en": "Good evening! Do you need a room?",
+    "pron_pl": "BO-a NOJ-ti! pre-SI-za di ũ KUAH-tu?",
+    "audio": "audio/l/l13-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Boa noite! Sim, pra uma pessoa.",
+    "pl": "Dobry wieczór! Tak, dla jednej osoby.",
+    "en": "Good evening! Yes, for one person.",
+    "pron_pl": "BO-a NOJ-ti! sĩ, pra U-ma pe-SO-a.",
+    "audio": "audio/l/l13-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Pra quantas noites?",
+    "pl": "Na ile nocy?",
+    "en": "For how many nights?",
+    "pron_pl": "pra KUÃ-tas NOJ-tis?",
+    "audio": "audio/l/l13-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Três noites. Quanto custa?",
+    "pl": "Trzy noce. Ile kosztuje?",
+    "en": "Three nights. How much is it?",
+    "pron_pl": "tres NOJ-tis. KUÃ-tu KUSZ-ta?",
+    "audio": "audio/l/l13-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Cem reais por noite. É barato, visse?",
+    "pl": "Sto reali za noc. Tanio, wiesz?",
+    "en": "A hundred reais a night. It's cheap, you know?",
+    "pron_pl": "sẽj he-AJS poh NOJ-ti. e ba-RA-tu, VI-si?",
+    "audio": "audio/l/l13-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Beleza. A pousada tem wi-fi?",
+    "pl": "Dobrze. Jest w pousadzie wi-fi?",
+    "en": "Great. Does the guesthouse have wi-fi?",
+    "pron_pl": "be-LE-za. a po-ZA-da tẽj uaj-FAJ?",
+    "audio": "audio/l/l13-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Tem, sim! E a praia é ali, pertinho.",
+    "pl": "Jest! A plaża jest tam, bliziutko.",
+    "en": "Yes! And the beach is right there, super close.",
+    "pron_pl": "tẽj, sĩ! i a PRA-ja e a-LI, peh-TI-niu.",
+    "audio": "audio/l/l13-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Massa! Vou dormir agora, tô cansado.",
+    "pl": "Super! Idę teraz spać, jestem zmęczony.",
+    "en": "Awesome! I'm going to sleep now, I'm tired.",
+    "pron_pl": "MA-sa! vo doh-MI(h) a-GO-ra, to kã-SA-du.",
+    "audio": "audio/l/l13-08.mp3"
+   }
+  ],
+  "pattern": "A pousada tem ___?",
+  "pattern_pl": "Czy w pousadzie jest ___?",
+  "drill": [
+   {
+    "pl": "Czy w pousadzie jest wi-fi?",
+    "en": "Does the guesthouse have wi-fi?",
+    "pt": "A pousada tem wi-fi?",
+    "accept_pt": [
+     "tem wi-fi?",
+     "tem internet?"
+    ],
+    "audio": "audio/d/l13-1.mp3"
+   },
+   {
+    "pl": "Czy w pousadzie jest basen?",
+    "en": "Does the guesthouse have a pool?",
+    "pt": "A pousada tem piscina?",
+    "accept_pt": [
+     "tem piscina?"
+    ],
+    "audio": "audio/d/l13-2.mp3"
+   },
+   {
+    "pl": "Czy w pousadzie jest śniadanie?",
+    "en": "Does the guesthouse have breakfast?",
+    "pt": "A pousada tem café da manhã?",
+    "accept_pt": [
+     "tem café da manhã?",
+     "tem café?"
+    ],
+    "audio": "audio/d/l13-3.mp3"
+   },
+   {
+    "pl": "Czy w pousadzie jest parking?",
+    "en": "Does the guesthouse have parking?",
+    "pt": "A pousada tem estacionamento?",
+    "accept_pt": [
+     "tem estacionamento?"
+    ],
+    "audio": "audio/d/l13-4.mp3"
+   },
+   {
+    "pl": "Czy w pousadzie jest klimatyzacja?",
+    "en": "Does the guesthouse have air conditioning?",
+    "pt": "A pousada tem ar-condicionado?",
+    "accept_pt": [
+     "tem ar-condicionado?",
+     "tem ar?"
+    ],
+    "audio": "audio/d/l13-5.mp3"
+   },
+   {
+    "pl": "Czy w pousadzie jest hamak?",
+    "en": "Does the guesthouse have a hammock?",
+    "pt": "A pousada tem rede?",
+    "accept_pt": [
+     "tem rede?"
+    ],
+    "audio": "audio/d/l13-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l14",
+  "title_pl": "Topique do Ponta Negra",
+  "situation": "Przystanek w centrum, podjeżdża topique (minibus)",
+  "requires_rank": 350,
+  "speakers": {
+   "A": "Seu Chico (konduktor w topique)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "Ponta Negra! Centro! Vai pra onde?",
+    "pl": "Ponta Negra! Centrum! Dokąd jedziesz?",
+    "en": "Ponta Negra! Downtown! Where are you going?",
+    "pron_pl": "PÕ-ta NE-gra! SẼ-tru! vaj pra Õ-di?",
+    "audio": "audio/l/l14-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Esse topique vai pra Ponta Negra?",
+    "pl": "Ten bus jedzie do Ponta Negra?",
+    "en": "Does this van go to Ponta Negra?",
+    "pron_pl": "E-si to-PI-ki vaj pra PÕ-ta NE-gra?",
+    "audio": "audio/l/l14-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Vai, sim! Entra, entra, que tá saindo!",
+    "pl": "Jedzie! Wsiadaj, wsiadaj, bo odjeżdżamy!",
+    "en": "It does! Get in, get in, we're leaving!",
+    "pron_pl": "vaj, sĩ! Ẽ-tra, Ẽ-tra, ki ta sa-Ĩ-du!",
+    "audio": "audio/l/l14-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Quanto custa?",
+    "pl": "Ile kosztuje?",
+    "en": "How much is it?",
+    "pron_pl": "KUÃ-tu KUSZ-ta?",
+    "audio": "audio/l/l14-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Quatro reais, meu amigo.",
+    "pl": "Cztery reale, przyjacielu.",
+    "en": "Four reais, my friend.",
+    "pron_pl": "KUA-tru he-AJS, mew a-MI-gu.",
+    "audio": "audio/l/l14-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Tá aqui. Eu quero descer na praia.",
+    "pl": "Proszę. Chcę wysiąść przy plaży.",
+    "en": "Here you go. I want to get off at the beach.",
+    "pron_pl": "ta a-KI. ew KE-ru de-SE(h) na PRA-ja.",
+    "audio": "audio/l/l14-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Beleza! Eu aviso. É a última parada.",
+    "pl": "Dobra! Dam znać. To ostatni przystanek.",
+    "en": "Alright! I'll let you know. It's the last stop.",
+    "pron_pl": "be-LE-za! ew a-VI-zu. e a UŁ-ti-ma pa-RA-da.",
+    "audio": "audio/l/l14-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Massa! Obrigado!",
+    "pl": "Super! Dzięki!",
+    "en": "Awesome! Thanks!",
+    "pron_pl": "MA-sa! o-bri-GA-du!",
+    "audio": "audio/l/l14-08.mp3"
+   }
+  ],
+  "pattern": "Esse topique vai pra ___?",
+  "pattern_pl": "Czy ten bus jedzie do ___?",
+  "drill": [
+   {
+    "pl": "Czy ten bus jedzie do Ponta Negra?",
+    "en": "Does this van go to Ponta Negra?",
+    "pt": "Esse topique vai pra Ponta Negra?",
+    "accept_pt": [
+     "vai pra Ponta Negra?"
+    ],
+    "audio": "audio/d/l14-1.mp3"
+   },
+   {
+    "pl": "Czy ten bus jedzie do centrum?",
+    "en": "Does this van go downtown?",
+    "pt": "Esse topique vai pro centro?",
+    "accept_pt": [
+     "vai pro centro?"
+    ],
+    "audio": "audio/d/l14-2.mp3"
+   },
+   {
+    "pl": "Czy ten bus jedzie do Redinhy?",
+    "en": "Does this van go to Redinha?",
+    "pt": "Esse topique vai pra Redinha?",
+    "accept_pt": [
+     "vai pra Redinha?"
+    ],
+    "audio": "audio/d/l14-3.mp3"
+   },
+   {
+    "pl": "Czy ten bus jedzie na Alecrim?",
+    "en": "Does this van go to Alecrim?",
+    "pt": "Esse topique vai pro Alecrim?",
+    "accept_pt": [
+     "vai pro Alecrim?"
+    ],
+    "audio": "audio/d/l14-4.mp3"
+   },
+   {
+    "pl": "Czy ten bus jedzie do Parnamirim?",
+    "en": "Does this van go to Parnamirim?",
+    "pt": "Esse topique vai pra Parnamirim?",
+    "accept_pt": [
+     "vai pra Parnamirim?"
+    ],
+    "audio": "audio/d/l14-5.mp3"
+   },
+   {
+    "pl": "Czy ten bus jedzie do Pirangi?",
+    "en": "Does this van go to Pirangi?",
+    "pt": "Esse topique vai pra Pirangi?",
+    "accept_pt": [
+     "vai pra Pirangi?"
+    ],
+    "audio": "audio/d/l14-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l15",
+  "title_pl": "Na feira: owoce z Nordeste",
+  "situation": "Stragan z owocami na targu",
+  "requires_rank": 375,
+  "speakers": {
+   "A": "Seu Damião (sprzedawca na feira)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "Olha o caju! Olha a acerola! Fresquinho!",
+    "pl": "Patrzcie, caju! Acerola! Świeżutkie!",
+    "en": "Look, cashew fruit! Acerola! Nice and fresh!",
+    "pron_pl": "O-lia u ka-ŻU! O-lia a a-se-RO-la! fres-KI-niu!",
+    "audio": "audio/l/l15-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Bom dia! Quanto custa o caju?",
+    "pl": "Dzień dobry! Ile kosztuje caju?",
+    "en": "Good morning! How much is the cashew fruit?",
+    "pron_pl": "bõ DI-a! KUÃ-tu KUSZ-ta u ka-ŻU?",
+    "audio": "audio/l/l15-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Dez reais. Quer provar?",
+    "pl": "Dziesięć reali. Chcesz spróbować?",
+    "en": "Ten reais. Want to try?",
+    "pron_pl": "des he-AJS. ke(h) pro-VA(h)?",
+    "audio": "audio/l/l15-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Quero! Que gostoso!",
+    "pl": "Chcę! Jakie pyszne!",
+    "en": "Yes! So tasty!",
+    "pron_pl": "KE-ru! ki gosz-TO-zu!",
+    "audio": "audio/l/l15-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "É caju daqui do RN, visse? E a graviola, conhece?",
+    "pl": "To caju stąd, z RN, wiesz? A graviolę znasz?",
+    "en": "It's cashew fruit from here in RN, you know? And graviola, do you know it?",
+    "pron_pl": "e ka-ŻU da-KI du E-hi E-ni, VI-si? i a gra-vi-O-la, ko-NIE-si?",
+    "audio": "audio/l/l15-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Não conheço. Quanto custa a graviola?",
+    "pl": "Nie znam. Ile kosztuje graviola?",
+    "en": "I don't. How much is the graviola?",
+    "pron_pl": "nãu ko-NIE-su. KUÃ-tu KUSZ-ta a gra-vi-O-la?",
+    "audio": "audio/l/l15-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Quinze. Mas pra você, dez. Pode ser?",
+    "pl": "Piętnaście. Ale dla ciebie dziesięć. Może być?",
+    "en": "Fifteen. But for you, ten. Okay?",
+    "pron_pl": "KĨ-zi. majs pra vo-SE, des. PO-di se(h)?",
+    "audio": "audio/l/l15-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Pode! Quero caju e uma graviola.",
+    "pl": "Może! Poproszę caju i jedną graviolę.",
+    "en": "Sure! I'll take cashew fruit and one graviola.",
+    "pron_pl": "PO-di! KE-ru ka-ŻU i U-ma gra-vi-O-la.",
+    "audio": "audio/l/l15-08.mp3"
+   }
+  ],
+  "pattern": "Quanto custa ___?",
+  "pattern_pl": "Ile kosztuje ___?",
+  "drill": [
+   {
+    "pl": "Ile kosztuje caju?",
+    "en": "How much is the cashew fruit?",
+    "pt": "Quanto custa o caju?",
+    "accept_pt": [
+     "quanto é o caju?",
+     "quanto custa caju?"
+    ],
+    "audio": "audio/d/l15-1.mp3"
+   },
+   {
+    "pl": "Ile kosztuje acerola?",
+    "en": "How much is the acerola?",
+    "pt": "Quanto custa a acerola?",
+    "accept_pt": [
+     "quanto é a acerola?"
+    ],
+    "audio": "audio/d/l15-2.mp3"
+   },
+   {
+    "pl": "Ile kosztuje graviola?",
+    "en": "How much is the graviola?",
+    "pt": "Quanto custa a graviola?",
+    "accept_pt": [
+     "quanto é a graviola?"
+    ],
+    "audio": "audio/d/l15-3.mp3"
+   },
+   {
+    "pl": "Ile kosztuje cajá?",
+    "en": "How much is the cajá?",
+    "pt": "Quanto custa o cajá?",
+    "accept_pt": [
+     "quanto é o cajá?"
+    ],
+    "audio": "audio/d/l15-4.mp3"
+   },
+   {
+    "pl": "Ile kosztuje mango?",
+    "en": "How much is the mango?",
+    "pt": "Quanto custa a manga?",
+    "accept_pt": [
+     "quanto é a manga?"
+    ],
+    "audio": "audio/d/l15-5.mp3"
+   },
+   {
+    "pl": "Ile kosztuje ananas?",
+    "en": "How much is the pineapple?",
+    "pt": "Quanto custa o abacaxi?",
+    "accept_pt": [
+     "quanto é o abacaxi?"
+    ],
+    "audio": "audio/d/l15-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l16",
+  "title_pl": "Na WhatsAppie: plany na jutro",
+  "situation": "Bia pisze do ciebie na WhatsAppie (wiadomości głosowe)",
+  "requires_rank": 400,
+  "speakers": {
+   "A": "Bia (znajoma z Natal)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "Oi, Radek! Tu vai pra praia amanhã?",
+    "pl": "Cześć, Radek! Idziesz jutro na plażę?",
+    "en": "Hi, Radek! Are you going to the beach tomorrow?",
+    "pron_pl": "oj, RA-dek! tu vaj pra PRA-ja a-ma-NIÃ?",
+    "audio": "audio/l/l16-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Oi, Bia! Vou, sim! Quando?",
+    "pl": "Cześć, Bia! Idę! Kiedy?",
+    "en": "Hi, Bia! Yes! When?",
+    "pron_pl": "oj, BI-a! vo, sĩ! KUÃ-du?",
+    "audio": "audio/l/l16-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "De manhã cedo. Eu te ligo antes, tá?",
+    "pl": "Wcześnie rano. Zadzwonię do ciebie wcześniej, dobra?",
+    "en": "Early morning. I'll call you before, okay?",
+    "pron_pl": "di ma-NIÃ SE-du. ew ti LI-gu Ã-tis, ta?",
+    "audio": "audio/l/l16-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Tá bom! Ou manda mensagem.",
+    "pl": "Dobra! Albo napisz wiadomość.",
+    "en": "Okay! Or send a message.",
+    "pron_pl": "ta bõ! ow MÃ-da mẽ-SA-żẽj.",
+    "audio": "audio/l/l16-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Beleza. Vou levar a Júlia também, visse?",
+    "pl": "Spoko. Wezmę też Júlię, wiesz?",
+    "en": "Cool. I'll bring Júlia too, okay?",
+    "pron_pl": "be-LE-za. vo le-VA(h) a ŻU-lia tã-BẼJ, VI-si?",
+    "audio": "audio/l/l16-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Massa! Eu vou comprar água e coco.",
+    "pl": "Super! Kupię wodę i kokosa.",
+    "en": "Awesome! I'll buy water and coconut.",
+    "pron_pl": "MA-sa! ew vo kõ-PRA(h) A-gua i KO-ku.",
+    "audio": "audio/l/l16-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Oxe, precisa não! Lá tem tudo. Só traz dinheiro!",
+    "pl": "No co ty, nie trzeba! Tam wszystko jest. Weź tylko kasę!",
+    "en": "Nah, no need! They have everything there. Just bring money!",
+    "pron_pl": "O-szi, pre-SI-za nãu! la tẽj TU-du. so tras dĩ-NIEJ-ru!",
+    "audio": "audio/l/l16-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Tá certo! Então tchau, até amanhã!",
+    "pl": "Jasne! No to pa, do jutra!",
+    "en": "Alright! Bye then, see you tomorrow!",
+    "pron_pl": "ta SEH-tu! ẽ-TÃU czaw, a-TE a-ma-NIÃ!",
+    "audio": "audio/l/l16-08.mp3"
+   }
+  ],
+  "pattern": "Eu vou ___ amanhã",
+  "pattern_pl": "Jutro (zrobię) ___",
+  "drill": [
+   {
+    "pl": "Jutro do ciebie zadzwonię.",
+    "en": "I'll call you tomorrow.",
+    "pt": "Eu vou te ligar amanhã.",
+    "accept_pt": [
+     "vou te ligar amanhã",
+     "te ligo amanhã"
+    ],
+    "audio": "audio/d/l16-1.mp3"
+   },
+   {
+    "pl": "Jutro napiszę wiadomość.",
+    "en": "I'll send a message tomorrow.",
+    "pt": "Eu vou mandar mensagem amanhã.",
+    "accept_pt": [
+     "vou mandar mensagem amanhã",
+     "mando mensagem amanhã"
+    ],
+    "audio": "audio/d/l16-2.mp3"
+   },
+   {
+    "pl": "Jutro kupię wodę.",
+    "en": "I'll buy water tomorrow.",
+    "pt": "Eu vou comprar água amanhã.",
+    "accept_pt": [
+     "vou comprar água amanhã",
+     "compro água amanhã"
+    ],
+    "audio": "audio/d/l16-3.mp3"
+   },
+   {
+    "pl": "Jutro wrócę.",
+    "en": "I'll come back tomorrow.",
+    "pt": "Eu vou voltar amanhã.",
+    "accept_pt": [
+     "vou voltar amanhã",
+     "volto amanhã"
+    ],
+    "audio": "audio/d/l16-4.mp3"
+   },
+   {
+    "pl": "Jutro przyjdę wcześnie.",
+    "en": "I'll arrive early tomorrow.",
+    "pt": "Eu vou chegar cedo amanhã.",
+    "accept_pt": [
+     "vou chegar cedo amanhã",
+     "chego cedo amanhã"
+    ],
+    "audio": "audio/d/l16-5.mp3"
+   },
+   {
+    "pl": "Jutro pójdę na plażę.",
+    "en": "I'll go to the beach tomorrow.",
+    "pt": "Eu vou pra praia amanhã.",
+    "accept_pt": [
+     "vou pra praia amanhã"
+    ],
+    "audio": "audio/d/l16-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l17",
+  "title_pl": "Kawka u babci",
+  "situation": "Popołudnie w domu babci Rafy",
+  "requires_rank": 425,
+  "speakers": {
+   "A": "Vó Zefinha (babcia Rafy)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "Entra, meu filho! Senta aqui. Quer um cafezinho?",
+    "pl": "Wchodź, synku! Siadaj tutaj. Chcesz kawki?",
+    "en": "Come in, dear! Sit here. Want a little coffee?",
+    "pron_pl": "Ẽ-tra, mew FI-liu! SẼ-ta a-KI. ke(h) ũ ka-fe-ZI-niu?",
+    "audio": "audio/l/l17-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Quero, sim. Obrigado, dona Zefinha!",
+    "pl": "Tak, poproszę. Dziękuję, pani Zefinho!",
+    "en": "Yes, please. Thank you, Mrs. Zefinha!",
+    "pron_pl": "KE-ru, sĩ. o-bri-GA-du, DO-na ze-FI-nia!",
+    "audio": "audio/l/l17-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Oxe, me chame de vó! E prove essa pamonha, eu que fiz.",
+    "pl": "Weź, mów do mnie babciu! I spróbuj tej pamonhi, sama zrobiłam.",
+    "en": "Oh, call me grandma! And try this pamonha, I made it myself.",
+    "pron_pl": "O-szi, mi SZA-mi di vo! i PRO-vi E-sa pa-MO-nia, ew ki fis.",
+    "audio": "audio/l/l17-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Hum! Que gostoso! O que é pamonha?",
+    "pl": "Mmm! Pyszne! Co to jest pamonha?",
+    "en": "Mmm! Delicious! What is pamonha?",
+    "pron_pl": "hũ! ki gosz-TO-zu! u ki e pa-MO-nia?",
+    "audio": "audio/l/l17-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "É de milho, meu filho. Quer mais café?",
+    "pl": "Z kukurydzy, synku. Chcesz jeszcze kawy?",
+    "en": "It's made of corn, dear. Want more coffee?",
+    "pron_pl": "e di MI-liu, mew FI-liu. ke(h) majs ka-FE?",
+    "audio": "audio/l/l17-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Só um pouco, por favor.",
+    "pl": "Tylko trochę, poproszę.",
+    "en": "Just a little, please.",
+    "pron_pl": "so ũ PO-ku, poh fa-VO(h).",
+    "audio": "audio/l/l17-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "E canjica? Tem canjica também, visse?",
+    "pl": "A canjica? Jest też canjica, wiesz?",
+    "en": "And canjica? There's canjica too, you know?",
+    "pron_pl": "i kã-ŻI-ka? tẽj kã-ŻI-ka tã-BẼJ, VI-si?",
+    "audio": "audio/l/l17-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Vixe, vó, tô cheio! Mas quero, sim!",
+    "pl": "O rety, babciu, jestem pełny! Ale poproszę!",
+    "en": "Oh my, grandma, I'm full! But yes, please!",
+    "pron_pl": "VI-szi, vo, to SZEJ-u! majs KE-ru, sĩ!",
+    "audio": "audio/l/l17-08.mp3"
+   }
+  ],
+  "pattern": "Quer mais ___?",
+  "pattern_pl": "Chcesz jeszcze ___?",
+  "drill": [
+   {
+    "pl": "Chcesz jeszcze kawy?",
+    "en": "Want more coffee?",
+    "pt": "Quer mais café?",
+    "accept_pt": [
+     "mais café?",
+     "quer mais um café?"
+    ],
+    "audio": "audio/d/l17-1.mp3"
+   },
+   {
+    "pl": "Chcesz jeszcze ciasta?",
+    "en": "Want more cake?",
+    "pt": "Quer mais bolo?",
+    "accept_pt": [
+     "mais bolo?"
+    ],
+    "audio": "audio/d/l17-2.mp3"
+   },
+   {
+    "pl": "Chcesz jeszcze pamonhi?",
+    "en": "Want more pamonha?",
+    "pt": "Quer mais pamonha?",
+    "accept_pt": [
+     "mais pamonha?"
+    ],
+    "audio": "audio/d/l17-3.mp3"
+   },
+   {
+    "pl": "Chcesz jeszcze canjiki?",
+    "en": "Want more canjica?",
+    "pt": "Quer mais canjica?",
+    "accept_pt": [
+     "mais canjica?"
+    ],
+    "audio": "audio/d/l17-4.mp3"
+   },
+   {
+    "pl": "Chcesz jeszcze kuskusu?",
+    "en": "Want more cuscuz?",
+    "pt": "Quer mais cuscuz?",
+    "accept_pt": [
+     "mais cuscuz?"
+    ],
+    "audio": "audio/d/l17-5.mp3"
+   },
+   {
+    "pl": "Chcesz jeszcze wody?",
+    "en": "Want more water?",
+    "pt": "Quer mais água?",
+    "accept_pt": [
+     "mais água?"
+    ],
+    "audio": "audio/d/l17-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l18",
+  "title_pl": "Kolacja z camarão",
+  "situation": "Restauracja z owocami morza w Ponta Negra",
+  "requires_rank": 450,
+  "speakers": {
+   "A": "Marcos (kelner)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "Boa noite! Mesa pra quantos?",
+    "pl": "Dobry wieczór! Stolik dla ilu osób?",
+    "en": "Good evening! Table for how many?",
+    "pron_pl": "BO-a NOJ-ti! ME-za pra KUÃ-tus?",
+    "audio": "audio/l/l18-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Pra dois, por favor. Tem cardápio?",
+    "pl": "Dla dwóch, proszę. Jest menu?",
+    "en": "For two, please. Is there a menu?",
+    "pron_pl": "pra dojs, poh fa-VO(h). tẽj kah-DA-piu?",
+    "audio": "audio/l/l18-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Tá aqui. Hoje o camarão tá muito bom, visse?",
+    "pl": "Proszę. Dziś krewetki są bardzo dobre, wie pan?",
+    "en": "Here it is. The shrimp is really good today, you know?",
+    "pron_pl": "ta a-KI. O-żi u ka-ma-RÃU ta MŨJ-tu bõ, VI-si?",
+    "audio": "audio/l/l18-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Então vou querer o camarão.",
+    "pl": "To poproszę krewetki.",
+    "en": "Then I'll have the shrimp.",
+    "pron_pl": "ẽ-TÃU vo ke-RE(h) u ka-ma-RÃU.",
+    "audio": "audio/l/l18-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Com arroz e feijão? E pra beber?",
+    "pl": "Z ryżem i fasolą? A do picia?",
+    "en": "With rice and beans? And to drink?",
+    "pron_pl": "kõ a-HOS i fej-ŻÃU? i pra be-BE(h)?",
+    "audio": "audio/l/l18-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Sim. E vou querer um suco de caju.",
+    "pl": "Tak. I poproszę sok z caju.",
+    "en": "Yes. And I'll have a cashew juice.",
+    "pron_pl": "sĩ. i vo ke-RE(h) ũ SU-ku di ka-ŻU.",
+    "audio": "audio/l/l18-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Pronto! Gostou do camarão?",
+    "pl": "I jak! Smakowały krewetki?",
+    "en": "So! Did you like the shrimp?",
+    "pron_pl": "PRÕ-tu! gosz-TO du ka-ma-RÃU?",
+    "audio": "audio/l/l18-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Delicioso! A conta, por favor.",
+    "pl": "Przepyszne! Rachunek, poproszę.",
+    "en": "Delicious! The check, please.",
+    "pron_pl": "de-li-si-O-zu! a KÕ-ta, poh fa-VO(h).",
+    "audio": "audio/l/l18-08.mp3"
+   }
+  ],
+  "pattern": "Vou querer ___",
+  "pattern_pl": "Poproszę ___ (wezmę ___)",
+  "drill": [
+   {
+    "pl": "Poproszę krewetki.",
+    "en": "I'll have the shrimp.",
+    "pt": "Vou querer o camarão.",
+    "accept_pt": [
+     "quero o camarão",
+     "o camarão"
+    ],
+    "audio": "audio/d/l18-1.mp3"
+   },
+   {
+    "pl": "Poproszę smażoną rybę.",
+    "en": "I'll have a fried fish.",
+    "pt": "Vou querer um peixe frito.",
+    "accept_pt": [
+     "quero um peixe frito",
+     "peixe frito"
+    ],
+    "audio": "audio/d/l18-2.mp3"
+   },
+   {
+    "pl": "Poproszę moquecę.",
+    "en": "I'll have a moqueca.",
+    "pt": "Vou querer uma moqueca.",
+    "accept_pt": [
+     "quero uma moqueca",
+     "moqueca"
+    ],
+    "audio": "audio/d/l18-3.mp3"
+   },
+   {
+    "pl": "Poproszę ryż z fasolą.",
+    "en": "I'll have rice and beans.",
+    "pt": "Vou querer arroz e feijão.",
+    "accept_pt": [
+     "quero arroz e feijão"
+    ],
+    "audio": "audio/d/l18-4.mp3"
+   },
+   {
+    "pl": "Poproszę sok z caju.",
+    "en": "I'll have a cashew juice.",
+    "pt": "Vou querer um suco de caju.",
+    "accept_pt": [
+     "quero um suco de caju",
+     "suco de caju"
+    ],
+    "audio": "audio/d/l18-5.mp3"
+   },
+   {
+    "pl": "Poproszę wodę.",
+    "en": "I'll have a water.",
+    "pt": "Vou querer uma água.",
+    "accept_pt": [
+     "quero uma água",
+     "uma água"
+    ],
+    "audio": "audio/d/l18-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l19",
+  "title_pl": "Morro do Careca i lody z tapioki",
+  "situation": "Spacer plażą Ponta Negra pod wydmą Morro do Careca",
+  "requires_rank": 475,
+  "speakers": {
+   "A": "Júlia (znajoma z Natal)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "Olha ali: o Morro do Careca!",
+    "pl": "Patrz tam: Morro do Careca!",
+    "en": "Look over there: Morro do Careca!",
+    "pron_pl": "O-lia a-LI: u MO-hu du ka-RE-ka!",
+    "audio": "audio/l/l19-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Que bonito! A gente pode subir?",
+    "pl": "Jak ładnie! Możemy wejść na górę?",
+    "en": "So pretty! Can we climb it?",
+    "pron_pl": "ki bo-NI-tu! a ŻẼ-ti PO-di su-BI(h)?",
+    "audio": "audio/l/l19-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Não pode, não. É pra proteger as dunas.",
+    "pl": "Nie wolno. To żeby chronić wydmy.",
+    "en": "No, you can't. It's to protect the dunes.",
+    "pron_pl": "nãu PO-di, nãu. e pra pro-te-ŻE(h) as DU-nas.",
+    "audio": "audio/l/l19-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Ah, entendi. Então bora tomar um sorvete?",
+    "pl": "Aha, rozumiem. To może lody?",
+    "en": "Ah, got it. Then how about some ice cream?",
+    "pron_pl": "a, ẽ-tẽ-DI. ẽ-TÃU BO-ra to-MA(h) ũ soh-VE-ti?",
+    "audio": "audio/l/l19-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Bora! Tu já provou sorvete de tapioca?",
+    "pl": "Chodź! Próbowałeś już lodów z tapioki?",
+    "en": "Let's go! Have you ever tried tapioca ice cream?",
+    "pron_pl": "BO-ra! tu ża pro-VO soh-VE-ti di ta-pi-O-ka?",
+    "audio": "audio/l/l19-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Nunca! Tem sorvete de tapioca aqui?",
+    "pl": "Nigdy! Są tu lody z tapioki?",
+    "en": "Never! Is there tapioca ice cream here?",
+    "pron_pl": "NŨ-ka! tẽj soh-VE-ti di ta-pi-O-ka a-KI?",
+    "audio": "audio/l/l19-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Tem! É o melhor de Natal. Gelado e doce!",
+    "pl": "Są! Najlepsze w Natal. Zimne i słodkie!",
+    "en": "Yes! The best in Natal. Cold and sweet!",
+    "pron_pl": "tẽj! e u me-LIO(h) di na-TAŁ. że-LA-du i DO-si!",
+    "audio": "audio/l/l19-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Massa! Quero dois: um pra mim e um pra tu!",
+    "pl": "Super! Chcę dwa: jeden dla mnie i jeden dla ciebie!",
+    "en": "Awesome! I want two: one for me and one for you!",
+    "pron_pl": "MA-sa! KE-ru dojs: ũ pra mĩ i ũ pra tu!",
+    "audio": "audio/l/l19-08.mp3"
+   }
+  ],
+  "pattern": "Tem sorvete de ___?",
+  "pattern_pl": "Są lody ___?",
+  "drill": [
+   {
+    "pl": "Są lody z tapioki?",
+    "en": "Is there tapioca ice cream?",
+    "pt": "Tem sorvete de tapioca?",
+    "accept_pt": [
+     "tem de tapioca?",
+     "sorvete de tapioca?"
+    ],
+    "audio": "audio/d/l19-1.mp3"
+   },
+   {
+    "pl": "Są lody kokosowe?",
+    "en": "Is there coconut ice cream?",
+    "pt": "Tem sorvete de coco?",
+    "accept_pt": [
+     "tem de coco?"
+    ],
+    "audio": "audio/d/l19-2.mp3"
+   },
+   {
+    "pl": "Są lody z cajá?",
+    "en": "Is there cajá ice cream?",
+    "pt": "Tem sorvete de cajá?",
+    "accept_pt": [
+     "tem de cajá?"
+    ],
+    "audio": "audio/d/l19-3.mp3"
+   },
+   {
+    "pl": "Są lody z gravioli?",
+    "en": "Is there graviola ice cream?",
+    "pt": "Tem sorvete de graviola?",
+    "accept_pt": [
+     "tem de graviola?"
+    ],
+    "audio": "audio/d/l19-4.mp3"
+   },
+   {
+    "pl": "Są lody mangowe?",
+    "en": "Is there mango ice cream?",
+    "pt": "Tem sorvete de manga?",
+    "accept_pt": [
+     "tem de manga?"
+    ],
+    "audio": "audio/d/l19-5.mp3"
+   },
+   {
+    "pl": "Są lody czekoladowe?",
+    "en": "Is there chocolate ice cream?",
+    "pt": "Tem sorvete de chocolate?",
+    "accept_pt": [
+     "tem de chocolate?"
+    ],
+    "audio": "audio/d/l19-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l20",
+  "title_pl": "Buggy po wydmach: com emoção?",
+  "situation": "Wyprawa buggy na wydmy Genipabu",
+  "requires_rank": 500,
+  "speakers": {
+   "A": "Neto (bugueiro)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "Bom dia! Bora pras dunas de Genipabu?",
+    "pl": "Dzień dobry! Jedziemy na wydmy Genipabu?",
+    "en": "Good morning! Ready for the Genipabu dunes?",
+    "pron_pl": "bõ DI-a! BO-ra pras DU-nas di że-ni-pa-BU?",
+    "audio": "audio/l/l20-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Bora! É longe?",
+    "pl": "Jedziemy! Daleko to?",
+    "en": "Let's go! Is it far?",
+    "pron_pl": "BO-ra! e LÕ-żi?",
+    "audio": "audio/l/l20-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Não, é pertinho. Com emoção ou sem emoção?",
+    "pl": "Nie, bliziutko. Z emocjami czy bez?",
+    "en": "No, it's close. With thrills or without?",
+    "pron_pl": "nãu, e peh-TI-niu. kõ e-mo-SÃU ow sẽj e-mo-SÃU?",
+    "audio": "audio/l/l20-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Com emoção! Mas devagar, por favor.",
+    "pl": "Z emocjami! Ale powoli, proszę.",
+    "en": "With thrills! But slowly, please.",
+    "pron_pl": "kõ e-mo-SÃU! majs de-va-GA(h), poh fa-VO(h).",
+    "audio": "audio/l/l20-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Oxe, com emoção e devagar? Tá mangando de mim?",
+    "pl": "Weź, z emocjami i powoli? Nabijasz się ze mnie?",
+    "en": "Come on, thrills and slow? Are you kidding me?",
+    "pron_pl": "O-szi, kõ e-mo-SÃU i de-va-GA(h)? ta mã-GÃ-du di mĩ?",
+    "audio": "audio/l/l20-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Tô brincando! Pode ir rápido!",
+    "pl": "Żartuję! Możesz jechać szybko!",
+    "en": "I'm kidding! You can go fast!",
+    "pron_pl": "to brĩ-KÃ-du! PO-di i(h) HA-pi-du!",
+    "audio": "audio/l/l20-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Massa! Depois tem esquibunda e dromedário, visse?",
+    "pl": "Super! Potem jest zjazd na desce i dromadery, wiesz?",
+    "en": "Awesome! Then there's dune sledding and dromedaries, okay?",
+    "pron_pl": "MA-sa! de-POJS tẽj es-ki-BŨ-da i dro-me-DA-riu, VI-si?",
+    "audio": "audio/l/l20-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Dromedário? No Brasil? Eita!",
+    "pl": "Dromader? W Brazylii? O rety!",
+    "en": "A dromedary? In Brazil? Whoa!",
+    "pron_pl": "dro-me-DA-riu? nu bra-ZIŁ? EJ-ta!",
+    "audio": "audio/l/l20-08.mp3"
+   }
+  ],
+  "pattern": "Bora andar de ___?",
+  "pattern_pl": "Przejedziemy się ___?",
+  "drill": [
+   {
+    "pl": "Przejedziemy się buggy?",
+    "en": "Shall we ride a buggy?",
+    "pt": "Bora andar de buggy?",
+    "accept_pt": [
+     "vamos andar de buggy?",
+     "bora de buggy?"
+    ],
+    "audio": "audio/d/l20-1.mp3"
+   },
+   {
+    "pl": "Przejedziemy się na dromaderze?",
+    "en": "Shall we ride a dromedary?",
+    "pt": "Bora andar de dromedário?",
+    "accept_pt": [
+     "vamos andar de dromedário?",
+     "bora de dromedário?"
+    ],
+    "audio": "audio/d/l20-2.mp3"
+   },
+   {
+    "pl": "Popłyniemy jangadą?",
+    "en": "Shall we go on a jangada?",
+    "pt": "Bora andar de jangada?",
+    "accept_pt": [
+     "vamos andar de jangada?",
+     "bora de jangada?"
+    ],
+    "audio": "audio/d/l20-3.mp3"
+   },
+   {
+    "pl": "Przejedziemy się motorem?",
+    "en": "Shall we ride a motorbike?",
+    "pt": "Bora andar de moto?",
+    "accept_pt": [
+     "vamos andar de moto?",
+     "bora de moto?"
+    ],
+    "audio": "audio/d/l20-4.mp3"
+   },
+   {
+    "pl": "Popłyniemy łodzią?",
+    "en": "Shall we take a boat?",
+    "pt": "Bora andar de barco?",
+    "accept_pt": [
+     "vamos andar de barco?",
+     "bora de barco?"
+    ],
+    "audio": "audio/d/l20-5.mp3"
+   },
+   {
+    "pl": "Pojedziemy topique?",
+    "en": "Shall we take the van?",
+    "pt": "Bora andar de topique?",
+    "accept_pt": [
+     "vamos de topique?",
+     "bora de topique?"
+    ],
+    "audio": "audio/d/l20-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l21",
+  "title_pl": "Pipa i delfiny",
+  "situation": "Klif nad Baía dos Golfinhos w Pipie",
+  "requires_rank": 525,
+  "speakers": {
+   "A": "Camila (przewodniczka w Pipie)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "Bem-vindo a Pipa! Já conhece a Baía dos Golfinhos?",
+    "pl": "Witaj w Pipie! Znasz już Zatokę Delfinów?",
+    "en": "Welcome to Pipa! Do you know Dolphin Bay yet?",
+    "pron_pl": "bẽj-VĨ-du a PI-pa! ża ko-NIE-si a ba-I-a dus goł-FI-nius?",
+    "audio": "audio/l/l21-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Ainda não. Dá pra ver golfinho lá?",
+    "pl": "Jeszcze nie. Da się tam zobaczyć delfiny?",
+    "en": "Not yet. Can you see dolphins there?",
+    "pron_pl": "a-Ĩ-da nãu. da pra ve(h) goł-FI-niu la?",
+    "audio": "audio/l/l21-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Dá, sim! De manhã cedo, com a maré baixa.",
+    "pl": "Tak! Wcześnie rano, przy odpływie.",
+    "en": "Yes! Early morning, at low tide.",
+    "pron_pl": "da, sĩ! di ma-NIÃ SE-du, kõ a ma-RE BAJ-sza.",
+    "audio": "audio/l/l21-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Massa! E tartaruga? Dá pra ver também?",
+    "pl": "Super! A żółwie? Też da się zobaczyć?",
+    "en": "Awesome! And turtles? Can you see them too?",
+    "pron_pl": "MA-sa! i tah-ta-RU-ga? da pra ve(h) tã-BẼJ?",
+    "audio": "audio/l/l21-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Às vezes, sim. Mas não pode tocar, visse?",
+    "pl": "Czasami tak. Ale nie wolno dotykać, wiesz?",
+    "en": "Sometimes. But you can't touch them, okay?",
+    "pron_pl": "as VE-zis, sĩ. majs nãu PO-di to-KA(h), VI-si?",
+    "audio": "audio/l/l21-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Claro! Só quero tirar uma foto.",
+    "pl": "Jasne! Chcę tylko zrobić zdjęcie.",
+    "en": "Of course! I just want to take a photo.",
+    "pron_pl": "KLA-ru! so KE-ru ti-RA(h) U-ma FO-tu.",
+    "audio": "audio/l/l21-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Olha lá! Dois golfinhos, pertinho!",
+    "pl": "Patrz tam! Dwa delfiny, bliziutko!",
+    "en": "Look there! Two dolphins, really close!",
+    "pron_pl": "O-lia la! dojs goł-FI-nius, peh-TI-niu!",
+    "audio": "audio/l/l21-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Eita! Que lindo! Tira uma foto de mim!",
+    "pl": "O rety! Jak pięknie! Zrób mi zdjęcie!",
+    "en": "Whoa! So beautiful! Take a photo of me!",
+    "pron_pl": "EJ-ta! ki LĨ-du! TI-ra U-ma FO-tu di mĩ!",
+    "audio": "audio/l/l21-08.mp3"
+   }
+  ],
+  "pattern": "Dá pra ver ___?",
+  "pattern_pl": "Da się zobaczyć ___?",
+  "drill": [
+   {
+    "pl": "Da się zobaczyć delfiny?",
+    "en": "Can you see dolphins?",
+    "pt": "Dá pra ver golfinho?",
+    "accept_pt": [
+     "dá pra ver golfinhos?",
+     "tem golfinho?"
+    ],
+    "audio": "audio/d/l21-1.mp3"
+   },
+   {
+    "pl": "Da się zobaczyć żółwie?",
+    "en": "Can you see turtles?",
+    "pt": "Dá pra ver tartaruga?",
+    "accept_pt": [
+     "dá pra ver tartarugas?",
+     "tem tartaruga?"
+    ],
+    "audio": "audio/d/l21-2.mp3"
+   },
+   {
+    "pl": "Da się zobaczyć zachód słońca?",
+    "en": "Can you see the sunset?",
+    "pt": "Dá pra ver o pôr do sol?",
+    "accept_pt": [
+     "dá pra ver o pôr do sol daqui?"
+    ],
+    "audio": "audio/d/l21-3.mp3"
+   },
+   {
+    "pl": "Da się zobaczyć naturalne baseny?",
+    "en": "Can you see the natural pools?",
+    "pt": "Dá pra ver as piscinas naturais?",
+    "accept_pt": [
+     "dá pra ver piscinas naturais?"
+    ],
+    "audio": "audio/d/l21-4.mp3"
+   },
+   {
+    "pl": "Da się zobaczyć morze?",
+    "en": "Can you see the sea?",
+    "pt": "Dá pra ver o mar?",
+    "accept_pt": [
+     "dá pra ver o mar daqui?"
+    ],
+    "audio": "audio/d/l21-5.mp3"
+   },
+   {
+    "pl": "Da się zobaczyć wydmy?",
+    "en": "Can you see the dunes?",
+    "pt": "Dá pra ver as dunas?",
+    "accept_pt": [
+     "dá pra ver dunas?"
+    ],
+    "audio": "audio/d/l21-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l22",
+  "title_pl": "Uberem na lotnisko",
+  "situation": "Kurs Uberem z Ponta Negra na lotnisko w São Gonçalo do Amarante",
+  "requires_rank": 550,
+  "speakers": {
+   "A": "Seu Jailson (kierowca Ubera)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "Boa tarde! Radek? Vai pro aeroporto, né?",
+    "pl": "Dzień dobry! Radek? Na lotnisko, tak?",
+    "en": "Good afternoon! Radek? Going to the airport, right?",
+    "pron_pl": "BO-a TAH-di! RA-dek? vaj pru a-e-ro-POH-tu, ne?",
+    "audio": "audio/l/l22-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Isso! Quanto tempo daqui até o aeroporto?",
+    "pl": "Zgadza się! Ile czasu stąd na lotnisko?",
+    "en": "That's right! How long from here to the airport?",
+    "pron_pl": "I-su! KUÃ-tu TẼ-pu da-KI a-TE u a-e-ro-POH-tu?",
+    "audio": "audio/l/l22-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Uns quarenta minutos. Pela ponte é mais rápido.",
+    "pl": "Jakieś czterdzieści minut. Przez most jest szybciej.",
+    "en": "About forty minutes. It's faster over the bridge.",
+    "pron_pl": "ũs kua-RẼ-ta mi-NU-tus. PE-la PÕ-ti e majs HA-pi-du.",
+    "audio": "audio/l/l22-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Beleza. Meu voo é às seis.",
+    "pl": "Dobrze. Mój lot jest o szóstej.",
+    "en": "Okay. My flight is at six.",
+    "pron_pl": "be-LE-za. mew VO-u e as sejs.",
+    "audio": "audio/l/l22-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Fica tranquilo, dá tempo. Vai voltar pra Polônia?",
+    "pl": "Spokojnie, zdążymy. Wracasz do Polski?",
+    "en": "Relax, there's time. Going back to Poland?",
+    "pron_pl": "FI-ka trã-KUI-lu, da TẼ-pu. vaj voł-TA(h) pra po-LO-nia?",
+    "audio": "audio/l/l22-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Não, vou pra São Paulo. Volto semana que vem.",
+    "pl": "Nie, lecę do São Paulo. Wracam w przyszłym tygodniu.",
+    "en": "No, I'm going to São Paulo. I'll be back next week.",
+    "pron_pl": "nãu, vo pra sãu PAW-lu. VOŁ-tu se-MA-na ki vẽj.",
+    "audio": "audio/l/l22-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Ah, bom! Natal é melhor, visse? Olha a ponte Newton Navarro!",
+    "pl": "Aha, dobrze! Natal jest lepszy, wiesz? Patrz, most Newton Navarro!",
+    "en": "Ah, good! Natal is better, you know? Look, the Newton Navarro bridge!",
+    "pron_pl": "a, bõ! na-TAŁ e me-LIO(h), VI-si? O-lia a PÕ-ti NIŁ-tõ na-VA-hu!",
+    "audio": "audio/l/l22-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Que lindo! Natal é massa demais!",
+    "pl": "Jak pięknie! Natal jest mega super!",
+    "en": "So beautiful! Natal is totally awesome!",
+    "pron_pl": "ki LĨ-du! na-TAŁ e MA-sa di-MAJS!",
+    "audio": "audio/l/l22-08.mp3"
+   }
+  ],
+  "pattern": "Quanto tempo daqui até ___?",
+  "pattern_pl": "Ile czasu stąd do ___?",
+  "drill": [
+   {
+    "pl": "Ile czasu stąd na lotnisko?",
+    "en": "How long from here to the airport?",
+    "pt": "Quanto tempo daqui até o aeroporto?",
+    "accept_pt": [
+     "quanto tempo até o aeroporto?"
+    ],
+    "audio": "audio/d/l22-1.mp3"
+   },
+   {
+    "pl": "Ile czasu stąd do Pipy?",
+    "en": "How long from here to Pipa?",
+    "pt": "Quanto tempo daqui até Pipa?",
+    "accept_pt": [
+     "quanto tempo até Pipa?"
+    ],
+    "audio": "audio/d/l22-2.mp3"
+   },
+   {
+    "pl": "Ile czasu stąd do Ponta Negra?",
+    "en": "How long from here to Ponta Negra?",
+    "pt": "Quanto tempo daqui até Ponta Negra?",
+    "accept_pt": [
+     "quanto tempo até Ponta Negra?"
+    ],
+    "audio": "audio/d/l22-3.mp3"
+   },
+   {
+    "pl": "Ile czasu stąd do centrum?",
+    "en": "How long from here to downtown?",
+    "pt": "Quanto tempo daqui até o centro?",
+    "accept_pt": [
+     "quanto tempo até o centro?"
+    ],
+    "audio": "audio/d/l22-4.mp3"
+   },
+   {
+    "pl": "Ile czasu stąd do Genipabu?",
+    "en": "How long from here to Genipabu?",
+    "pt": "Quanto tempo daqui até Genipabu?",
+    "accept_pt": [
+     "quanto tempo até Genipabu?"
+    ],
+    "audio": "audio/d/l22-5.mp3"
+   },
+   {
+    "pl": "Ile czasu stąd na dworzec autobusowy?",
+    "en": "How long from here to the bus station?",
+    "pt": "Quanto tempo daqui até a rodoviária?",
+    "accept_pt": [
+     "quanto tempo até a rodoviária?"
+    ],
+    "audio": "audio/d/l22-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l23",
+  "title_pl": "Kitesurfing w São Miguel do Gostoso",
+  "situation": "Lucas namawia cię na weekend w Gostoso",
+  "requires_rank": 575,
+  "speakers": {
+   "A": "Lucas (kitesurfer z Natal)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "Radek, no fim de semana bora pra São Miguel do Gostoso?",
+    "pl": "Radek, w weekend jedziemy do São Miguel do Gostoso?",
+    "en": "Radek, shall we go to São Miguel do Gostoso this weekend?",
+    "pron_pl": "RA-dek, nu fĩ di se-MA-na BO-ra pra sãu mi-GEŁ du gosz-TO-zu?",
+    "audio": "audio/l/l23-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Gostoso? O que tem lá?",
+    "pl": "Gostoso? Co tam jest?",
+    "en": "Gostoso? What's there?",
+    "pron_pl": "gosz-TO-zu? u ki tẽj la?",
+    "audio": "audio/l/l23-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Vento bom e kitesurf! É o melhor lugar do Brasil.",
+    "pl": "Dobry wiatr i kitesurfing! To najlepsze miejsce w Brazylii.",
+    "en": "Good wind and kitesurfing! It's the best spot in Brazil.",
+    "pron_pl": "VẼ-tu bõ i kaj-ti-SUH-fi! e u me-LIO(h) lu-GA(h) du bra-ZIŁ.",
+    "audio": "audio/l/l23-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Eu nunca fiz kitesurf. É difícil?",
+    "pl": "Nigdy nie pływałem na kajcie. Trudne?",
+    "en": "I've never done kitesurfing. Is it hard?",
+    "pron_pl": "ew NŨ-ka fis kaj-ti-SUH-fi. e di-FI-sił?",
+    "audio": "audio/l/l23-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "No começo, sim. Mas tem aula pra iniciante.",
+    "pl": "Na początku tak. Ale są lekcje dla początkujących.",
+    "en": "At first, yes. But there are lessons for beginners.",
+    "pron_pl": "nu ko-ME-su, sĩ. majs tẽj AW-la pra i-ni-si-Ã-ti.",
+    "audio": "audio/l/l23-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Massa! A gente sai no sábado?",
+    "pl": "Super! Wyjeżdżamy w sobotę?",
+    "en": "Awesome! Do we leave on Saturday?",
+    "pron_pl": "MA-sa! a ŻẼ-ti saj nu SA-ba-du?",
+    "audio": "audio/l/l23-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "No sábado cedo. E volta no domingo à noite.",
+    "pl": "W sobotę rano. I wracamy w niedzielę wieczorem.",
+    "en": "Saturday morning. And back Sunday night.",
+    "pron_pl": "nu SA-ba-du SE-du. i VOŁ-ta nu do-MĨ-gu a NOJ-ti.",
+    "audio": "audio/l/l23-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Fechado! Tô animado!",
+    "pl": "Umowa! Już się cieszę!",
+    "en": "Deal! I'm excited!",
+    "pron_pl": "fe-SZA-du! to a-ni-MA-du!",
+    "audio": "audio/l/l23-08.mp3"
+   }
+  ],
+  "pattern": "No ___, bora pra Gostoso?",
+  "pattern_pl": "W ___ jedziemy do Gostoso?",
+  "drill": [
+   {
+    "pl": "W sobotę jedziemy do Gostoso?",
+    "en": "Shall we go to Gostoso on Saturday?",
+    "pt": "No sábado, bora pra Gostoso?",
+    "accept_pt": [
+     "bora pra Gostoso no sábado?",
+     "sábado, bora pra Gostoso?"
+    ],
+    "audio": "audio/d/l23-1.mp3"
+   },
+   {
+    "pl": "W niedzielę jedziemy do Gostoso?",
+    "en": "Shall we go to Gostoso on Sunday?",
+    "pt": "No domingo, bora pra Gostoso?",
+    "accept_pt": [
+     "bora pra Gostoso no domingo?",
+     "domingo, bora pra Gostoso?"
+    ],
+    "audio": "audio/d/l23-2.mp3"
+   },
+   {
+    "pl": "W weekend jedziemy do Gostoso?",
+    "en": "Shall we go to Gostoso this weekend?",
+    "pt": "No fim de semana, bora pra Gostoso?",
+    "accept_pt": [
+     "bora pra Gostoso no fim de semana?"
+    ],
+    "audio": "audio/d/l23-3.mp3"
+   },
+   {
+    "pl": "W święto jedziemy do Gostoso?",
+    "en": "Shall we go to Gostoso on the holiday?",
+    "pt": "No feriado, bora pra Gostoso?",
+    "accept_pt": [
+     "bora pra Gostoso no feriado?"
+    ],
+    "audio": "audio/d/l23-4.mp3"
+   },
+   {
+    "pl": "Na São João jedziemy do Gostoso?",
+    "en": "Shall we go to Gostoso for São João?",
+    "pt": "No São João, bora pra Gostoso?",
+    "accept_pt": [
+     "bora pra Gostoso no São João?"
+    ],
+    "audio": "audio/d/l23-5.mp3"
+   },
+   {
+    "pl": "Na karnawał jedziemy do Gostoso?",
+    "en": "Shall we go to Gostoso for Carnival?",
+    "pt": "No Carnaval, bora pra Gostoso?",
+    "accept_pt": [
+     "bora pra Gostoso no Carnaval?"
+    ],
+    "audio": "audio/d/l23-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l24",
+  "title_pl": "Parabéns! Urodziny Júlii",
+  "situation": "Urodzinowa impreza u Júlii",
+  "requires_rank": 600,
+  "speakers": {
+   "A": "Júlia (znajoma z Natal)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "Radek! Que bom que tu veio!",
+    "pl": "Radek! Jak dobrze, że przyszedłeś!",
+    "en": "Radek! So glad you came!",
+    "pron_pl": "RA-dek! ki bõ ki tu VEJ-u!",
+    "audio": "audio/l/l24-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Parabéns, Júlia! Feliz aniversário!",
+    "pl": "Wszystkiego najlepszego, Júlia! Wesołych urodzin!",
+    "en": "Congrats, Júlia! Happy birthday!",
+    "pron_pl": "pa-ra-BẼJS, ŻU-lia! fe-LIS a-ni-veh-SA-riu!",
+    "audio": "audio/l/l24-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Obrigada! Tô muito feliz hoje!",
+    "pl": "Dziękuję! Jestem dziś bardzo szczęśliwa!",
+    "en": "Thanks! I'm so happy today!",
+    "pron_pl": "o-bri-GA-da! to MŨJ-tu fe-LIS O-żi!",
+    "audio": "audio/l/l24-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Isso aqui é pra você. É da Polônia.",
+    "pl": "To dla ciebie. Z Polski.",
+    "en": "This is for you. It's from Poland.",
+    "pron_pl": "I-su a-KI e pra vo-SE. e da po-LO-nia.",
+    "audio": "audio/l/l24-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Oxe, que fofo! Chocolate polonês?",
+    "pl": "Ojej, jak słodko! Polska czekolada?",
+    "en": "Aww, how sweet! Polish chocolate?",
+    "pron_pl": "O-szi, ki FO-fu! szo-ko-LA-ti po-lo-NES?",
+    "audio": "audio/l/l24-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "É! Vocês cantam parabéns agora?",
+    "pl": "Tak! Teraz śpiewacie sto lat?",
+    "en": "Yes! Are you singing happy birthday now?",
+    "pron_pl": "e! vo-SES KÃ-tãu pa-ra-BẼJS a-GO-ra?",
+    "audio": "audio/l/l24-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Vamos! Mas tu canta também, visse? É Parabéns pra você!",
+    "pl": "Tak! Ale ty też śpiewasz, wiesz? To „Parabéns pra você”!",
+    "en": "Yes! But you sing too, okay? It's “Parabéns pra você”!",
+    "pron_pl": "VA-mus! majs tu KÃ-ta tã-BẼJ, VI-si? e pa-ra-BẼJS pra vo-SE!",
+    "audio": "audio/l/l24-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Tô nervoso, mas bora! Tô animado!",
+    "pl": "Trochę się stresuję, ale dawaj! Cieszę się!",
+    "en": "I'm nervous, but let's go! I'm excited!",
+    "pron_pl": "to neh-VO-zu, majs BO-ra! to a-ni-MA-du!",
+    "audio": "audio/l/l24-08.mp3"
+   }
+  ],
+  "pattern": "Tô muito ___",
+  "pattern_pl": "Jestem bardzo ___",
+  "drill": [
+   {
+    "pl": "Jestem bardzo szczęśliwy.",
+    "en": "I'm very happy.",
+    "pt": "Tô muito feliz.",
+    "accept_pt": [
+     "estou muito feliz",
+     "tô feliz"
+    ],
+    "audio": "audio/d/l24-1.mp3"
+   },
+   {
+    "pl": "Jestem bardzo podekscytowany.",
+    "en": "I'm very excited.",
+    "pt": "Tô muito animado.",
+    "accept_pt": [
+     "estou muito animado",
+     "tô animado"
+    ],
+    "audio": "audio/d/l24-2.mp3"
+   },
+   {
+    "pl": "Jestem bardzo zmęczony.",
+    "en": "I'm very tired.",
+    "pt": "Tô muito cansado.",
+    "accept_pt": [
+     "estou muito cansado",
+     "tô cansado"
+    ],
+    "audio": "audio/d/l24-3.mp3"
+   },
+   {
+    "pl": "Jestem bardzo zdenerwowany.",
+    "en": "I'm very nervous.",
+    "pt": "Tô muito nervoso.",
+    "accept_pt": [
+     "estou muito nervoso",
+     "tô nervoso"
+    ],
+    "audio": "audio/d/l24-4.mp3"
+   },
+   {
+    "pl": "Jestem bardzo smutny.",
+    "en": "I'm very sad.",
+    "pt": "Tô muito triste.",
+    "accept_pt": [
+     "estou muito triste",
+     "tô triste"
+    ],
+    "audio": "audio/d/l24-5.mp3"
+   },
+   {
+    "pl": "Jestem bardzo zmartwiony.",
+    "en": "I'm very worried.",
+    "pt": "Tô muito preocupado.",
+    "accept_pt": [
+     "estou muito preocupado",
+     "tô preocupado"
+    ],
+    "audio": "audio/d/l24-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l25",
+  "title_pl": "Zgubiony telefon",
+  "situation": "Wracasz do barraca, w której wczoraj siedziałeś",
+  "requires_rank": 625,
+  "speakers": {
+   "A": "Seu Raimundo (barraqueiro)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "Ô, macho! Tá procurando alguma coisa?",
+    "pl": "Ej, stary! Szukasz czegoś?",
+    "en": "Hey, man! Looking for something?",
+    "pron_pl": "o, MA-szu! ta pro-ku-RÃ-du ał-GU-ma KO-za?",
+    "audio": "audio/l/l25-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Tô! Eu perdi meu celular!",
+    "pl": "Tak! Zgubiłem telefon!",
+    "en": "Yes! I lost my phone!",
+    "pron_pl": "to! ew peh-DI mew se-lu-LA(h)!",
+    "audio": "audio/l/l25-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Vixe! Onde tu tava?",
+    "pl": "O rety! Gdzie byłeś?",
+    "en": "Oh no! Where were you?",
+    "pron_pl": "VI-szi! Õ-di tu TA-va?",
+    "audio": "audio/l/l25-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Aqui, na barraca. Ontem à tarde.",
+    "pl": "Tutaj, w barraca. Wczoraj po południu.",
+    "en": "Here, at the beach stall. Yesterday afternoon.",
+    "pron_pl": "a-KI, na ba-HA-ka. Õ-tẽj a TAH-di.",
+    "audio": "audio/l/l25-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Como ele é? É grande?",
+    "pl": "Jak wygląda? Duży?",
+    "en": "What does it look like? Is it big?",
+    "pron_pl": "KO-mu E-li e? e GRÃ-di?",
+    "audio": "audio/l/l25-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Não, é pequeno e preto.",
+    "pl": "Nie, mały i czarny.",
+    "en": "No, it's small and black.",
+    "pron_pl": "nãu, e pe-KE-nu i PRE-tu.",
+    "audio": "audio/l/l25-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Tá aqui, ó! Tá comigo.",
+    "pl": "Jest tutaj, patrz! Mam go.",
+    "en": "Here it is, look! I've got it.",
+    "pron_pl": "ta a-KI, o! ta ko-MI-gu.",
+    "audio": "audio/l/l25-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Eita, que bom! Muito obrigado, Seu Raimundo!",
+    "pl": "O rety, jak dobrze! Bardzo dziękuję, panie Raimundo!",
+    "en": "Wow, great! Thank you so much, Mr. Raimundo!",
+    "pron_pl": "EJ-ta, ki bõ! MŨJ-tu o-bri-GA-du, sew haj-MŨ-du!",
+    "audio": "audio/l/l25-08.mp3"
+   }
+  ],
+  "pattern": "Eu perdi meu ___",
+  "pattern_pl": "Zgubiłem (mój) ___",
+  "drill": [
+   {
+    "pl": "Zgubiłem telefon.",
+    "en": "I lost my phone.",
+    "pt": "Eu perdi meu celular.",
+    "accept_pt": [
+     "perdi meu celular",
+     "perdi o celular"
+    ],
+    "audio": "audio/d/l25-1.mp3"
+   },
+   {
+    "pl": "Zgubiłem ładowarkę.",
+    "en": "I lost my charger.",
+    "pt": "Eu perdi meu carregador.",
+    "accept_pt": [
+     "perdi meu carregador",
+     "perdi o carregador"
+    ],
+    "audio": "audio/d/l25-2.mp3"
+   },
+   {
+    "pl": "Zgubiłem paszport.",
+    "en": "I lost my passport.",
+    "pt": "Eu perdi meu passaporte.",
+    "accept_pt": [
+     "perdi meu passaporte",
+     "perdi o passaporte"
+    ],
+    "audio": "audio/d/l25-3.mp3"
+   },
+   {
+    "pl": "Zgubiłem dokument.",
+    "en": "I lost my ID.",
+    "pt": "Eu perdi meu documento.",
+    "accept_pt": [
+     "perdi meu documento",
+     "perdi o documento"
+    ],
+    "audio": "audio/d/l25-4.mp3"
+   },
+   {
+    "pl": "Zgubiłem kartę.",
+    "en": "I lost my card.",
+    "pt": "Eu perdi meu cartão.",
+    "accept_pt": [
+     "perdi meu cartão",
+     "perdi o cartão"
+    ],
+    "audio": "audio/d/l25-5.mp3"
+   },
+   {
+    "pl": "Zgubiłem kapelusz.",
+    "en": "I lost my hat.",
+    "pt": "Eu perdi meu chapéu.",
+    "accept_pt": [
+     "perdi meu chapéu",
+     "perdi o chapéu"
+    ],
+    "audio": "audio/d/l25-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l26",
+  "title_pl": "U lekarza: za dużo słońca",
+  "situation": "Gabinet lekarski w Natal",
+  "requires_rank": 650,
+  "speakers": {
+   "A": "Dra. Fernanda (lekarka)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "Bom dia! O que você tá sentindo?",
+    "pl": "Dzień dobry! Co panu dolega?",
+    "en": "Good morning! What are you feeling?",
+    "pron_pl": "bõ DI-a! u ki vo-SE ta sẽ-TĨ-du?",
+    "audio": "audio/l/l26-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Bom dia, doutora. Tô com dor de cabeça.",
+    "pl": "Dzień dobry, pani doktor. Boli mnie głowa.",
+    "en": "Good morning, doctor. I have a headache.",
+    "pron_pl": "bõ DI-a, do-TO-ra. to kõ do(h) di ka-BE-sa.",
+    "audio": "audio/l/l26-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Desde quando?",
+    "pl": "Od kiedy?",
+    "en": "Since when?",
+    "pron_pl": "DEŻ-di KUÃ-du?",
+    "audio": "audio/l/l26-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Desde ontem. E tô com febre também.",
+    "pl": "Od wczoraj. I mam też gorączkę.",
+    "en": "Since yesterday. And I have a fever too.",
+    "pron_pl": "DEŻ-di Õ-tẽj. i to kõ FE-bri tã-BẼJ.",
+    "audio": "audio/l/l26-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Ficou muito tempo no sol, foi?",
+    "pl": "Długo był pan na słońcu, tak?",
+    "en": "Spent a long time in the sun, did you?",
+    "pron_pl": "fi-KO MŨJ-tu TẼ-pu nu soł, foj?",
+    "audio": "audio/l/l26-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Fiquei. O dia todo na praia.",
+    "pl": "Tak. Cały dzień na plaży.",
+    "en": "Yes. The whole day at the beach.",
+    "pron_pl": "fi-KEJ. u DI-a TO-du na PRA-ja.",
+    "audio": "audio/l/l26-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Vixe! Isso é sol demais. Toma esse remédio e bebe muita água, visse?",
+    "pl": "O rety! To za dużo słońca. Proszę brać ten lek i pić dużo wody, dobrze?",
+    "en": "Oh dear! That's too much sun. Take this medicine and drink lots of water, okay?",
+    "pron_pl": "VI-szi! I-su e soł di-MAJS. TO-ma E-si he-ME-diu i BE-bi MŨJ-ta A-gua, VI-si?",
+    "audio": "audio/l/l26-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Tá bom, doutora. Obrigado!",
+    "pl": "Dobrze, pani doktor. Dziękuję!",
+    "en": "Okay, doctor. Thank you!",
+    "pron_pl": "ta bõ, do-TO-ra. o-bri-GA-du!",
+    "audio": "audio/l/l26-08.mp3"
+   }
+  ],
+  "pattern": "Tô com dor de ___",
+  "pattern_pl": "Boli mnie ___",
+  "drill": [
+   {
+    "pl": "Boli mnie głowa.",
+    "en": "I have a headache.",
+    "pt": "Tô com dor de cabeça.",
+    "accept_pt": [
+     "estou com dor de cabeça",
+     "dor de cabeça"
+    ],
+    "audio": "audio/d/l26-1.mp3"
+   },
+   {
+    "pl": "Boli mnie brzuch.",
+    "en": "I have a stomachache.",
+    "pt": "Tô com dor de barriga.",
+    "accept_pt": [
+     "estou com dor de barriga",
+     "dor de barriga"
+    ],
+    "audio": "audio/d/l26-2.mp3"
+   },
+   {
+    "pl": "Boli mnie ząb.",
+    "en": "I have a toothache.",
+    "pt": "Tô com dor de dente.",
+    "accept_pt": [
+     "estou com dor de dente",
+     "dor de dente"
+    ],
+    "audio": "audio/d/l26-3.mp3"
+   },
+   {
+    "pl": "Boli mnie gardło.",
+    "en": "I have a sore throat.",
+    "pt": "Tô com dor de garganta.",
+    "accept_pt": [
+     "estou com dor de garganta",
+     "dor de garganta"
+    ],
+    "audio": "audio/d/l26-4.mp3"
+   },
+   {
+    "pl": "Boli mnie ucho.",
+    "en": "I have an earache.",
+    "pt": "Tô com dor de ouvido.",
+    "accept_pt": [
+     "estou com dor de ouvido",
+     "dor de ouvido"
+    ],
+    "audio": "audio/d/l26-5.mp3"
+   },
+   {
+    "pl": "Boli mnie żołądek.",
+    "en": "My stomach hurts.",
+    "pt": "Tô com dor de estômago.",
+    "accept_pt": [
+     "estou com dor de estômago",
+     "dor de estômago"
+    ],
+    "audio": "audio/d/l26-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l27",
+  "title_pl": "São João: czerwcowe święto Nordeste",
+  "situation": "Thiago opowiada o festach São João",
+  "requires_rank": 675,
+  "speakers": {
+   "A": "Thiago (kumpel z Natal)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "Rapaz, em junho tem São João! Tu já foi?",
+    "pl": "Chłopie, w czerwcu jest São João! Byłeś kiedyś?",
+    "en": "Dude, in June there's São João! Have you ever been?",
+    "pron_pl": "ha-PAS, ẽj ŻU-niu tẽj sãu żu-ÃU! tu ża foj?",
+    "audio": "audio/l/l27-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Nunca. O que tem no São João?",
+    "pl": "Nigdy. Co jest na São João?",
+    "en": "Never. What happens at São João?",
+    "pron_pl": "NŨ-ka. u ki tẽj nu sãu żu-ÃU?",
+    "audio": "audio/l/l27-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Tem forró pé de serra, quadrilha, fogueira...",
+    "pl": "Jest forró pé de serra, kadryl, ognisko...",
+    "en": "There's traditional forró, square dancing, bonfires...",
+    "pron_pl": "tẽj fo-HO pe di SE-ha, kua-DRI-lia, fo-GEJ-ra...",
+    "audio": "audio/l/l27-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "E comida? Tem comida boa?",
+    "pl": "A jedzenie? Jest dobre jedzenie?",
+    "en": "And food? Is there good food?",
+    "pron_pl": "i ko-MI-da? tẽj ko-MI-da BO-a?",
+    "audio": "audio/l/l27-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Demais! Milho, pamonha, canjica... É bom que só!",
+    "pl": "Mnóstwo! Kukurydza, pamonha, canjica... Pycha!",
+    "en": "Loads! Corn, pamonha, canjica... It's so good!",
+    "pron_pl": "di-MAJS! MI-liu, pa-MO-nia, kã-ŻI-ka... e bõ ki so!",
+    "audio": "audio/l/l27-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "E a música? É só forró?",
+    "pl": "A muzyka? Tylko forró?",
+    "en": "And the music? Only forró?",
+    "pron_pl": "i a MU-zi-ka? e so fo-HO?",
+    "audio": "audio/l/l27-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Forró, xote, baião... Sanfona, zabumba e triângulo. Luiz Gonzaga, visse?",
+    "pl": "Forró, xote, baião... Akordeon, zabumba i trójkąt. Luiz Gonzaga, wiesz?",
+    "en": "Forró, xote, baião... Accordion, zabumba drum and triangle. Luiz Gonzaga, you know?",
+    "pron_pl": "fo-HO, SZO-ti, baj-ÃU... sã-FO-na, za-BŨ-ba i tri-Ã-gu-lu. lu-IS gõ-ZA-ga, VI-si?",
+    "audio": "audio/l/l27-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Massa! Em junho eu vou com vocês!",
+    "pl": "Super! W czerwcu idę z wami!",
+    "en": "Awesome! In June I'm going with you!",
+    "pron_pl": "MA-sa! ẽj ŻU-niu ew vo kõ vo-SES!",
+    "audio": "audio/l/l27-08.mp3"
+   }
+  ],
+  "pattern": "No São João tem ___",
+  "pattern_pl": "Na São João jest ___",
+  "drill": [
+   {
+    "pl": "Na São João jest forró.",
+    "en": "At São João there's forró.",
+    "pt": "No São João tem forró.",
+    "accept_pt": [
+     "no São João tem muito forró",
+     "tem forró no São João"
+    ],
+    "audio": "audio/d/l27-1.mp3"
+   },
+   {
+    "pl": "Na São João jest kadryl.",
+    "en": "At São João there's square dancing.",
+    "pt": "No São João tem quadrilha.",
+    "accept_pt": [
+     "tem quadrilha no São João"
+    ],
+    "audio": "audio/d/l27-2.mp3"
+   },
+   {
+    "pl": "Na São João jest ognisko.",
+    "en": "At São João there's a bonfire.",
+    "pt": "No São João tem fogueira.",
+    "accept_pt": [
+     "tem fogueira no São João"
+    ],
+    "audio": "audio/d/l27-3.mp3"
+   },
+   {
+    "pl": "Na São João jest kukurydza.",
+    "en": "At São João there's corn.",
+    "pt": "No São João tem milho.",
+    "accept_pt": [
+     "tem milho no São João"
+    ],
+    "audio": "audio/d/l27-4.mp3"
+   },
+   {
+    "pl": "Na São João jest canjica.",
+    "en": "At São João there's canjica.",
+    "pt": "No São João tem canjica.",
+    "accept_pt": [
+     "tem canjica no São João"
+    ],
+    "audio": "audio/d/l27-5.mp3"
+   },
+   {
+    "pl": "Na São João jest pamonha.",
+    "en": "At São João there's pamonha.",
+    "pt": "No São João tem pamonha.",
+    "accept_pt": [
+     "tem pamonha no São João"
+    ],
+    "audio": "audio/d/l27-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l28",
+  "title_pl": "O que você faz? Rozmowa o pracy",
+  "situation": "Wieczór w barzinho, nowy znajomy pyta o pracę",
+  "requires_rank": 700,
+  "speakers": {
+   "A": "Paulo (przewodnik z Natal)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "E tu, Radek? O que você faz?",
+    "pl": "A ty, Radek? Czym się zajmujesz?",
+    "en": "And you, Radek? What do you do?",
+    "pron_pl": "i tu, RA-dek? u ki vo-SE fas?",
+    "audio": "audio/l/l28-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Eu trabalho com computador. E você?",
+    "pl": "Pracuję z komputerami. A ty?",
+    "en": "I work with computers. And you?",
+    "pron_pl": "ew tra-BA-liu kõ kõ-pu-ta-DO(h). i vo-SE?",
+    "audio": "audio/l/l28-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Eu trabalho com turismo. Levo gringo pras dunas!",
+    "pl": "Pracuję w turystyce. Wożę gringo na wydmy!",
+    "en": "I work in tourism. I take gringos to the dunes!",
+    "pron_pl": "ew tra-BA-liu kõ tu-RIZ-mu. LE-vu GRĨ-gu pras DU-nas!",
+    "audio": "audio/l/l28-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Massa! E você fala inglês?",
+    "pl": "Super! A mówisz po angielsku?",
+    "en": "Awesome! And do you speak English?",
+    "pron_pl": "MA-sa! i vo-SE FA-la ĩ-GLES?",
+    "audio": "audio/l/l28-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Um pouco. E tu fala português muito bem!",
+    "pl": "Trochę. A ty bardzo dobrze mówisz po portugalsku!",
+    "en": "A little. And you speak Portuguese really well!",
+    "pron_pl": "ũ PO-ku. i tu FA-la poh-tu-GES MŨJ-tu bẽj!",
+    "audio": "audio/l/l28-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Oxe, que nada! Tô aprendendo português.",
+    "pl": "Weź, gdzie tam! Uczę się portugalskiego.",
+    "en": "Nah, not at all! I'm learning Portuguese.",
+    "pron_pl": "O-szi, ki NA-da! to a-prẽ-DẼ-du poh-tu-GES.",
+    "audio": "audio/l/l28-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "E tá aprendendo bem! Já fala oxe e visse!",
+    "pl": "I dobrze ci idzie! Już mówisz oxe i visse!",
+    "en": "And you're doing well! You already say oxe and visse!",
+    "pron_pl": "i ta a-prẽ-DẼ-du bẽj! ża FA-la O-szi i VI-si!",
+    "audio": "audio/l/l28-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Claro! Agora eu sou potiguar, visse?",
+    "pl": "No jasne! Teraz jestem potiguar, wiesz?",
+    "en": "Of course! Now I'm potiguar, you know?",
+    "pron_pl": "KLA-ru! a-GO-ra ew so po-ti-GUA(h), VI-si?",
+    "audio": "audio/l/l28-08.mp3"
+   }
+  ],
+  "pattern": "Eu trabalho com ___",
+  "pattern_pl": "Pracuję w / z ___",
+  "drill": [
+   {
+    "pl": "Pracuję z komputerami.",
+    "en": "I work with computers.",
+    "pt": "Eu trabalho com computador.",
+    "accept_pt": [
+     "trabalho com computador",
+     "trabalho com informática"
+    ],
+    "audio": "audio/d/l28-1.mp3"
+   },
+   {
+    "pl": "Pracuję w turystyce.",
+    "en": "I work in tourism.",
+    "pt": "Eu trabalho com turismo.",
+    "accept_pt": [
+     "trabalho com turismo"
+    ],
+    "audio": "audio/d/l28-2.mp3"
+   },
+   {
+    "pl": "Pracuję w rękodziele.",
+    "en": "I work in handicrafts.",
+    "pt": "Eu trabalho com artesanato.",
+    "accept_pt": [
+     "trabalho com artesanato"
+    ],
+    "audio": "audio/d/l28-3.mp3"
+   },
+   {
+    "pl": "Pracuję w muzyce.",
+    "en": "I work in music.",
+    "pt": "Eu trabalho com música.",
+    "accept_pt": [
+     "trabalho com música"
+    ],
+    "audio": "audio/d/l28-4.mp3"
+   },
+   {
+    "pl": "Pracuję w sprzedaży.",
+    "en": "I work in sales.",
+    "pt": "Eu trabalho com vendas.",
+    "accept_pt": [
+     "trabalho com vendas"
+    ],
+    "audio": "audio/d/l28-5.mp3"
+   },
+   {
+    "pl": "Pracuję z dziećmi.",
+    "en": "I work with children.",
+    "pt": "Eu trabalho com crianças.",
+    "accept_pt": [
+     "trabalho com criança",
+     "trabalho com crianças"
+    ],
+    "audio": "audio/d/l28-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l29",
+  "title_pl": "W aptece: oparzenie słoneczne",
+  "situation": "Apteka niedaleko plaży",
+  "requires_rank": 725,
+  "speakers": {
+   "A": "Seu Edson (farmaceuta)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "Boa tarde! Posso ajudar?",
+    "pl": "Dzień dobry! W czym mogę pomóc?",
+    "en": "Good afternoon! Can I help?",
+    "pron_pl": "BO-a TAH-di! PO-su a-żu-DA(h)?",
+    "audio": "audio/l/l29-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Boa tarde! Tem alguma coisa pra queimadura de sol?",
+    "pl": "Dzień dobry! Jest coś na oparzenie słoneczne?",
+    "en": "Good afternoon! Do you have something for sunburn?",
+    "pron_pl": "BO-a TAH-di! tẽj ał-GU-ma KO-za pra kej-ma-DU-ra di soł?",
+    "audio": "audio/l/l29-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Vixe, tá vermelho mesmo! Tem esse creme aqui.",
+    "pl": "O rety, naprawdę jesteś czerwony! Jest ten krem.",
+    "en": "Wow, you're really red! There's this cream here.",
+    "pron_pl": "VI-szi, ta veh-ME-liu MEZ-mu! tẽj E-si KRE-mi a-KI.",
+    "audio": "audio/l/l29-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Obrigado. E protetor solar? Qual é o melhor?",
+    "pl": "Dzięki. A krem z filtrem? Który jest najlepszy?",
+    "en": "Thanks. And sunscreen? Which one is best?",
+    "pron_pl": "o-bri-GA-du. i pro-te-TO(h) so-LA(h)? kuał e u me-LIO(h)?",
+    "audio": "audio/l/l29-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Esse, fator cinquenta. O sol de Natal é forte, visse?",
+    "pl": "Ten, filtr pięćdziesiąt. Słońce w Natal jest mocne, wiesz?",
+    "en": "This one, SPF fifty. The Natal sun is strong, you know?",
+    "pron_pl": "E-si, fa-TO(h) sĩ-KUẼ-ta. u soł di na-TAŁ e FOH-ti, VI-si?",
+    "audio": "audio/l/l29-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Tô vendo! E tem remédio pra dor de cabeça?",
+    "pl": "Widzę! A jest lek na ból głowy?",
+    "en": "I can tell! And do you have something for a headache?",
+    "pron_pl": "to VẼ-du! i tẽj he-ME-diu pra do(h) di ka-BE-sa?",
+    "audio": "audio/l/l29-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Tem, sim. Toma um a cada oito horas. Mais alguma coisa?",
+    "pl": "Jest. Jedną co osiem godzin. Coś jeszcze?",
+    "en": "Yes. Take one every eight hours. Anything else?",
+    "pron_pl": "tẽj, sĩ. TO-ma ũ a KA-da OJ-tu O-ras. majs ał-GU-ma KO-za?",
+    "audio": "audio/l/l29-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Não, só isso. Quanto é?",
+    "pl": "Nie, tylko to. Ile płacę?",
+    "en": "No, that's it. How much is it?",
+    "pron_pl": "nãu, so I-su. KUÃ-tu e?",
+    "audio": "audio/l/l29-08.mp3"
+   }
+  ],
+  "pattern": "Tem alguma coisa pra ___?",
+  "pattern_pl": "Jest coś na ___?",
+  "drill": [
+   {
+    "pl": "Jest coś na oparzenie słoneczne?",
+    "en": "Do you have something for sunburn?",
+    "pt": "Tem alguma coisa pra queimadura de sol?",
+    "accept_pt": [
+     "tem algo pra queimadura de sol?",
+     "tem remédio pra queimadura?"
+    ],
+    "audio": "audio/d/l29-1.mp3"
+   },
+   {
+    "pl": "Jest coś na ból głowy?",
+    "en": "Do you have something for a headache?",
+    "pt": "Tem alguma coisa pra dor de cabeça?",
+    "accept_pt": [
+     "tem algo pra dor de cabeça?",
+     "tem remédio pra dor de cabeça?"
+    ],
+    "audio": "audio/d/l29-2.mp3"
+   },
+   {
+    "pl": "Jest coś na ból brzucha?",
+    "en": "Do you have something for a stomachache?",
+    "pt": "Tem alguma coisa pra dor de barriga?",
+    "accept_pt": [
+     "tem algo pra dor de barriga?"
+    ],
+    "audio": "audio/d/l29-3.mp3"
+   },
+   {
+    "pl": "Jest coś na grypę?",
+    "en": "Do you have something for the flu?",
+    "pt": "Tem alguma coisa pra gripe?",
+    "accept_pt": [
+     "tem algo pra gripe?",
+     "tem remédio pra gripe?"
+    ],
+    "audio": "audio/d/l29-4.mp3"
+   },
+   {
+    "pl": "Jest coś na ukąszenia komarów?",
+    "en": "Do you have something for mosquito bites?",
+    "pt": "Tem alguma coisa pra picada de mosquito?",
+    "accept_pt": [
+     "tem algo pra picada de mosquito?"
+    ],
+    "audio": "audio/d/l29-5.mp3"
+   },
+   {
+    "pl": "Jest coś na kaszel?",
+    "en": "Do you have something for a cough?",
+    "pt": "Tem alguma coisa pra tosse?",
+    "accept_pt": [
+     "tem algo pra tosse?",
+     "tem remédio pra tosse?"
+    ],
+    "audio": "audio/d/l29-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l30",
+  "title_pl": "Oxe, massa, arretado: slang z Natal",
+  "situation": "Rafa tłumaczy ci lokalne słówka",
+  "requires_rank": 750,
+  "speakers": {
+   "A": "Rafa (znajomy z Natal)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "E aí, Radek, tá aprendendo nosso jeito de falar?",
+    "pl": "No i jak, Radek, uczysz się, jak tu gadamy?",
+    "en": "So, Radek, learning the way we talk?",
+    "pron_pl": "i a-I, RA-dek, ta a-prẽ-DẼ-du NO-su ŻEJ-tu di fa-LA(h)?",
+    "audio": "audio/l/l30-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Tô! Mas o que significa arretado?",
+    "pl": "Tak! Ale co znaczy arretado?",
+    "en": "Yes! But what does arretado mean?",
+    "pron_pl": "to! majs u ki sig-ni-FI-ka a-he-TA-du?",
+    "audio": "audio/l/l30-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Arretado é muito bom, massa demais! Tipo: o forró foi arretado!",
+    "pl": "Arretado to bardzo dobry, mega super! Na przykład: forró było arretado!",
+    "en": "Arretado means really good, super awesome! Like: the forró was arretado!",
+    "pron_pl": "a-he-TA-du e MŨJ-tu bõ, MA-sa di-MAJS! TI-pu: u fo-HO foj a-he-TA-du!",
+    "audio": "audio/l/l30-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "E pantim? A Bia disse: deixe de pantim!",
+    "pl": "A pantim? Bia powiedziała: deixe de pantim!",
+    "en": "And pantim? Bia said: deixe de pantim!",
+    "pron_pl": "i pã-TĨ? a BI-a DI-si: DEJ-szi di pã-TĨ!",
+    "audio": "audio/l/l30-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Pantim é frescura, drama. Deixe de pantim é: para com isso!",
+    "pl": "Pantim to fochy, dramat. Deixe de pantim znaczy: przestań!",
+    "en": "Pantim is fuss, drama. Deixe de pantim means: cut it out!",
+    "pron_pl": "pã-TĨ e fres-KU-ra, DRA-ma. DEJ-szi di pã-TĨ e: PA-ra kõ I-su!",
+    "audio": "audio/l/l30-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Ah, entendi! E avexado?",
+    "pl": "Aha, rozumiem! A avexado?",
+    "en": "Ah, got it! And avexado?",
+    "pron_pl": "a, ẽ-tẽ-DI! i a-ve-SZA-du?",
+    "audio": "audio/l/l30-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "É com pressa. Tu tá sempre avexado, macho! Se avexe não!",
+    "pl": "To w pośpiechu. Ty zawsze się spieszysz, stary! Nie śpiesz się!",
+    "en": "It means in a hurry. You're always rushing, man! Take it easy!",
+    "pron_pl": "e kõ PRE-sa. tu ta SẼ-pri a-ve-SZA-du, MA-szu! si a-VE-szi nãu!",
+    "audio": "audio/l/l30-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Oxe, tá mangando de mim, é? Pare de mangar!",
+    "pl": "Weź, nabijasz się ze mnie? Przestań się nabijać!",
+    "en": "Hey, are you making fun of me? Stop teasing!",
+    "pron_pl": "O-szi, ta mã-GÃ-du di mĩ, e? PA-ri di mã-GA(h)!",
+    "audio": "audio/l/l30-08.mp3"
+   }
+  ],
+  "pattern": "O que significa ___?",
+  "pattern_pl": "Co znaczy ___?",
+  "drill": [
+   {
+    "pl": "Co znaczy „oxe”?",
+    "en": "What does “oxe” mean?",
+    "pt": "O que significa oxe?",
+    "accept_pt": [
+     "oxe significa o quê?",
+     "o que é oxe?"
+    ],
+    "audio": "audio/d/l30-1.mp3"
+   },
+   {
+    "pl": "Co znaczy „massa”?",
+    "en": "What does “massa” mean?",
+    "pt": "O que significa massa?",
+    "accept_pt": [
+     "massa significa o quê?",
+     "o que é massa?"
+    ],
+    "audio": "audio/d/l30-2.mp3"
+   },
+   {
+    "pl": "Co znaczy „arretado”?",
+    "en": "What does “arretado” mean?",
+    "pt": "O que significa arretado?",
+    "accept_pt": [
+     "arretado significa o quê?",
+     "o que é arretado?"
+    ],
+    "audio": "audio/d/l30-3.mp3"
+   },
+   {
+    "pl": "Co znaczy „pantim”?",
+    "en": "What does “pantim” mean?",
+    "pt": "O que significa pantim?",
+    "accept_pt": [
+     "pantim significa o quê?",
+     "o que é pantim?"
+    ],
+    "audio": "audio/d/l30-4.mp3"
+   },
+   {
+    "pl": "Co znaczy „avexado”?",
+    "en": "What does “avexado” mean?",
+    "pt": "O que significa avexado?",
+    "accept_pt": [
+     "avexado significa o quê?",
+     "o que é avexado?"
+    ],
+    "audio": "audio/d/l30-5.mp3"
+   },
+   {
+    "pl": "Co znaczy „abestado”?",
+    "en": "What does “abestado” mean?",
+    "pt": "O que significa abestado?",
+    "accept_pt": [
+     "abestado significa o quê?",
+     "o que é abestado?"
+    ],
+    "audio": "audio/d/l30-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l31",
+  "title_pl": "Randka: te pego às oito",
+  "situation": "Umawiasz się z Larissą na wieczór",
+  "requires_rank": 775,
+  "speakers": {
+   "A": "Larissa (znajoma z Natal)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "Oi, Radek! Vamos marcar alguma coisa?",
+    "pl": "Cześć, Radek! Umówimy się na coś?",
+    "en": "Hi, Radek! Shall we plan something?",
+    "pron_pl": "oj, RA-dek! VA-mus mah-KA(h) ał-GU-ma KO-za?",
+    "audio": "audio/l/l31-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Vamos! Tem show ao vivo hoje no barzinho.",
+    "pl": "Jasne! Dziś jest koncert na żywo w barze.",
+    "en": "Sure! There's a live show at the bar tonight.",
+    "pron_pl": "VA-mus! tẽj szoł aw VI-vu O-żi nu bah-ZI-niu.",
+    "audio": "audio/l/l31-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Massa! Que horas?",
+    "pl": "Super! O której?",
+    "en": "Cool! What time?",
+    "pron_pl": "MA-sa! ki O-ras?",
+    "audio": "audio/l/l31-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Te pego às oito. Pode ser?",
+    "pl": "Przyjadę po ciebie o ósmej. Może być?",
+    "en": "I'll pick you up at eight. Okay?",
+    "pron_pl": "ti PE-gu as OJ-tu. PO-di se(h)?",
+    "audio": "audio/l/l31-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Pode! Mas não vá chegar atrasado, visse?",
+    "pl": "Może! Tylko się nie spóźnij, wiesz?",
+    "en": "Sure! But don't be late, okay?",
+    "pron_pl": "PO-di! majs nãu va sze-GA(h) a-tra-ZA-du, VI-si?",
+    "audio": "audio/l/l31-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Desculpa o atraso! O Uber demorou.",
+    "pl": "Przepraszam za spóźnienie! Uber się wlókł.",
+    "en": "Sorry I'm late! The Uber took forever.",
+    "pron_pl": "des-KUŁ-pa u a-TRA-zu! u U-beh de-mo-RO.",
+    "audio": "audio/l/l31-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Oxe, relaxa! Tu tá bonito hoje, viu?",
+    "pl": "Weź, wyluzuj! Ładnie dziś wyglądasz, wiesz?",
+    "en": "Oh, relax! You look nice today, you know?",
+    "pron_pl": "O-szi, he-LA-sza! tu ta bo-NI-tu O-żi, viw?",
+    "audio": "audio/l/l31-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Obrigado! Você tá linda. Bora dançar um forró?",
+    "pl": "Dzięki! Ty wyglądasz pięknie. Zatańczymy forró?",
+    "en": "Thanks! You look beautiful. Shall we dance some forró?",
+    "pron_pl": "o-bri-GA-du! vo-SE ta LĨ-da. BO-ra dã-SA(h) ũ fo-HO?",
+    "audio": "audio/l/l31-08.mp3"
+   }
+  ],
+  "pattern": "Te pego às ___",
+  "pattern_pl": "Przyjadę po ciebie o ___",
+  "drill": [
+   {
+    "pl": "Przyjadę po ciebie o siódmej.",
+    "en": "I'll pick you up at seven.",
+    "pt": "Te pego às sete.",
+    "accept_pt": [
+     "pego você às sete",
+     "te pego sete horas"
+    ],
+    "audio": "audio/d/l31-1.mp3"
+   },
+   {
+    "pl": "Przyjadę po ciebie o ósmej.",
+    "en": "I'll pick you up at eight.",
+    "pt": "Te pego às oito.",
+    "accept_pt": [
+     "pego você às oito",
+     "te pego oito horas"
+    ],
+    "audio": "audio/d/l31-2.mp3"
+   },
+   {
+    "pl": "Przyjadę po ciebie o dziewiątej.",
+    "en": "I'll pick you up at nine.",
+    "pt": "Te pego às nove.",
+    "accept_pt": [
+     "pego você às nove",
+     "te pego nove horas"
+    ],
+    "audio": "audio/d/l31-3.mp3"
+   },
+   {
+    "pl": "Przyjadę po ciebie o dziesiątej.",
+    "en": "I'll pick you up at ten.",
+    "pt": "Te pego às dez.",
+    "accept_pt": [
+     "pego você às dez",
+     "te pego dez horas"
+    ],
+    "audio": "audio/d/l31-4.mp3"
+   },
+   {
+    "pl": "Przyjadę po ciebie o szóstej.",
+    "en": "I'll pick you up at six.",
+    "pt": "Te pego às seis.",
+    "accept_pt": [
+     "pego você às seis",
+     "te pego seis horas"
+    ],
+    "audio": "audio/d/l31-5.mp3"
+   },
+   {
+    "pl": "Przyjadę po ciebie o piątej.",
+    "en": "I'll pick you up at five.",
+    "pt": "Te pego às cinco.",
+    "accept_pt": [
+     "pego você às cinco",
+     "te pego cinco horas"
+    ],
+    "audio": "audio/d/l31-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l32",
+  "title_pl": "Wieczór na Via Costeira",
+  "situation": "Nocny spacer nadmorską Via Costeira",
+  "requires_rank": 800,
+  "speakers": {
+   "A": "Bia (znajoma z Natal)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "Que noite linda na Via Costeira! Olha a lua!",
+    "pl": "Jaka piękna noc na Via Costeira! Patrz na księżyc!",
+    "en": "What a beautiful night on Via Costeira! Look at the moon!",
+    "pron_pl": "ki NOJ-ti LĨ-da na VI-a kosz-TEJ-ra! O-lia a LU-a!",
+    "audio": "audio/l/l32-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Que lindo! E agora, o que a gente faz?",
+    "pl": "Pięknie! I co teraz robimy?",
+    "en": "Beautiful! So what do we do now?",
+    "pron_pl": "ki LĨ-du! i a-GO-ra, u ki a ŻẼ-ti fas?",
+    "audio": "audio/l/l32-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Bora tomar uma gelada no barzinho?",
+    "pl": "Idziemy na zimne piwko do baru?",
+    "en": "Shall we grab a cold beer at the bar?",
+    "pron_pl": "BO-ra to-MA(h) U-ma że-LA-da nu bah-ZI-niu?",
+    "audio": "audio/l/l32-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Bora! A galera do rolê vai também?",
+    "pl": "Idziemy! Ekipa też idzie?",
+    "en": "Let's go! Is the crew coming too?",
+    "pron_pl": "BO-ra! a ga-LE-ra du ho-LE vaj tã-BẼJ?",
+    "audio": "audio/l/l32-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Vai! O Thiago e a Júlia já tão lá.",
+    "pl": "Tak! Thiago i Júlia już tam są.",
+    "en": "Yes! Thiago and Júlia are already there.",
+    "pron_pl": "vaj! u ti-A-gu i a ŻU-lia ża tãu la.",
+    "audio": "audio/l/l32-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "E depois? Tem forró hoje?",
+    "pl": "A potem? Jest dziś forró?",
+    "en": "And after? Is there forró tonight?",
+    "pron_pl": "i de-POJS? tẽj fo-HO O-żi?",
+    "audio": "audio/l/l32-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Tem! Depois a gente vai dançar um arrasta-pé até tarde!",
+    "pl": "Jest! Potem idziemy potańczyć arrasta-pé do późna!",
+    "en": "Yes! Afterwards we'll dance arrasta-pé until late!",
+    "pron_pl": "tẽj! de-POJS a ŻẼ-ti vaj dã-SA(h) ũ a-HASZ-ta-PE a-TE TAH-di!",
+    "audio": "audio/l/l32-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Arretado! Bora pro rolê!",
+    "pl": "Ekstra! Ruszamy w miasto!",
+    "en": "Awesome! Let's go out!",
+    "pron_pl": "a-he-TA-du! BO-ra pru ho-LE!",
+    "audio": "audio/l/l32-08.mp3"
+   }
+  ],
+  "pattern": "Bora ___?",
+  "pattern_pl": "Może ___? / Idziemy ___?",
+  "drill": [
+   {
+    "pl": "Idziemy na zimne piwko?",
+    "en": "Shall we grab a cold beer?",
+    "pt": "Bora tomar uma gelada?",
+    "accept_pt": [
+     "vamos tomar uma gelada?",
+     "bora tomar uma?"
+    ],
+    "audio": "audio/d/l32-1.mp3"
+   },
+   {
+    "pl": "Zatańczymy forró?",
+    "en": "Shall we dance some forró?",
+    "pt": "Bora dançar um forró?",
+    "accept_pt": [
+     "vamos dançar um forró?",
+     "bora dançar forró?"
+    ],
+    "audio": "audio/d/l32-2.mp3"
+   },
+   {
+    "pl": "Ruszamy w miasto?",
+    "en": "Shall we go out?",
+    "pt": "Bora pro rolê?",
+    "accept_pt": [
+     "vamos pro rolê?",
+     "bora dar um rolê?"
+    ],
+    "audio": "audio/d/l32-3.mp3"
+   },
+   {
+    "pl": "Idziemy do baru?",
+    "en": "Shall we go to the bar?",
+    "pt": "Bora pro barzinho?",
+    "accept_pt": [
+     "vamos pro barzinho?"
+    ],
+    "audio": "audio/d/l32-4.mp3"
+   },
+   {
+    "pl": "Zobaczymy zachód słońca?",
+    "en": "Shall we watch the sunset?",
+    "pt": "Bora ver o pôr do sol?",
+    "accept_pt": [
+     "vamos ver o pôr do sol?"
+    ],
+    "audio": "audio/d/l32-5.mp3"
+   },
+   {
+    "pl": "Zjemy coś?",
+    "en": "Shall we eat something?",
+    "pt": "Bora comer alguma coisa?",
+    "accept_pt": [
+     "vamos comer alguma coisa?",
+     "bora comer?"
+    ],
+    "audio": "audio/d/l32-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l33",
+  "title_pl": "Carnatal: jeszcze jedno, z lodem!",
+  "situation": "Stoisko z napojami na Carnatal",
+  "requires_rank": 825,
+  "speakers": {
+   "A": "Diego (sprzedawca na Carnatal)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "Fala, meu rei! Vai querer o quê?",
+    "pl": "Siema, szefie! Co podać?",
+    "en": "Hey, my man! What'll it be?",
+    "pron_pl": "FA-la, mew hej! vaj ke-RE(h) u KE?",
+    "audio": "audio/l/l33-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Me vê uma gelada, por favor.",
+    "pl": "Poproszę zimne piwo.",
+    "en": "I'll have a cold beer, please.",
+    "pron_pl": "mi ve U-ma że-LA-da, poh fa-VO(h).",
+    "audio": "audio/l/l33-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Tá aqui. Primeira vez no Carnatal?",
+    "pl": "Proszę. Pierwszy raz na Carnatal?",
+    "en": "Here you go. First time at Carnatal?",
+    "pron_pl": "ta a-KI. pri-MEJ-ra ves nu kah-na-TAŁ?",
+    "audio": "audio/l/l33-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "É! Que barulho! Tá cheio demais!",
+    "pl": "Tak! Ale hałas! Strasznie tłoczno!",
+    "en": "Yes! So loud! It's packed!",
+    "pron_pl": "e! ki ba-RU-liu! ta SZEJ-u di-MAJS!",
+    "audio": "audio/l/l33-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "É assim mesmo, carnaval fora de época! Bora, mais uma?",
+    "pl": "Tak to wygląda, karnawał poza sezonem! To co, jeszcze jedno?",
+    "en": "That's how it is, an off-season carnival! So, another one?",
+    "pron_pl": "e a-SĨ MEZ-mu, kah-na-VAŁ FO-ra di E-po-ka! BO-ra, majs U-ma?",
+    "audio": "audio/l/l33-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Mais uma, mas me vê uma água também.",
+    "pl": "Jeszcze jedno, ale poproszę też wodę.",
+    "en": "One more, but give me a water too.",
+    "pron_pl": "majs U-ma, majs mi ve U-ma A-gua tã-BẼJ.",
+    "audio": "audio/l/l33-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Com gelo ou sem gelo?",
+    "pl": "Z lodem czy bez?",
+    "en": "With ice or without?",
+    "pron_pl": "kõ ŻE-lu ow sẽj ŻE-lu?",
+    "audio": "audio/l/l33-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Com gelo! Aceita pix?",
+    "pl": "Z lodem! Mogę zapłacić pixem?",
+    "en": "With ice! Do you take pix?",
+    "pron_pl": "kõ ŻE-lu! a-SEJ-ta piks?",
+    "audio": "audio/l/l33-08.mp3"
+   }
+  ],
+  "pattern": "Me vê ___, por favor",
+  "pattern_pl": "Poproszę ___",
+  "drill": [
+   {
+    "pl": "Poproszę zimne piwo.",
+    "en": "A cold beer, please.",
+    "pt": "Me vê uma gelada, por favor.",
+    "accept_pt": [
+     "me vê uma gelada",
+     "uma gelada, por favor"
+    ],
+    "audio": "audio/d/l33-1.mp3"
+   },
+   {
+    "pl": "Poproszę wodę.",
+    "en": "A water, please.",
+    "pt": "Me vê uma água, por favor.",
+    "accept_pt": [
+     "me vê uma água",
+     "uma água, por favor"
+    ],
+    "audio": "audio/d/l33-2.mp3"
+   },
+   {
+    "pl": "Poproszę jeszcze jedno.",
+    "en": "One more, please.",
+    "pt": "Me vê mais uma, por favor.",
+    "accept_pt": [
+     "me vê mais uma",
+     "mais uma, por favor"
+    ],
+    "audio": "audio/d/l33-3.mp3"
+   },
+   {
+    "pl": "Poproszę sok bez lodu.",
+    "en": "A juice without ice, please.",
+    "pt": "Me vê um suco sem gelo, por favor.",
+    "accept_pt": [
+     "me vê um suco sem gelo",
+     "um suco sem gelo"
+    ],
+    "audio": "audio/d/l33-4.mp3"
+   },
+   {
+    "pl": "Poproszę wodę kokosową.",
+    "en": "A coconut water, please.",
+    "pt": "Me vê uma água de coco, por favor.",
+    "accept_pt": [
+     "me vê uma água de coco",
+     "um coco, por favor"
+    ],
+    "audio": "audio/d/l33-5.mp3"
+   },
+   {
+    "pl": "Poproszę napój gazowany.",
+    "en": "A soda, please.",
+    "pt": "Me vê um refrigerante, por favor.",
+    "accept_pt": [
+     "me vê um refri",
+     "um refrigerante, por favor"
+    ],
+    "audio": "audio/d/l33-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l34",
+  "title_pl": "Rybak i jangada",
+  "situation": "Rano na plaży, rybak proponuje rejs jangadą",
+  "requires_rank": 850,
+  "speakers": {
+   "A": "Seu Chico (rybak, jangadeiro)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "Bom dia! Quer fazer um passeio de jangada?",
+    "pl": "Dzień dobry! Chcesz popłynąć jangadą?",
+    "en": "Good morning! Want to take a jangada ride?",
+    "pron_pl": "bõ DI-a! ke(h) fa-ZE(h) ũ pa-SEJ-u di żã-GA-da?",
+    "audio": "audio/l/l34-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Bom dia! Quanto é o passeio?",
+    "pl": "Dzień dobry! Ile kosztuje rejs?",
+    "en": "Good morning! How much is the ride?",
+    "pron_pl": "bõ DI-a! KUÃ-tu e u pa-SEJ-u?",
+    "audio": "audio/l/l34-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Cinquenta por pessoa. Uma hora no mar.",
+    "pl": "Pięćdziesiąt od osoby. Godzina na morzu.",
+    "en": "Fifty per person. One hour at sea.",
+    "pron_pl": "sĩ-KUẼ-ta poh pe-SO-a. U-ma O-ra nu mah.",
+    "audio": "audio/l/l34-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "O senhor é pescador?",
+    "pl": "Jest pan rybakiem?",
+    "en": "Are you a fisherman?",
+    "pron_pl": "u se-NIO(h) e pes-ka-DO(h)?",
+    "audio": "audio/l/l34-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Sou, desde menino! Meu pai era jangadeiro também.",
+    "pl": "Tak, od dziecka! Mój ojciec też był jangadeiro.",
+    "en": "I am, since I was a boy! My father was a jangada fisherman too.",
+    "pron_pl": "so, DEŻ-di me-NI-nu! mew paj E-ra żã-ga-DEJ-ru tã-BẼJ.",
+    "audio": "audio/l/l34-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Que massa! E o mar tá calmo hoje?",
+    "pl": "Super! A morze jest dziś spokojne?",
+    "en": "Cool! And is the sea calm today?",
+    "pron_pl": "ki MA-sa! i u mah ta KAŁ-mu O-żi?",
+    "audio": "audio/l/l34-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Tá calmo, e a maré tá baixa. Dia bom pra pegar um bronze!",
+    "pl": "Spokojne, i jest odpływ. Dobry dzień, żeby się poopalać!",
+    "en": "It's calm, and the tide is low. A good day to get a tan!",
+    "pron_pl": "ta KAŁ-mu, i a ma-RE ta BAJ-sza. DI-a bõ pra pe-GA(h) ũ BRÕ-zi!",
+    "audio": "audio/l/l34-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Fechado! Bora de jangada!",
+    "pl": "Umowa! Płyniemy jangadą!",
+    "en": "Deal! Let's go by jangada!",
+    "pron_pl": "fe-SZA-du! BO-ra di żã-GA-da!",
+    "audio": "audio/l/l34-08.mp3"
+   }
+  ],
+  "pattern": "Quanto é o passeio de ___?",
+  "pattern_pl": "Ile kosztuje wycieczka ___?",
+  "drill": [
+   {
+    "pl": "Ile kosztuje rejs jangadą?",
+    "en": "How much is the jangada ride?",
+    "pt": "Quanto é o passeio de jangada?",
+    "accept_pt": [
+     "quanto custa o passeio de jangada?"
+    ],
+    "audio": "audio/d/l34-1.mp3"
+   },
+   {
+    "pl": "Ile kosztuje wycieczka buggy?",
+    "en": "How much is the buggy tour?",
+    "pt": "Quanto é o passeio de buggy?",
+    "accept_pt": [
+     "quanto custa o passeio de buggy?"
+    ],
+    "audio": "audio/d/l34-2.mp3"
+   },
+   {
+    "pl": "Ile kosztuje rejs łodzią?",
+    "en": "How much is the boat trip?",
+    "pt": "Quanto é o passeio de barco?",
+    "accept_pt": [
+     "quanto custa o passeio de barco?"
+    ],
+    "audio": "audio/d/l34-3.mp3"
+   },
+   {
+    "pl": "Ile kosztuje przejażdżka na dromaderze?",
+    "en": "How much is the dromedary ride?",
+    "pt": "Quanto é o passeio de dromedário?",
+    "accept_pt": [
+     "quanto custa o passeio de dromedário?"
+    ],
+    "audio": "audio/d/l34-4.mp3"
+   },
+   {
+    "pl": "Ile kosztuje rejs motorówką?",
+    "en": "How much is the speedboat trip?",
+    "pt": "Quanto é o passeio de lancha?",
+    "accept_pt": [
+     "quanto custa o passeio de lancha?"
+    ],
+    "audio": "audio/d/l34-5.mp3"
+   },
+   {
+    "pl": "Ile kosztuje wycieczka kajakiem?",
+    "en": "How much is the kayak tour?",
+    "pt": "Quanto é o passeio de caiaque?",
+    "accept_pt": [
+     "quanto custa o passeio de caiaque?"
+    ],
+    "audio": "audio/d/l34-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l35",
+  "title_pl": "Deszczowa „zima” w Natal",
+  "situation": "Ulewa w lipcu, chowacie się w kawiarni",
+  "requires_rank": 875,
+  "speakers": {
+   "A": "Júlia (znajoma z Natal)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "Vixe, que chuva! O inverno chegou, visse?",
+    "pl": "O rety, ale leje! Przyszła zima, wiesz?",
+    "en": "Wow, what rain! Winter has arrived, you know?",
+    "pron_pl": "VI-szi, ki SZU-va! u ĩ-VEH-nu sze-GO, VI-si?",
+    "audio": "audio/l/l35-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Inverno? Mas tá vinte e oito graus!",
+    "pl": "Zima? Ale jest dwadzieścia osiem stopni!",
+    "en": "Winter? But it's twenty-eight degrees!",
+    "pron_pl": "ĩ-VEH-nu? majs ta VĨ-ti i OJ-tu graws!",
+    "audio": "audio/l/l35-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Aqui inverno é tempo de chuva, não de frio.",
+    "pl": "Tu zima to pora deszczowa, a nie zimno.",
+    "en": "Here winter means rainy season, not cold.",
+    "pron_pl": "a-KI ĩ-VEH-nu e TẼ-pu di SZU-va, nãu di FRI-u.",
+    "audio": "audio/l/l35-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Ah, entendi! E vai chover o dia todo?",
+    "pl": "Aha, rozumiem! I będzie padać cały dzień?",
+    "en": "Ah, got it! And will it rain all day?",
+    "pron_pl": "a, ẽ-tẽ-DI! i vaj szo-VE(h) u DI-a TO-du?",
+    "audio": "audio/l/l35-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Não, aqui chove e logo passa. Olha o céu ali, já tá abrindo.",
+    "pl": "Nie, tu popada i zaraz przechodzi. Patrz na niebo, już się przejaśnia.",
+    "en": "No, here it rains and soon passes. Look at the sky, it's already clearing.",
+    "pron_pl": "nãu, a-KI SZO-vi i LO-gu PA-sa. O-lia u sew a-LI, ża ta a-BRĨ-du.",
+    "audio": "audio/l/l35-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Será que vai fazer sol à tarde?",
+    "pl": "Ciekawe, czy po południu wyjdzie słońce?",
+    "en": "I wonder if it'll be sunny in the afternoon?",
+    "pron_pl": "se-RA ki vaj fa-ZE(h) soł a TAH-di?",
+    "audio": "audio/l/l35-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Acho que sim. Mas leva o guarda-chuva, por via das dúvidas!",
+    "pl": "Myślę, że tak. Ale weź parasol, na wszelki wypadek!",
+    "en": "I think so. But take the umbrella, just in case!",
+    "pron_pl": "A-szu ki sĩ. majs LE-va u GUAH-da-SZU-va, poh VI-a das DU-vi-das!",
+    "audio": "audio/l/l35-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Tá bom! Tempo doido, né?",
+    "pl": "Dobra! Szalona pogoda, co?",
+    "en": "Okay! Crazy weather, huh?",
+    "pron_pl": "ta bõ! TẼ-pu DOJ-du, ne?",
+    "audio": "audio/l/l35-08.mp3"
+   }
+  ],
+  "pattern": "Será que vai ___ hoje?",
+  "pattern_pl": "Ciekawe, czy dziś będzie ___?",
+  "drill": [
+   {
+    "pl": "Ciekawe, czy dziś będzie padać?",
+    "en": "I wonder if it'll rain today?",
+    "pt": "Será que vai chover hoje?",
+    "accept_pt": [
+     "vai chover hoje?",
+     "será que chove hoje?"
+    ],
+    "audio": "audio/d/l35-1.mp3"
+   },
+   {
+    "pl": "Ciekawe, czy dziś będzie słońce?",
+    "en": "I wonder if it'll be sunny today?",
+    "pt": "Será que vai fazer sol hoje?",
+    "accept_pt": [
+     "vai fazer sol hoje?"
+    ],
+    "audio": "audio/d/l35-2.mp3"
+   },
+   {
+    "pl": "Ciekawe, czy dziś będzie wiało?",
+    "en": "I wonder if it'll be windy today?",
+    "pt": "Será que vai ventar hoje?",
+    "accept_pt": [
+     "vai ventar hoje?"
+    ],
+    "audio": "audio/d/l35-3.mp3"
+   },
+   {
+    "pl": "Ciekawe, czy dziś będzie zimno?",
+    "en": "I wonder if it'll be cold today?",
+    "pt": "Será que vai fazer frio hoje?",
+    "accept_pt": [
+     "vai fazer frio hoje?"
+    ],
+    "audio": "audio/d/l35-4.mp3"
+   },
+   {
+    "pl": "Ciekawe, czy dziś będą fale?",
+    "en": "I wonder if there'll be waves today?",
+    "pt": "Será que vai ter onda hoje?",
+    "accept_pt": [
+     "vai ter onda hoje?",
+     "tem onda hoje?"
+    ],
+    "audio": "audio/d/l35-5.mp3"
+   },
+   {
+    "pl": "Ciekawe, czy dziś będzie gorąco?",
+    "en": "I wonder if it'll be hot today?",
+    "pt": "Será que vai fazer calor hoje?",
+    "accept_pt": [
+     "vai fazer calor hoje?"
+    ],
+    "audio": "audio/d/l35-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l36",
+  "title_pl": "Kuchnia nordestina: carne de sol i spółka",
+  "situation": "Restauracja z kuchnią regionalną w Natal",
+  "requires_rank": 900,
+  "speakers": {
+   "A": "Seu Gilberto (właściciel restauracji)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "Seja bem-vindo! Já comeu comida nordestina de verdade?",
+    "pl": "Witamy! Jadłeś już prawdziwe jedzenie z Nordeste?",
+    "en": "Welcome! Have you had real northeastern food yet?",
+    "pron_pl": "SE-ża bẽj-VĨ-du! ża ko-MEW ko-MI-da noh-desz-TI-na di veh-DA-di?",
+    "audio": "audio/l/l36-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Já comi tapioca e cuscuz com ovo!",
+    "pl": "Jadłem tapiocę i kuskus z jajkiem!",
+    "en": "I've had tapioca and cuscuz with egg!",
+    "pron_pl": "ża ko-MI ta-pi-O-ka i kus-KUS kõ O-vu!",
+    "audio": "audio/l/l36-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Muito bem! E carne de sol com macaxeira, já comeu?",
+    "pl": "Brawo! A suszoną wołowinę z maniokiem już jadłeś?",
+    "en": "Well done! And sun-dried beef with cassava, have you had it?",
+    "pron_pl": "MŨJ-tu bẽj! i KAH-ni di soł kõ ma-ka-SZEJ-ra, ża ko-MEW?",
+    "audio": "audio/l/l36-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Ainda não. É salgado?",
+    "pl": "Jeszcze nie. Słone?",
+    "en": "Not yet. Is it salty?",
+    "pron_pl": "a-Ĩ-da nãu. e sał-GA-du?",
+    "audio": "audio/l/l36-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Um pouquinho. Vem com manteiga da terra e feijão verde. Danado de bom!",
+    "pl": "Troszkę. Podajemy z masłem klarowanym i zieloną fasolą. Diabelnie dobre!",
+    "en": "A little. It comes with clarified butter and green beans. Darn good!",
+    "pron_pl": "ũ po-KI-niu. vẽj kõ mã-TEJ-ga da TEH-ha i fej-ŻÃU VEH-di. da-NA-du di bõ!",
+    "audio": "audio/l/l36-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Então quero! E de sobremesa?",
+    "pl": "To poproszę! A na deser?",
+    "en": "Then I want it! And for dessert?",
+    "pron_pl": "ẽ-TÃU KE-ru! i di so-bre-ME-za?",
+    "audio": "audio/l/l36-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Bolo de macaxeira ou cocada. Os dois são uma delícia!",
+    "pl": "Ciasto z manioku albo cocada. Oba są przepyszne!",
+    "en": "Cassava cake or cocada. Both are delicious!",
+    "pron_pl": "BO-lu di ma-ka-SZEJ-ra ow ko-KA-da. us dojs sãu U-ma de-LI-sia!",
+    "audio": "audio/l/l36-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Bolo de macaxeira! Que delícia, vou voltar sempre!",
+    "pl": "Ciasto z manioku! Pycha, będę tu wracał!",
+    "en": "Cassava cake! So good, I'll keep coming back!",
+    "pron_pl": "BO-lu di ma-ka-SZEJ-ra! ki de-LI-sia, vo voł-TA(h) SẼ-pri!",
+    "audio": "audio/l/l36-08.mp3"
+   }
+  ],
+  "pattern": "Você já comeu ___?",
+  "pattern_pl": "Jadłeś już ___?",
+  "drill": [
+   {
+    "pl": "Jadłeś już suszoną wołowinę?",
+    "en": "Have you ever had sun-dried beef?",
+    "pt": "Você já comeu carne de sol?",
+    "accept_pt": [
+     "já comeu carne de sol?",
+     "tu já comeu carne de sol?"
+    ],
+    "audio": "audio/d/l36-1.mp3"
+   },
+   {
+    "pl": "Jadłeś już kuskus z jajkiem?",
+    "en": "Have you ever had cuscuz with egg?",
+    "pt": "Você já comeu cuscuz com ovo?",
+    "accept_pt": [
+     "já comeu cuscuz com ovo?"
+    ],
+    "audio": "audio/d/l36-2.mp3"
+   },
+   {
+    "pl": "Jadłeś już baião de dois?",
+    "en": "Have you ever had baião de dois?",
+    "pt": "Você já comeu baião de dois?",
+    "accept_pt": [
+     "já comeu baião de dois?"
+    ],
+    "audio": "audio/d/l36-3.mp3"
+   },
+   {
+    "pl": "Jadłeś już ciasto z manioku?",
+    "en": "Have you ever had cassava cake?",
+    "pt": "Você já comeu bolo de macaxeira?",
+    "accept_pt": [
+     "já comeu bolo de macaxeira?"
+    ],
+    "audio": "audio/d/l36-4.mp3"
+   },
+   {
+    "pl": "Jadłeś już cocadę?",
+    "en": "Have you ever had cocada?",
+    "pt": "Você já comeu cocada?",
+    "accept_pt": [
+     "já comeu cocada?"
+    ],
+    "audio": "audio/d/l36-5.mp3"
+   },
+   {
+    "pl": "Jadłeś już paçocę z suszonej wołowiny?",
+    "en": "Have you ever had paçoca de carne de sol?",
+    "pt": "Você já comeu paçoca de carne de sol?",
+    "accept_pt": [
+     "já comeu paçoca?",
+     "você já comeu paçoca?"
+    ],
+    "audio": "audio/d/l36-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l37",
+  "title_pl": "Targ rękodzieła w Centro de Turismo",
+  "situation": "Stoisko z koronkami w dawnym więzieniu, dziś Centro de Turismo",
+  "requires_rank": 925,
+  "speakers": {
+   "A": "Dona Rita (rękodzielniczka)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "Boa tarde! Pode olhar à vontade, visse?",
+    "pl": "Dzień dobry! Proszę śmiało oglądać!",
+    "en": "Good afternoon! Feel free to look around!",
+    "pron_pl": "BO-a TAH-di! PO-di o-LIA(h) a võ-TA-di, VI-si?",
+    "audio": "audio/l/l37-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Obrigado! Que bonito! Isso é renda de bilro?",
+    "pl": "Dziękuję! Jakie ładne! To koronka klockowa?",
+    "en": "Thanks! So pretty! Is this bobbin lace?",
+    "pron_pl": "o-bri-GA-du! ki bo-NI-tu! I-su e HẼ-da di BIŁ-ru?",
+    "audio": "audio/l/l37-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "É, sim. Eu mesma que fiz. É artesanato daqui do RN.",
+    "pl": "Tak. Sama zrobiłam. To rękodzieło stąd, z RN.",
+    "en": "Yes. I made it myself. It's local handicraft from RN.",
+    "pron_pl": "e, sĩ. ew MEZ-ma ki fis. e ah-te-za-NA-tu da-KI du E-hi E-ni.",
+    "audio": "audio/l/l37-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Que lindo! Quanto custa essa toalha?",
+    "pl": "Piękne! Ile kosztuje ten obrus?",
+    "en": "Beautiful! How much is this tablecloth?",
+    "pron_pl": "ki LĨ-du! KUÃ-tu KUSZ-ta E-sa to-A-lia?",
+    "audio": "audio/l/l37-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Oitenta. Mas pra tu faço setenta.",
+    "pl": "Osiemdziesiąt. Ale tobie dam za siedemdziesiąt.",
+    "en": "Eighty. But for you, seventy.",
+    "pron_pl": "oj-TẼ-ta. majs pra tu FA-su se-TẼ-ta.",
+    "audio": "audio/l/l37-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Fechado! Que horas fecha o mercado? Quero voltar com minha mãe.",
+    "pl": "Umowa! O której zamykają targ? Chcę wrócić z mamą.",
+    "en": "Deal! What time does the market close? I want to come back with my mom.",
+    "pron_pl": "fe-SZA-du! ki O-ras FE-sza u meh-KA-du? KE-ru voł-TA(h) kõ MI-nia mãj.",
+    "audio": "audio/l/l37-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Fecha às seis. E amanhã abre às nove.",
+    "pl": "Zamykamy o szóstej. A jutro otwieramy o dziewiątej.",
+    "en": "It closes at six. And tomorrow it opens at nine.",
+    "pron_pl": "FE-sza as sejs. i a-ma-NIÃ A-bri as NO-vi.",
+    "audio": "audio/l/l37-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Beleza! Até amanhã, dona Rita!",
+    "pl": "Super! Do jutra, pani Rito!",
+    "en": "Great! See you tomorrow, Mrs. Rita!",
+    "pron_pl": "be-LE-za! a-TE a-ma-NIÃ, DO-na HI-ta!",
+    "audio": "audio/l/l37-08.mp3"
+   }
+  ],
+  "pattern": "Que horas ___?",
+  "pattern_pl": "O której ___?",
+  "drill": [
+   {
+    "pl": "O której otwierają?",
+    "en": "What time does it open?",
+    "pt": "Que horas abre?",
+    "accept_pt": [
+     "abre que horas?",
+     "que horas abre o mercado?"
+    ],
+    "audio": "audio/d/l37-1.mp3"
+   },
+   {
+    "pl": "O której zamykają?",
+    "en": "What time does it close?",
+    "pt": "Que horas fecha?",
+    "accept_pt": [
+     "fecha que horas?",
+     "que horas fecha o mercado?"
+    ],
+    "audio": "audio/d/l37-2.mp3"
+   },
+   {
+    "pl": "O której się zaczyna?",
+    "en": "What time does it start?",
+    "pt": "Que horas começa?",
+    "accept_pt": [
+     "começa que horas?"
+    ],
+    "audio": "audio/d/l37-3.mp3"
+   },
+   {
+    "pl": "O której się kończy?",
+    "en": "What time does it end?",
+    "pt": "Que horas termina?",
+    "accept_pt": [
+     "termina que horas?",
+     "que horas acaba?"
+    ],
+    "audio": "audio/d/l37-4.mp3"
+   },
+   {
+    "pl": "O której odjeżdża autobus?",
+    "en": "What time does the bus leave?",
+    "pt": "Que horas sai o ônibus?",
+    "accept_pt": [
+     "o ônibus sai que horas?"
+    ],
+    "audio": "audio/d/l37-5.mp3"
+   },
+   {
+    "pl": "O której przyjedziesz?",
+    "en": "What time are you arriving?",
+    "pt": "Que horas você chega?",
+    "accept_pt": [
+     "que horas tu chega?",
+     "chega que horas?"
+    ],
+    "audio": "audio/d/l37-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l38",
+  "title_pl": "Mecz w barze: ABC x América",
+  "situation": "Derby Natal w telewizji w barze",
+  "requires_rank": 950,
+  "speakers": {
+   "A": "Thiago (kibic ABC)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "E aí, beleza? Hoje é clássico: ABC e América!",
+    "pl": "Siema, jak leci? Dziś klasyk: ABC kontra América!",
+    "en": "Hey, all good? Today's the derby: ABC vs América!",
+    "pron_pl": "i a-I, be-LE-za? O-żi e KLA-si-ku: a-be-SE i a-ME-ri-ka!",
+    "audio": "audio/l/l38-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Massa! Você torce pra quem?",
+    "pl": "Super! Komu kibicujesz?",
+    "en": "Awesome! Who do you support?",
+    "pron_pl": "MA-sa! vo-SE TOH-si pra kẽj?",
+    "audio": "audio/l/l38-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "ABC, claro! O mais querido! E tu?",
+    "pl": "ABC, jasne! Najukochańszy! A ty?",
+    "en": "ABC, of course! The most beloved! And you?",
+    "pron_pl": "a-be-SE, KLA-ru! u majs ke-RI-du! i tu?",
+    "audio": "audio/l/l38-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Hoje eu sou ABC também!",
+    "pl": "Dziś ja też jestem za ABC!",
+    "en": "Today I'm ABC too!",
+    "pron_pl": "O-żi ew so a-be-SE tã-BẼJ!",
+    "audio": "audio/l/l38-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Gooool! Que golaço! Não acredito!",
+    "pl": "Goool! Co za gol! Nie wierzę!",
+    "en": "Goooal! What a goal! I can't believe it!",
+    "pron_pl": "GO-oł! ki go-LA-su! nãu a-kre-DI-tu!",
+    "audio": "audio/l/l38-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Que lindo! Bora tomar uma pra comemorar?",
+    "pl": "Pięknie! Napijemy się, żeby to uczcić?",
+    "en": "Beautiful! Shall we have one to celebrate?",
+    "pron_pl": "ki LĨ-du! BO-ra to-MA(h) U-ma pra ko-me-mo-RA(h)?",
+    "audio": "audio/l/l38-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Bora! Garçom, duas geladas aqui! Que calor, visse?",
+    "pl": "Jasne! Kelner, dwa zimne tutaj! Ale gorąco, co?",
+    "en": "Let's! Waiter, two cold ones here! So hot, huh?",
+    "pron_pl": "BO-ra! gah-SÕ, DU-as że-LA-das a-KI! ki ka-LO(h), VI-si?",
+    "audio": "audio/l/l38-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Que delícia! Futebol, gelada e galera: Natal é massa!",
+    "pl": "Pycha! Piłka, zimne piwo i ekipa: Natal jest super!",
+    "en": "So good! Football, cold beer and friends: Natal rocks!",
+    "pron_pl": "ki de-LI-sia! fu-te-BOŁ, że-LA-da i ga-LE-ra: na-TAŁ e MA-sa!",
+    "audio": "audio/l/l38-08.mp3"
+   }
+  ],
+  "pattern": "Que ___!",
+  "pattern_pl": "Co za ___! / Ale ___!",
+  "drill": [
+   {
+    "pl": "Co za gol!",
+    "en": "What a goal!",
+    "pt": "Que golaço!",
+    "accept_pt": [
+     "golaço!",
+     "que gol!"
+    ],
+    "audio": "audio/d/l38-1.mp3"
+   },
+   {
+    "pl": "Ale gorąco!",
+    "en": "So hot!",
+    "pt": "Que calor!",
+    "accept_pt": [
+     "que calorão!",
+     "pense num calor!"
+    ],
+    "audio": "audio/d/l38-2.mp3"
+   },
+   {
+    "pl": "Pycha!",
+    "en": "So delicious!",
+    "pt": "Que delícia!",
+    "accept_pt": [
+     "que gostoso!"
+    ],
+    "audio": "audio/d/l38-3.mp3"
+   },
+   {
+    "pl": "Jak pięknie!",
+    "en": "How beautiful!",
+    "pt": "Que lindo!",
+    "accept_pt": [
+     "que bonito!"
+    ],
+    "audio": "audio/d/l38-4.mp3"
+   },
+   {
+    "pl": "Jak tęsknię!",
+    "en": "I miss it so much!",
+    "pt": "Que saudade!",
+    "accept_pt": [
+     "que saudade, viu!"
+    ],
+    "audio": "audio/d/l38-5.mp3"
+   },
+   {
+    "pl": "Co za szczęście!",
+    "en": "What luck!",
+    "pt": "Que sorte!",
+    "accept_pt": [
+     "que sorte, visse!"
+    ],
+    "audio": "audio/d/l38-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l39",
+  "title_pl": "Wynajem mieszkania przy plaży",
+  "situation": "Oglądasz mieszkanie w Ponta Negra",
+  "requires_rank": 975,
+  "speakers": {
+   "A": "Seu Wellington (właściciel mieszkania)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "Bom dia! Esse é o apartamento. Pode entrar!",
+    "pl": "Dzień dobry! To jest mieszkanie. Proszę wejść!",
+    "en": "Good morning! This is the apartment. Come in!",
+    "pron_pl": "bõ DI-a! E-si e u a-pah-ta-MẼ-tu. PO-di ẽ-TRA(h)!",
+    "audio": "audio/l/l39-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Bom dia! Fica perto da praia?",
+    "pl": "Dzień dobry! Jest blisko plaży?",
+    "en": "Good morning! Is it close to the beach?",
+    "pron_pl": "bõ DI-a! FI-ka PEH-tu da PRA-ja?",
+    "audio": "audio/l/l39-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Pertinho! Cinco minutos a pé até o calçadão.",
+    "pl": "Bliziutko! Pięć minut pieszo do deptaku.",
+    "en": "Super close! Five minutes on foot to the boardwalk.",
+    "pron_pl": "peh-TI-niu! SĨ-ku mi-NU-tus a pe a-TE u kał-sa-DÃU.",
+    "audio": "audio/l/l39-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Massa! O apartamento tem ar-condicionado?",
+    "pl": "Super! Czy w mieszkaniu jest klimatyzacja?",
+    "en": "Great! Does the apartment have air conditioning?",
+    "pron_pl": "MA-sa! u a-pah-ta-MẼ-tu tẽj ah-kõ-di-sio-NA-du?",
+    "audio": "audio/l/l39-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Não tem, mas tem ventilador e a varanda pega o vento do mar.",
+    "pl": "Nie ma, ale jest wiatrak, a na balkon dochodzi wiatr od morza.",
+    "en": "No, but there's a fan, and the balcony catches the sea breeze.",
+    "pron_pl": "nãu tẽj, majs tẽj vẽ-ti-la-DO(h) i a va-RÃ-da PE-ga u VẼ-tu du mah.",
+    "audio": "audio/l/l39-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "E quanto é o aluguel?",
+    "pl": "A ile wynosi czynsz?",
+    "en": "And how much is the rent?",
+    "pron_pl": "i KUÃ-tu e u a-lu-GEŁ?",
+    "audio": "audio/l/l39-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Dois mil por mês, com água e internet.",
+    "pl": "Dwa tysiące miesięcznie, z wodą i internetem.",
+    "en": "Two thousand a month, with water and internet.",
+    "pron_pl": "dojs mił poh mes, kõ A-gua i ĩ-teh-NE-ti.",
+    "audio": "audio/l/l39-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Tá bom. E os vizinhos? São tranquilos?",
+    "pl": "Dobrze. A sąsiedzi? Spokojni?",
+    "en": "Okay. And the neighbors? Are they quiet?",
+    "pron_pl": "ta bõ. i us vi-ZI-nius? sãu trã-KUI-lus?",
+    "audio": "audio/l/l39-08.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Tranquilos demais! Só tem a Dona Socorro, que faz um bolo arretado.",
+    "pl": "Strasznie spokojni! Jest tylko pani Socorro, która piecze genialne ciasto.",
+    "en": "Super quiet! There's only Dona Socorro, who bakes an amazing cake.",
+    "pron_pl": "trã-KUI-lus di-MAJS! so tẽj a DO-na so-KO-hu, ki fas ũ BO-lu a-he-TA-du.",
+    "audio": "audio/l/l39-09.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Fechado! Quero o apartamento!",
+    "pl": "Umowa! Biorę to mieszkanie!",
+    "en": "Deal! I'll take the apartment!",
+    "pron_pl": "fe-SZA-du! KE-ru u a-pah-ta-MẼ-tu!",
+    "audio": "audio/l/l39-10.mp3"
+   }
+  ],
+  "pattern": "O apartamento tem ___?",
+  "pattern_pl": "Czy w mieszkaniu jest ___?",
+  "drill": [
+   {
+    "pl": "Czy w mieszkaniu jest klimatyzacja?",
+    "en": "Does the apartment have air conditioning?",
+    "pt": "O apartamento tem ar-condicionado?",
+    "accept_pt": [
+     "tem ar-condicionado?",
+     "tem ar?"
+    ],
+    "audio": "audio/d/l39-1.mp3"
+   },
+   {
+    "pl": "Czy w mieszkaniu jest balkon?",
+    "en": "Does the apartment have a balcony?",
+    "pt": "O apartamento tem varanda?",
+    "accept_pt": [
+     "tem varanda?"
+    ],
+    "audio": "audio/d/l39-2.mp3"
+   },
+   {
+    "pl": "Czy w mieszkaniu jest wiatrak?",
+    "en": "Does the apartment have a fan?",
+    "pt": "O apartamento tem ventilador?",
+    "accept_pt": [
+     "tem ventilador?"
+    ],
+    "audio": "audio/d/l39-3.mp3"
+   },
+   {
+    "pl": "Czy w mieszkaniu jest wi-fi?",
+    "en": "Does the apartment have wi-fi?",
+    "pt": "O apartamento tem wi-fi?",
+    "accept_pt": [
+     "tem wi-fi?",
+     "tem internet?"
+    ],
+    "audio": "audio/d/l39-4.mp3"
+   },
+   {
+    "pl": "Czy w mieszkaniu jest garaż?",
+    "en": "Does the apartment have a garage?",
+    "pt": "O apartamento tem garagem?",
+    "accept_pt": [
+     "tem garagem?"
+    ],
+    "audio": "audio/d/l39-5.mp3"
+   },
+   {
+    "pl": "Czy w mieszkaniu jest pralka?",
+    "en": "Does the apartment have a washing machine?",
+    "pt": "O apartamento tem máquina de lavar?",
+    "accept_pt": [
+     "tem máquina de lavar?"
+    ],
+    "audio": "audio/d/l39-6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "l40",
+  "title_pl": "Até mais! Pożegnanie z Natal",
+  "situation": "Ostatni wieczór w Ponta Negra przed powrotem",
+  "requires_rank": 1000,
+  "speakers": {
+   "A": "Rafa (znajomy z Natal)",
+   "B": "Ty"
+  },
+  "lines": [
+   {
+    "speaker": "A",
+    "pt": "Então é isso, Radek? Amanhã tu volta pra Polônia?",
+    "pl": "No to co, Radek? Jutro wracasz do Polski?",
+    "en": "So that's it, Radek? Tomorrow you go back to Poland?",
+    "pron_pl": "ẽ-TÃU e I-su, RA-dek? a-ma-NIÃ tu VOŁ-ta pra po-LO-nia?",
+    "audio": "audio/l/l40-01.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "É... Já tô com saudade de Natal.",
+    "pl": "Tak... Już tęsknię za Natal.",
+    "en": "Yeah... I already miss Natal.",
+    "pron_pl": "e... ża to kõ saw-DA-di di na-TAŁ.",
+    "audio": "audio/l/l40-02.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Oxe, e a gente vai sentir tua falta, visse? Tu é potiguar agora!",
+    "pl": "Weź, a my będziemy za tobą tęsknić, wiesz? Jesteś teraz potiguar!",
+    "en": "Hey, we'll miss you too, you know? You're potiguar now!",
+    "pron_pl": "O-szi, i a ŻẼ-ti vaj sẽ-TI(h) TU-a FAŁ-ta, VI-si? tu e po-ti-GUA(h) a-GO-ra!",
+    "audio": "audio/l/l40-03.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Valeu por tudo, Rafa! Vocês são massa demais.",
+    "pl": "Dzięki za wszystko, Rafa! Jesteście mega super.",
+    "en": "Thanks for everything, Rafa! You guys are awesome.",
+    "pron_pl": "va-LEW poh TU-du, HA-fa! vo-SES sãu MA-sa di-MAJS.",
+    "audio": "audio/l/l40-04.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Tu volta no São João?",
+    "pl": "Wrócisz na São João?",
+    "en": "Will you come back for São João?",
+    "pron_pl": "tu VOŁ-ta nu sãu żu-ÃU?",
+    "audio": "audio/l/l40-05.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Se Deus quiser! Já quero forró, tapioca e camarão.",
+    "pl": "Jeśli Bóg da! Już chcę forró, tapiocę i krewetki.",
+    "en": "God willing! I already want forró, tapioca and shrimp.",
+    "pron_pl": "si DEWS ki-ZE(h)! ża KE-ru fo-HO, ta-pi-O-ka i ka-ma-RÃU.",
+    "audio": "audio/l/l40-06.mp3"
+   },
+   {
+    "speaker": "A",
+    "pt": "Então tá combinado. Boa viagem, meu irmão! Fica com Deus.",
+    "pl": "To jesteśmy umówieni. Dobrej podróży, bracie! Zostań z Bogiem.",
+    "en": "Then it's a deal. Have a good trip, brother! God be with you.",
+    "pron_pl": "ẽ-TÃU ta kõ-bi-NA-du. BO-a vi-A-żẽj, mew ih-MÃU! FI-ka kõ DEWS.",
+    "audio": "audio/l/l40-07.mp3"
+   },
+   {
+    "speaker": "B",
+    "pt": "Obrigado, macho! Até mais!",
+    "pl": "Dzięki, stary! Do zobaczenia!",
+    "en": "Thanks, man! See you!",
+    "pron_pl": "o-bri-GA-du, MA-szu! a-TE majs!",
+    "audio": "audio/l/l40-08.mp3"
+   }
+  ],
+  "pattern": "Até ___!",
+  "pattern_pl": "Do ___! / Do zobaczenia ___!",
+  "drill": [
+   {
+    "pl": "Do zobaczenia!",
+    "en": "See you!",
+    "pt": "Até mais!",
+    "accept_pt": [
+     "até!",
+     "até mais, visse!"
+    ],
+    "audio": "audio/d/l40-1.mp3"
+   },
+   {
+    "pl": "Na razie! (do później)",
+    "en": "See you later!",
+    "pt": "Até logo!",
+    "accept_pt": [
+     "até já!"
+    ],
+    "audio": "audio/d/l40-2.mp3"
+   },
+   {
+    "pl": "Do jutra!",
+    "en": "See you tomorrow!",
+    "pt": "Até amanhã!",
+    "accept_pt": [
+     "até amanhã, visse!"
+    ],
+    "audio": "audio/d/l40-3.mp3"
+   },
+   {
+    "pl": "Do soboty!",
+    "en": "See you on Saturday!",
+    "pt": "Até sábado!",
+    "accept_pt": [
+     "até sábado, visse!"
+    ],
+    "audio": "audio/d/l40-4.mp3"
+   },
+   {
+    "pl": "Do São João!",
+    "en": "See you at São João!",
+    "pt": "Até o São João!",
+    "accept_pt": [
+     "até São João!"
+    ],
+    "audio": "audio/d/l40-5.mp3"
+   },
+   {
+    "pl": "Do następnego razu!",
+    "en": "Until next time!",
+    "pt": "Até a próxima!",
+    "accept_pt": [
+     "até a próxima, visse!"
+    ],
+    "audio": "audio/d/l40-6.mp3"
+   }
+  ]
+ }
+]
