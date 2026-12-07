@@ -239,3 +239,31 @@ code { font-size: .85em; word-break: break-all; }
 .field input[type=checkbox] { width: 26px; height: 26px; accent-color: var(--green); }
 .field input[type=range] { width: 100%; accent-color: var(--green); }
 .field output { color: var(--accent); }
+
+/* --- Tryb Auto (zawsze ciemny) --- */
+body.route-auto { background: var(--bg); }
+.auto-summary { font-size: 1.1rem; font-weight: 600; text-align: center; margin: 8px 0 18px; }
+.auto-go {
+  display: grid; place-items: center; width: min(78vw, 320px); aspect-ratio: 1; margin: 12px auto 16px; border-radius: 50%;
+  border: 6px solid var(--yellow); background: radial-gradient(circle at 35% 30%, #19B653, var(--green) 60%, var(--green-dark));
+  color: #fff; font: inherit; font-size: 2.6rem; font-weight: 800; letter-spacing: .02em; cursor: pointer;
+  box-shadow: 0 10px 40px rgba(0,0,0,.45); touch-action: manipulation;
+}
+.auto-go:active { transform: scale(.97); }
+.auto-go.resume { background: radial-gradient(circle at 35% 30%, #23C9C9, var(--teal-dark)); width: min(70vw, 280px); }
+.auto-go.hidden { display: none; }
+.banner.warn { background: #3A2A00; color: #FFE9A0; border-color: var(--yellow); }
+.banner.warn p { margin: 4px 0 0; font-size: .9rem; }
+.auto-toggle { background: var(--surface); border-radius: 16px; padding: 12px 14px; border: 1px solid var(--border); }
+.auto-run { display: flex; flex-direction: column; min-height: 100dvh; }
+.auto-head { display: grid; gap: 10px; padding-top: 8px; }
+.auto-phase { font-size: 1.1rem; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: .06em; }
+.auto-run .bar { background: #0B2F7A; }
+.auto-center { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 12px; padding: 20px 0; }
+.auto-word { font-size: clamp(2.2rem, 11vw, 3.6rem); font-weight: 800; line-height: 1.1; word-break: break-word; }
+.auto-sub { font-size: 1.4rem; color: var(--muted); }
+.auto-mic { font-size: 2.6rem; width: 90px; height: 90px; border-radius: 50%; display: grid; place-items: center; opacity: .25; transition: opacity .2s; }
+.auto-mic.on { opacity: 1; background: rgba(255,107,91,.2); animation: pulse 1s infinite; }
+.auto-info { min-height: 1.5em; font-size: 1.1rem; color: var(--muted); }
+.auto-foot { display: flex; justify-content: space-between; gap: 10px; padding-bottom: 8px; }
+.auto-foot .btn.small { min-height: 48px; padding: 8px 18px; }

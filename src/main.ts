@@ -7,7 +7,7 @@ route('test', () => import('./views/test').then((m) => m.default));
 route('fiszki', () => import('./views/cards').then((m) => m.default));
 route('ustawienia', () => import('./views/settings').then((m) => m.default));
 route('plan', soon);
-route('auto', soon);
+route('auto', () => import('./views/auto').then((m) => m.default));
 route('lekcje', soon);
 
 startRouter(document.getElementById('app')!);
