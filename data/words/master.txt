@@ -1,0 +1,1000 @@
+1|oi|geral
+2|sim|geral
+3|não|geral
+4|tudo bem?|geral
+5|obrigado|geral
+6|é|geral
+7|eu|geral
+8|você|geral
+9|tá|geral
+10|oxe|nordeste
+11|isso|geral
+12|que|geral
+13|e|geral
+14|de|geral
+15|o / a|geral
+16|um / uma|geral
+17|com|geral
+18|pra|geral
+19|aqui|geral
+20|eita|nordeste
+21|bom|geral
+22|muito|geral
+23|tudo|geral
+24|mais|geral
+25|agora|geral
+26|também|geral
+27|já|geral
+28|só|geral
+29|bem|geral
+30|massa|nordeste
+31|então|geral
+32|mas|geral
+33|porque|geral
+34|cadê?|geral
+35|onde?|geral
+36|como?|geral
+37|quem?|geral
+38|o quê?|geral
+39|quando?|geral
+40|tá massa|nordeste
+41|quanto custa?|geral
+42|qual?|geral
+43|por quê?|geral
+44|ele / ela|geral
+45|a gente|geral
+46|eles / elas|geral
+47|meu / minha|geral
+48|seu / sua|geral
+49|tchau|geral
+50|vixe|nordeste
+51|bom dia|geral
+52|boa tarde|geral
+53|boa noite|geral
+54|por favor|geral
+55|desculpa|geral
+56|com licença|geral
+57|de nada|geral
+58|tudo bom|geral
+59|beleza|geral
+60|oxente|nordeste
+61|legal|geral
+62|claro|geral
+63|certo|geral
+64|tá bom|geral
+65|não sei|geral
+66|sei|geral
+67|quero|geral
+68|vou|geral
+69|vai|geral
+70|visse?|nordeste
+71|tenho|geral
+72|tem|geral
+73|posso?|geral
+74|pode|geral
+75|preciso|geral
+76|gosto|geral
+77|acho|geral
+78|tô|geral
+79|sou|geral
+80|arretado|nordeste
+81|estou|geral
+82|foi|geral
+83|fui|geral
+84|vamos|geral
+85|bora|geral
+86|olha|geral
+87|espera|geral
+88|vem|geral
+89|faz|geral
+90|potiguar|natal
+91|fala|geral
+92|dá|geral
+93|deixa|geral
+94|sabe?|geral
+95|entendi|geral
+96|não entendi|geral
+97|pode repetir?|geral
+98|fala devagar, por favor|geral
+99|como é que é?|geral
+100|Natal|natal
+101|hoje|geral
+102|amanhã|geral
+103|ontem|geral
+104|dia|geral
+105|noite|geral
+106|tarde|geral
+107|hora|geral
+108|semana|geral
+109|ano|geral
+110|nordestino / nordestina|nordeste
+111|mês|geral
+112|casa|geral
+113|água|geral
+114|café|geral
+115|cerveja|geral
+116|comida|geral
+117|amigo / amiga|geral
+118|gente|geral
+119|pessoa|geral
+120|Ponta Negra|natal
+121|homem|geral
+122|mulher|geral
+123|menino / menina|geral
+124|nome|geral
+125|como você se chama?|geral
+126|meu nome é|geral
+127|prazer|geral
+128|de onde você é?|geral
+129|sou da Polônia|geral
+130|tapioca|nordeste
+131|polonês / polonesa|geral
+132|Brasil|geral
+133|brasileiro / brasileira|geral
+134|aí|geral
+135|lá|geral
+136|ali|geral
+137|perto|geral
+138|longe|geral
+139|grande|geral
+140|camarão|natal
+141|pequeno|geral
+142|novo|geral
+143|velho|geral
+144|bonito / bonita|geral
+145|feio|geral
+146|quente|geral
+147|frio|geral
+148|caro|geral
+149|barato|geral
+150|forró|nordeste
+151|fácil|geral
+152|difícil|geral
+153|painho|nordeste
+154|melhor|geral
+155|pior|geral
+156|mainha|nordeste
+157|tão|geral
+158|nada|geral
+159|macaxeira|nordeste
+160|nunca|geral
+161|sempre|geral
+162|cuscuz|nordeste
+163|às vezes|geral
+164|ainda|geral
+165|oxe, tudo bom?|nordeste
+166|depois|geral
+167|antes|geral
+168|bora pra praia?|natal
+169|logo|geral
+170|cedo|geral
+171|água de coco|nordeste
+172|tarde demais|geral
+173|rápido|geral
+174|vixe Maria!|nordeste
+175|devagar|geral
+176|um pouco|geral
+177|eita, danado!|nordeste
+178|demais|geral
+179|de novo|geral
+180|cabra|nordeste
+181|junto|geral
+182|sozinho|geral
+183|bichinho / bichinha|nordeste
+184|outro / outra|geral
+185|mesmo|geral
+186|abestado|nordeste
+187|cada|geral
+188|todo mundo|geral
+189|aperreado|nordeste
+190|alguém|geral
+191|ninguém|geral
+192|avexado|nordeste
+193|alguma coisa|geral
+194|coisa|geral
+195|se avexe não|nordeste
+196|lugar|geral
+197|vez|geral
+198|brocado|nordeste
+199|tempo|geral
+200|dinheiro|geral
+201|tô brocado|nordeste
+202|trabalho|geral
+203|problema|geral
+204|pantim|nordeste
+205|sem problema|geral
+206|verdade|geral
+207|mangar|nordeste
+208|é verdade?|geral
+209|sério?|geral
+210|tá mangando de mim?|nordeste
+211|nossa!|geral
+212|pirangueiro|nordeste
+213|caramba!|geral
+214|que legal!|geral
+215|botar boneco|nordeste
+216|que pena|geral
+217|que bom|geral
+218|cabra da peste|nordeste
+219|graças a Deus|geral
+220|se Deus quiser|geral
+221|macho|nordeste
+222|com certeza|geral
+223|pode ser|geral
+224|ô, macho!|nordeste
+225|talvez|geral
+226|acho que sim|geral
+227|mulher!|nordeste
+228|acho que não|geral
+229|de jeito nenhum|geral
+230|rapaz!|nordeste
+231|tanto faz|geral
+232|tô com fome|geral
+233|menino!|nordeste
+234|tô com sede|geral
+235|tô cansado|geral
+236|apois|nordeste
+237|tô com calor|geral
+238|tô com frio|geral
+239|pense!|nordeste
+240|tô bem|geral
+241|e você?|geral
+242|pense num calor!|nordeste
+243|tudo certo|geral
+244|mais ou menos|geral
+245|bom que só|nordeste
+246|um, dois, três|geral
+247|quatro|geral
+248|da gota|nordeste
+249|cinco|geral
+250|seis|geral
+251|porreta|nordeste
+252|sete|geral
+253|oito|geral
+254|danado de bom|nordeste
+255|nove|geral
+256|dez|geral
+257|arrodeio|nordeste
+258|vinte|geral
+259|cem|geral
+260|arengar|nordeste
+261|mil|geral
+262|primeiro|geral
+263|fuxico|nordeste
+264|último|geral
+265|metade|geral
+266|fuleiro|nordeste
+267|filho / filha|geral
+268|pai|geral
+269|gaiato|nordeste
+270|mãe|geral
+271|irmão / irmã|geral
+272|galego / galega|nordeste
+273|família|geral
+274|liso|nordeste
+275|namorado / namorada|geral
+276|marido|geral
+277|tô liso|nordeste
+278|esposa|geral
+279|avô / avó|geral
+280|zuada|nordeste
+281|tio / tia|geral
+282|primo / prima|geral
+283|munganga|nordeste
+284|criança|geral
+285|bebê|geral
+286|xodó|nordeste
+287|cachorro|geral
+288|gato|geral
+289|chamego|nordeste
+290|rua|geral
+291|cidade|geral
+292|leseira|nordeste
+293|centro|geral
+294|bairro|geral
+295|lesado|nordeste
+296|loja|geral
+297|mercado|geral
+298|botar|nordeste
+299|farmácia|geral
+300|banco|geral
+301|estribado|nordeste
+302|hospital|geral
+303|hotel|geral
+304|cabreiro|nordeste
+305|pousada|geral
+306|restaurante|geral
+307|encabulado|nordeste
+308|bar|geral
+309|praia|geral
+310|agoniado|nordeste
+311|mar|geral
+312|festa|geral
+313|aperreio|nordeste
+314|música|geral
+315|dança|geral
+316|dindin|nordeste
+317|dançar|geral
+318|cantar|geral
+319|bodega|nordeste
+320|comer|geral
+321|beber|geral
+322|sinal|nordeste
+323|dormir|geral
+324|acordar|geral
+325|parada|nordeste
+326|trabalhar|geral
+327|estudar|geral
+328|topique|natal
+329|morar|geral
+330|moro em|geral
+331|mototáxi|nordeste
+332|viajar|geral
+333|jerimum|nordeste
+334|passear|geral
+335|conhecer|geral
+336|carne de sol|nordeste
+337|encontrar|geral
+338|procurar|geral
+339|manteiga da terra|nordeste
+340|achar|geral
+341|ver|geral
+342|queijo coalho|nordeste
+343|ouvir|geral
+344|escutar|geral
+345|queijo de manteiga|nordeste
+346|dizer|geral
+347|perguntar|geral
+348|ginga com tapioca|natal
+349|responder|geral
+350|entender|geral
+351|caju|nordeste
+352|lembrar|geral
+353|esquecer|geral
+354|cajuína|nordeste
+355|pensar|geral
+356|amar|geral
+357|castanha de caju|natal
+358|voltar|geral
+359|chegar|geral
+360|suco de caju|nordeste
+361|sair|geral
+362|entrar|geral
+363|acerola|nordeste
+364|ficar|geral
+365|levar|geral
+366|cajá|nordeste
+367|trazer|geral
+368|pegar|geral
+369|graviola|nordeste
+370|comprar|geral
+371|vender|geral
+372|mangaba|nordeste
+373|pagar|geral
+374|custar|geral
+375|seriguela|nordeste
+376|abrir|geral
+377|fechar|geral
+378|pitomba|nordeste
+379|começar|geral
+380|terminar|geral
+381|umbu|nordeste
+382|ajudar|geral
+383|me ajuda?|geral
+384|baião de dois|nordeste
+385|usar|geral
+386|jogar|geral
+387|feijão verde|nordeste
+388|ler|geral
+389|escrever|geral
+390|paçoca de carne de sol|nordeste
+391|ligar|geral
+392|mandar mensagem|geral
+393|farofa|nordeste
+394|tomar|geral
+395|rapadura|nordeste
+396|tomar banho|geral
+397|andar|geral
+398|mungunzá|nordeste
+399|correr|geral
+400|nadar|geral
+401|canjica|nordeste
+402|sentar|geral
+403|levantar|geral
+404|pamonha|nordeste
+405|descansar|geral
+406|mudar|geral
+407|buchada|nordeste
+408|perder|geral
+409|ganhar|geral
+410|sarapatel|nordeste
+411|tentar|geral
+412|conseguir|geral
+413|galinha caipira|nordeste
+414|colocar|geral
+415|mostrar|geral
+416|caldinho|nordeste
+417|chamar|geral
+418|casar|geral
+419|peixe frito|natal
+420|nascer|geral
+421|morrer|geral
+422|lagosta|natal
+423|viver|geral
+424|sentir|geral
+425|caranguejo|nordeste
+426|cuidar|geral
+427|quanto é?|geral
+428|ostra|natal
+429|a conta, por favor|geral
+430|cardápio|geral
+431|espetinho|nordeste
+432|mesa|geral
+433|garçom|geral
+434|picolé|nordeste
+435|pedir|geral
+436|prato|geral
+437|sorvete de tapioca|natal
+438|copo|geral
+439|garrafa|geral
+440|pé de moleque|nordeste
+441|gelado|geral
+442|pão|geral
+443|bolo de rolo|nordeste
+444|arroz|geral
+445|feijão|geral
+446|beiju|nordeste
+447|carne|geral
+448|frango|geral
+449|mel de engenho|nordeste
+450|peixe|geral
+451|ovo|geral
+452|moqueca|nordeste
+453|queijo|geral
+454|cachaça|nordeste
+455|leite|geral
+456|suco|geral
+457|gelada|nordeste
+458|fruta|geral
+459|banana|geral
+460|uma gelada, por favor|nordeste
+461|manga|geral
+462|abacaxi|geral
+463|barraca de praia|natal
+464|coco|geral
+465|açúcar|geral
+466|barraqueiro|natal
+467|sal|geral
+468|pimenta|geral
+469|Morro do Careca|natal
+470|sorvete|geral
+471|doce|geral
+472|dunas|natal
+473|salgado|geral
+474|gostoso|geral
+475|Genipabu|natal
+476|delicioso|geral
+477|café da manhã|geral
+478|buggy|natal
+479|almoço|geral
+480|jantar|geral
+481|bugueiro|natal
+482|lanche|geral
+483|fome|geral
+484|com emoção ou sem emoção?|natal
+485|sede|geral
+486|banheiro|geral
+487|com emoção!|natal
+488|onde fica o banheiro?|geral
+489|quarto|geral
+490|esquibunda|natal
+491|cama|geral
+492|porta|geral
+493|aerobunda|natal
+494|janela|geral
+495|chave|geral
+496|dromedário|natal
+497|celular|geral
+498|carregador|geral
+499|jangada|natal
+500|internet|geral
+501|wi-fi|geral
+502|jangadeiro|natal
+503|senha|geral
+504|foto|geral
+505|piscinas naturais|natal
+506|tirar foto|geral
+507|vídeo|geral
+508|parrachos|natal
+509|mensagem|geral
+510|WhatsApp|geral
+511|Maracajaú|natal
+512|me manda no zap|geral
+513|número|geral
+514|Pipa|natal
+515|telefone|geral
+516|golfinho|natal
+517|endereço|geral
+518|carro|geral
+519|tartaruga|natal
+520|ônibus|geral
+521|avião|geral
+522|maré|nordeste
+523|aeroporto|geral
+524|estrada|geral
+525|maré alta|nordeste
+526|ponte|geral
+527|esquerda|geral
+528|maré baixa|nordeste
+529|direita|geral
+530|reto|geral
+531|coqueiro|nordeste
+532|em frente|geral
+533|do lado|geral
+534|pôr do sol|natal
+535|atrás|geral
+536|em cima|geral
+537|Via Costeira|natal
+538|embaixo|geral
+539|dentro|geral
+540|Praia do Meio|natal
+541|fora|geral
+542|perto daqui|geral
+543|Praia dos Artistas|natal
+544|é longe?|geral
+545|quanto tempo?|geral
+546|Forte dos Reis Magos|natal
+547|que horas são?|geral
+548|são duas horas|geral
+549|Redinha|natal
+550|meio-dia|geral
+551|meia-noite|geral
+552|ponte Newton Navarro|natal
+553|de manhã|geral
+554|à tarde|geral
+555|rio Potengi|natal
+556|à noite|geral
+557|fim de semana|geral
+558|Cajueiro de Pirangi|natal
+559|segunda-feira|geral
+560|sexta-feira|geral
+561|Lagoa de Pitangui|natal
+562|sábado|geral
+563|domingo|geral
+564|Areia Preta|natal
+565|feriado|geral
+566|férias|geral
+567|São Miguel do Gostoso|natal
+568|aniversário|geral
+569|parabéns!|geral
+570|kitesurf|natal
+571|feliz|geral
+572|triste|geral
+573|Rio Grande do Norte|natal
+574|cansado|geral
+575|RN|natal
+576|doente|geral
+577|bêbado|geral
+578|natalense|natal
+579|preocupado|geral
+580|nervoso|geral
+581|Mossoró|natal
+582|calmo|geral
+583|animado|geral
+584|sertão|nordeste
+585|apaixonado|geral
+586|com saudade|geral
+587|sertanejo|nordeste
+588|saudade|geral
+589|sinto sua falta|geral
+590|agreste|nordeste
+591|te amo|geral
+592|gosto de você|geral
+593|litoral|nordeste
+594|lindo / linda|geral
+595|fofo|geral
+596|Seridó|natal
+597|engraçado|geral
+598|chato|geral
+599|Nordeste|nordeste
+600|simpático|geral
+601|legal demais|geral
+602|Arena das Dunas|natal
+603|inteligente|geral
+604|louco|geral
+605|ABC e América|natal
+606|doido|geral
+607|forte|geral
+608|Carnatal|natal
+609|fraco|geral
+610|alto|geral
+611|São João|nordeste
+612|baixo|geral
+613|gordo|geral
+614|quadrilha|nordeste
+615|magro|geral
+616|jovem|geral
+617|fogueira|nordeste
+618|cabelo|geral
+619|olho|geral
+620|milho|nordeste
+621|boca|geral
+622|mão|geral
+623|forró pé de serra|nordeste
+624|pé|geral
+625|cabeça|geral
+626|xote|nordeste
+627|corpo|geral
+628|coração|geral
+629|xaxado|nordeste
+630|dor|geral
+631|dor de cabeça|geral
+632|baião|nordeste
+633|remédio|geral
+634|médico|geral
+635|sanfona|nordeste
+636|tá doendo|geral
+637|zabumba|nordeste
+638|socorro!|geral
+639|cuidado!|geral
+640|triângulo|nordeste
+641|calma!|geral
+642|para!|geral
+643|Luiz Gonzaga|nordeste
+644|vai devagar|geral
+645|peraí|geral
+646|vaquejada|nordeste
+647|pera aí, já volto|geral
+648|já volto|geral
+649|vaqueiro|nordeste
+650|volto logo|geral
+651|tô chegando|geral
+652|gibão|nordeste
+653|tô indo|geral
+654|tô aqui|geral
+655|chapéu de couro|nordeste
+656|cheguei|geral
+657|até logo|geral
+658|cordel|nordeste
+659|até mais|geral
+660|até amanhã|geral
+661|repentista|nordeste
+662|falou!|geral
+663|valeu!|geral
+664|bumba meu boi|nordeste
+665|fica com Deus|geral
+666|se cuida|geral
+667|rede|nordeste
+668|boa viagem|geral
+669|bem-vindo|geral
+670|armar a rede|nordeste
+671|saúde!|geral
+672|bom apetite|geral
+673|renda de bilro|natal
+674|o que você faz?|geral
+675|trabalho com|geral
+676|artesanato|nordeste
+677|você fala inglês?|geral
+678|falo um pouco de português|geral
+679|inverno|nordeste
+680|tô aprendendo português|geral
+681|como se diz…?|geral
+682|verão|nordeste
+683|o que significa…?|geral
+684|escreve pra mim?|geral
+685|mormaço|nordeste
+686|fala de novo|geral
+687|não tem|geral
+688|quentura|nordeste
+689|tem sim|geral
+690|acabou|geral
+691|tá um sol de rachar|nordeste
+692|de verdade|geral
+693|tô brincando|geral
+694|o vento tá bom hoje|natal
+695|é sério|geral
+696|fala sério!|geral
+697|tu|nordeste
+698|imagina!|geral
+699|tu vai?|nordeste
+700|pois é|geral
+701|né?|geral
+702|nera?|nordeste
+703|ué|geral
+704|tipo|geral
+705|num|nordeste
+706|aliás|geral
+707|enfim|geral
+708|num sei não|nordeste
+709|na verdade|geral
+710|por exemplo|geral
+711|sei não|nordeste
+712|qualquer coisa|geral
+713|tanto|geral
+714|é não|nordeste
+715|mesmo assim|geral
+716|pelo menos|geral
+717|é mesmo, é?|nordeste
+718|de repente|geral
+719|tá ligado?|geral
+720|pois é, visse|nordeste
+721|sacou?|geral
+722|deu certo|geral
+723|oxe, e eu sei?|nordeste
+724|deu ruim|geral
+725|dá pra…?|geral
+726|deixe de pantim|nordeste
+727|não dá|geral
+728|não precisa|geral
+729|deixe de onda|nordeste
+730|precisa não|geral
+731|tranquilo|geral
+732|pare de mangar|nordeste
+733|de boa|geral
+734|relaxa|geral
+735|se lascou|nordeste
+736|fica à vontade|geral
+737|pode deixar|geral
+738|tô aperreado|nordeste
+739|combinado|geral
+740|fechado!|geral
+741|tô avexado|nordeste
+742|vamos marcar|geral
+743|que horas?|geral
+744|tô morrendo de calor|nordeste
+745|onde a gente se encontra?|geral
+746|te pego às oito|geral
+747|tá doido, é?|nordeste
+748|me espera|geral
+749|tô atrasado|geral
+750|tá com a gota|nordeste
+751|desculpa o atraso|geral
+752|cedo demais|geral
+753|meu rei|nordeste
+754|ao vivo|geral
+755|show|geral
+756|minha filha|nordeste
+757|ingresso|geral
+758|meu filho|nordeste
+759|fila|geral
+760|tá cheio|geral
+761|véi|nordeste
+762|tá vazio|geral
+763|barulho|geral
+764|boy|nordeste
+765|silêncio|geral
+766|roupa|geral
+767|boyzinho|nordeste
+768|camisa|geral
+769|camiseta|geral
+770|a galera do rolê|natal
+771|bermuda|geral
+772|calça|geral
+773|rolê|nordeste
+774|sapato|geral
+775|óculos de sol|geral
+776|bora pro rolê?|nordeste
+777|chapéu|geral
+778|bolsa|geral
+779|barzinho|nordeste
+780|mochila|geral
+781|tamanho|geral
+782|bora tomar uma gelada?|nordeste
+783|cor|geral
+784|branco|geral
+785|forrozeiro|nordeste
+786|preto|geral
+787|azul|geral
+788|bora dançar um forró?|nordeste
+789|verde|geral
+790|amarelo|geral
+791|dançar coladinho|nordeste
+792|vermelho|geral
+793|escuro|geral
+794|arrasta-pé|nordeste
+795|caro demais|geral
+796|tem desconto?|geral
+797|festa junina|nordeste
+798|aceita cartão?|geral
+799|pix|geral
+800|Feliz São João!|nordeste
+801|troco|geral
+802|dinheiro vivo|geral
+803|cidade do sol|natal
+804|recibo|geral
+805|nota|geral
+806|noiva do sol|natal
+807|preço|geral
+808|grátis|geral
+809|Natal é massa!|natal
+810|promoção|geral
+811|pagar a conta|geral
+812|eu amo Natal|natal
+813|dividir a conta|geral
+814|eu pago|geral
+815|moro em Natal|natal
+816|é por minha conta|geral
+817|gorjeta|geral
+818|vou pra Pipa|natal
+819|reserva|geral
+820|passeio de buggy|natal
+821|mesa pra dois|geral
+822|sem gelo|geral
+823|passeio de barco|natal
+824|com gelo|geral
+825|mais uma|geral
+826|passeio de jangada|natal
+827|a saideira|geral
+828|o mesmo|geral
+829|quanto é o passeio?|natal
+830|bem passado|geral
+831|mal passado|geral
+832|leva a gente pras dunas?|natal
+833|pra viagem|geral
+834|aqui mesmo|geral
+835|pegar um bronze|nordeste
+836|tá bom assim|geral
+837|só isso|geral
+838|bater um papo|nordeste
+839|mais alguma coisa?|geral
+840|é só isso, obrigado|geral
+841|papo|nordeste
+842|quente demais|geral
+843|o tempo|geral
+844|resenha|nordeste
+845|chuva|geral
+846|sol|geral
+847|fazer uma resenha|nordeste
+848|vento|geral
+849|nuvem|geral
+850|mangue|nordeste
+851|céu|geral
+852|estrela|geral
+853|caranguejada|nordeste
+854|lua|geral
+855|calor|geral
+856|peixada|natal
+857|tá quente hoje|geral
+858|vai chover|geral
+859|frutos do mar|natal
+860|tempo bom|geral
+861|natureza|geral
+862|camarão alho e óleo|natal
+863|árvore|geral
+864|flor|geral
+865|bobó de camarão|nordeste
+866|rio|geral
+867|lagoa|geral
+868|camarão na moranga|natal
+869|ilha|geral
+870|montanha|geral
+871|tapioqueira|natal
+872|pedra|geral
+873|areia|geral
+874|tapioca de queijo coalho|natal
+875|onda|geral
+876|peixinho|geral
+877|cuscuz com ovo|nordeste
+878|barco|geral
+879|café com cuscuz|nordeste
+880|pescar|geral
+881|mergulhar|geral
+882|bolo de macaxeira|nordeste
+883|surfar|geral
+884|pegar onda|geral
+885|cocada|nordeste
+886|biquíni|geral
+887|sunga|geral
+888|chiclete de banana|nordeste
+889|toalha|geral
+890|guarda-sol|geral
+891|mercado de artesanato|natal
+892|chinelo|geral
+893|protetor solar|geral
+894|Centro de Turismo|natal
+895|bronzeado|geral
+896|queimado de sol|geral
+897|Alecrim|natal
+898|quinze|geral
+899|trinta|geral
+900|feira do Alecrim|natal
+901|cinquenta|geral
+902|minuto|geral
+903|Cidade Alta|natal
+904|segundo|geral
+905|e aí?|geral
+906|Ribeira|natal
+907|e aí, beleza?|geral
+908|tudo joia?|geral
+909|Petrópolis|natal
+910|cara|geral
+911|mano|geral
+912|Lagoa Nova|natal
+913|galera|geral
+914|parceiro|geral
+915|Capim Macio|natal
+916|tô de folga|geral
+917|tô ocupado|geral
+918|Parnamirim|natal
+919|tô livre|geral
+920|bora tomar uma?|geral
+921|São Gonçalo do Amarante|natal
+922|que horas abre?|geral
+923|tá aberto?|geral
+924|aeroporto de Natal|natal
+925|tá fechado|geral
+926|me vê uma|geral
+927|BR-101|natal
+928|me dá|geral
+929|quero ir pra|geral
+930|rodoviária|nordeste
+931|como chego em…?|geral
+932|pode me levar?|geral
+933|alternativo|nordeste
+934|pode parar aqui|geral
+935|aqui tá bom|geral
+936|cobrador|nordeste
+937|vamos juntos|geral
+938|não acredito!|geral
+939|pegar o ônibus|nordeste
+940|que saudade!|geral
+941|descer na próxima|nordeste
+942|que delícia!|geral
+943|que calor!|geral
+944|motorista|nordeste
+945|que lindo!|geral
+946|que isso!|geral
+947|corrida|nordeste
+948|a gente se vê|geral
+949|boa sorte|geral
+950|chama um Uber|nordeste
+951|foi mal|geral
+952|sem querer|geral
+953|o Uber tá chegando|nordeste
+954|tô perdido|geral
+955|tô com pressa|geral
+956|fica perto da praia?|natal
+957|não tenho tempo|geral
+958|tenho que ir|geral
+959|na beira-mar|natal
+960|tô com sono|geral
+961|vou dormir|geral
+962|calçadão|natal
+963|sonho|geral
+964|apartamento|geral
+965|quiosque|natal
+966|vizinho|geral
+967|chefe|geral
+968|salva-vidas|nordeste
+969|colega|geral
+970|empresa|geral
+971|bandeira vermelha|nordeste
+972|escritório|geral
+973|reunião|geral
+974|água-viva|nordeste
+975|folga|geral
+976|salário|geral
+977|tubarão|natal
+978|emprego|geral
+979|polícia|geral
+980|mar tá agitado|nordeste
+981|documento|geral
+982|passaporte|geral
+983|mar tá calmo|nordeste
+984|mala|geral
+985|carteira|geral
+986|lua cheia|nordeste
+987|cartão|geral
+988|padaria|geral
+989|noite de lua|nordeste
+990|feira|geral
+991|shopping|geral
+992|sereia|natal
+993|academia|geral
+994|igreja|geral
+995|pescador|nordeste
+996|escola|geral
+997|parque|geral
+998|rede de pesca|nordeste
+999|ventilador|geral
+1000|vela|nordeste

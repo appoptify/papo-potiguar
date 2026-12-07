@@ -7,8 +7,9 @@
     "dev": "vite --host",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview --host",
-    "validate": "node scripts/validate.mjs",
-    "test": "vitest run"
+    "validate": "node scripts/build-words.mjs && node scripts/validate.mjs",
+    "test": "vitest run",
+    "validate:partial": "node scripts/build-words.mjs && node scripts/validate.mjs --partial"
   },
   "dependencies": {
     "ts-fsrs": "^5.4.2"

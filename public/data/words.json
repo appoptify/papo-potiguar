@@ -1,0 +1,3212 @@
+[
+ {
+  "id": "w0001",
+  "rank": 1,
+  "pt": "oi",
+  "pl": "cześć",
+  "en": "hi",
+  "pron_pl": "oj",
+  "kind": "word",
+  "region": "geral",
+  "topic": "powitania",
+  "accept_pt": [
+   "oi",
+   "olá"
+  ],
+  "accept_pl": [
+   "cześć",
+   "hej",
+   "siema",
+   "witaj"
+  ],
+  "accept_en": [
+   "hi",
+   "hello",
+   "hey"
+  ],
+  "ex_pt": "Oi, tudo bem com você?",
+  "ex_pl": "Cześć, wszystko u ciebie dobrze?",
+  "ex_en": "Hi, how are you doing?",
+  "ex_pron_pl": "oj, TU-du bẽj kõ vo-SE?",
+  "audio": "audio/w/w0001.mp3",
+  "ex_audio": "audio/e/w0001.mp3"
+ },
+ {
+  "id": "w0002",
+  "rank": 2,
+  "pt": "sim",
+  "pl": "tak",
+  "en": "yes",
+  "pron_pl": "sĩ",
+  "kind": "word",
+  "region": "geral",
+  "topic": "podstawy",
+  "accept_pt": [
+   "sim",
+   "é",
+   "claro"
+  ],
+  "accept_pl": [
+   "tak",
+   "no tak",
+   "jasne"
+  ],
+  "accept_en": [
+   "yes",
+   "yeah",
+   "yep"
+  ],
+  "ex_pt": "Sim, eu quero um café.",
+  "ex_pl": "Tak, chcę kawę.",
+  "ex_en": "Yes, I want a coffee.",
+  "ex_pron_pl": "sĩ, ew KE-ru ũ ka-FE.",
+  "audio": "audio/w/w0002.mp3",
+  "ex_audio": "audio/e/w0002.mp3",
+  "note": "W rozmowie często zamiast „sim” powtarza się czasownik: „Quer?” – „Quero!”."
+ },
+ {
+  "id": "w0003",
+  "rank": 3,
+  "pt": "não",
+  "pl": "nie",
+  "en": "no",
+  "pron_pl": "nãu",
+  "kind": "word",
+  "region": "geral",
+  "topic": "podstawy",
+  "accept_pt": [
+   "não"
+  ],
+  "accept_pl": [
+   "nie",
+   "nie, nie"
+  ],
+  "accept_en": [
+   "no",
+   "not",
+   "nope"
+  ],
+  "ex_pt": "Não, obrigado, tô bem.",
+  "ex_pl": "Nie, dziękuję, jest mi dobrze.",
+  "ex_en": "No, thanks, I'm good.",
+  "ex_pron_pl": "nãu, o-bri-GA-du, to bẽj.",
+  "audio": "audio/w/w0003.mp3",
+  "ex_audio": "audio/e/w0003.mp3"
+ },
+ {
+  "id": "w0004",
+  "rank": 4,
+  "pt": "tudo bem?",
+  "pl": "wszystko dobrze? / jak się masz?",
+  "en": "how are you?",
+  "pron_pl": "TU-du bẽj?",
+  "kind": "phrase",
+  "region": "geral",
+  "topic": "powitania",
+  "accept_pt": [
+   "tudo bem?",
+   "tudo bem"
+  ],
+  "accept_pl": [
+   "wszystko dobrze?",
+   "jak się masz?",
+   "co słychać",
+   "jak leci",
+   "wszystko w porządku"
+  ],
+  "accept_en": [
+   "how are you?",
+   "how's it going",
+   "you okay",
+   "all good"
+  ],
+  "ex_pt": "Oi, Rafa! Tudo bem?",
+  "ex_pl": "Cześć, Rafa! Jak się masz?",
+  "ex_en": "Hi, Rafa! How are you?",
+  "ex_pron_pl": "oj, HA-fa! TU-du bẽj?",
+  "audio": "audio/w/w0004.mp3",
+  "ex_audio": "audio/e/w0004.mp3",
+  "note": "Odpowiedź: „Tudo bem!” albo „Tudo ótimo!”."
+ },
+ {
+  "id": "w0005",
+  "rank": 5,
+  "pt": "obrigado",
+  "pl": "dziękuję",
+  "en": "thank you",
+  "pron_pl": "o-bri-GA-du",
+  "kind": "word",
+  "region": "geral",
+  "topic": "powitania",
+  "accept_pt": [
+   "obrigado",
+   "obrigada",
+   "brigado",
+   "brigada"
+  ],
+  "accept_pl": [
+   "dziękuję",
+   "dzięki",
+   "dziękuje"
+  ],
+  "accept_en": [
+   "thank you",
+   "thanks",
+   "thank you very much"
+  ],
+  "ex_pt": "Obrigado pela ajuda, viu?",
+  "ex_pl": "Dziękuję za pomoc, wiesz?",
+  "ex_en": "Thanks for the help, okay?",
+  "ex_pron_pl": "o-bri-GA-du PE-la a-ŻU-da, viw?",
+  "audio": "audio/w/w0005.mp3",
+  "ex_audio": "audio/e/w0005.mp3",
+  "note": "Mężczyzna mówi „obrigado”, kobieta „obrigada”. Potocznie „brigado”."
+ },
+ {
+  "id": "w0006",
+  "rank": 6,
+  "pt": "é",
+  "pl": "jest / to jest",
+  "en": "is / it is",
+  "pron_pl": "e",
+  "kind": "word",
+  "region": "geral",
+  "topic": "podstawy",
+  "accept_pt": [
+   "é",
+   "é sim"
+  ],
+  "accept_pl": [
+   "jest",
+   "to jest",
+   "tak jest",
+   "to"
+  ],
+  "accept_en": [
+   "is",
+   "it is",
+   "it's"
+  ],
+  "ex_pt": "É muito longe daqui?",
+  "ex_pl": "Czy to daleko stąd?",
+  "ex_en": "Is it far from here?",
+  "ex_pron_pl": "e MŨJ-tu LÕ-żi da-KI?",
+  "audio": "audio/w/w0006.mp3",
+  "ex_audio": "audio/e/w0006.mp3",
+  "note": "Od „ser”. Też jako „tak”: „É!” = „No właśnie!”."
+ },
+ {
+  "id": "w0007",
+  "rank": 7,
+  "pt": "eu",
+  "pl": "ja",
+  "en": "I",
+  "pron_pl": "ew",
+  "kind": "word",
+  "region": "geral",
+  "topic": "ludzie",
+  "accept_pt": [
+   "eu"
+  ],
+  "accept_pl": [
+   "ja"
+  ],
+  "accept_en": [
+   "I",
+   "me"
+  ],
+  "ex_pt": "Eu sou da Polônia.",
+  "ex_pl": "Jestem z Polski.",
+  "ex_en": "I'm from Poland.",
+  "ex_pron_pl": "ew so da po-LO-nia.",
+  "audio": "audio/w/w0007.mp3",
+  "ex_audio": "audio/e/w0007.mp3"
+ },
+ {
+  "id": "w0008",
+  "rank": 8,
+  "pt": "você",
+  "pl": "ty",
+  "en": "you",
+  "pron_pl": "vo-SE",
+  "kind": "word",
+  "region": "geral",
+  "topic": "ludzie",
+  "accept_pt": [
+   "você",
+   "cê",
+   "tu"
+  ],
+  "accept_pl": [
+   "ty",
+   "pan",
+   "pani"
+  ],
+  "accept_en": [
+   "you",
+   "you guys"
+  ],
+  "ex_pt": "Você gosta de forró?",
+  "ex_pl": "Lubisz forró?",
+  "ex_en": "Do you like forró?",
+  "ex_pron_pl": "vo-SE GOSZ-ta di fo-HO?",
+  "audio": "audio/w/w0008.mp3",
+  "ex_audio": "audio/e/w0008.mp3",
+  "note": "W mowie skracane do „cê”. W Natal często mówi się też „tu” (z czasownikiem jak przy „você”: „tu vai?”)."
+ },
+ {
+  "id": "w0009",
+  "rank": 9,
+  "pt": "tá",
+  "pl": "jest (skrót od „está”)",
+  "en": "is (short for “está”)",
+  "pron_pl": "ta",
+  "kind": "word",
+  "region": "geral",
+  "topic": "podstawy",
+  "accept_pt": [
+   "tá",
+   "está",
+   "ta"
+  ],
+  "accept_pl": [
+   "jest (skrót od „está”)",
+   "jest"
+  ],
+  "accept_en": [
+   "is (short for “está”)",
+   "it's",
+   "it is"
+  ],
+  "ex_pt": "Tá quente hoje, né?",
+  "ex_pl": "Gorąco dziś, nie?",
+  "ex_en": "It's hot today, right?",
+  "ex_pron_pl": "ta KẼ-ti O-żi, ne?",
+  "audio": "audio/w/w0009.mp3",
+  "ex_audio": "audio/e/w0009.mp3",
+  "note": "Potoczny skrót od „está”. „Tá?” = „Dobra?/Okej?”."
+ },
+ {
+  "id": "w0010",
+  "rank": 10,
+  "pt": "oxe",
+  "pl": "ej! / co ty! (zdziwienie)",
+  "en": "whoa! / what?! (surprise)",
+  "pron_pl": "O-szi",
+  "kind": "word",
+  "region": "nordeste",
+  "topic": "slang",
+  "accept_pt": [
+   "oxe",
+   "oxi",
+   "ôxe"
+  ],
+  "accept_pl": [
+   "ej!",
+   "co ty! (zdziwienie)",
+   "co jest",
+   "serio"
+  ],
+  "accept_en": [
+   "whoa!",
+   "what?! (surprise)",
+   "what",
+   "huh"
+  ],
+  "ex_pt": "Oxe, tu tá aqui também?",
+  "ex_pl": "Ej, ty też tu jesteś?",
+  "ex_en": "Whoa, you're here too?",
+  "ex_pron_pl": "O-szi, tu ta a-KI tã-BẼJ?",
+  "audio": "audio/w/w0010.mp3",
+  "ex_audio": "audio/e/w0010.mp3",
+  "note": "Najbardziej typowy wykrzyknik z Nordeste: zdziwienie, niedowierzanie, lekka irytacja. Skrót od „oxente”."
+ },
+ {
+  "id": "w0011",
+  "rank": 11,
+  "pt": "isso",
+  "pl": "to",
+  "en": "this / that",
+  "pron_pl": "I-su",
+  "kind": "word",
+  "region": "geral",
+  "topic": "podstawy",
+  "accept_pt": [
+   "isso",
+   "isto"
+  ],
+  "accept_pl": [
+   "to",
+   "tamto",
+   "właśnie"
+  ],
+  "accept_en": [
+   "this",
+   "that",
+   "this one"
+  ],
+  "ex_pt": "Isso é muito bom!",
+  "ex_pl": "To jest bardzo dobre!",
+  "ex_en": "This is really good!",
+  "ex_pron_pl": "I-su e MŨJ-tu bõ!",
+  "audio": "audio/w/w0011.mp3",
+  "ex_audio": "audio/e/w0011.mp3",
+  "note": "„Isso!” samo = „No właśnie! / Dokładnie!”."
+ },
+ {
+  "id": "w0012",
+  "rank": 12,
+  "pt": "que",
+  "pl": "że / który / co",
+  "en": "that / which / what",
+  "pron_pl": "ki",
+  "kind": "word",
+  "region": "geral",
+  "topic": "podstawy",
+  "accept_pt": [
+   "que",
+   "quê"
+  ],
+  "accept_pl": [
+   "że",
+   "który",
+   "co"
+  ],
+  "accept_en": [
+   "that",
+   "which",
+   "what"
+  ],
+  "ex_pt": "Acho que vai chover.",
+  "ex_pl": "Myślę, że będzie padać.",
+  "ex_en": "I think it's going to rain.",
+  "ex_pron_pl": "A-szu ki vaj szo-VE(h).",
+  "audio": "audio/w/w0012.mp3",
+  "ex_audio": "audio/e/w0012.mp3",
+  "note": "Bez akcentu wymawiane krótko „ki”."
+ },
+ {
+  "id": "w0013",
+  "rank": 13,
+  "pt": "e",
+  "pl": "i",
+  "en": "and",
+  "pron_pl": "i",
+  "kind": "word",
+  "region": "geral",
+  "topic": "podstawy",
+  "accept_pt": [
+   "e"
+  ],
+  "accept_pl": [
+   "i",
+   "oraz"
+  ],
+  "accept_en": [
+   "and",
+   "plus"
+  ],
+  "ex_pt": "Eu e você, bora?",
+  "ex_pl": "Ja i ty, idziemy?",
+  "ex_en": "You and me, shall we?",
+  "ex_pron_pl": "ew i vo-SE, BO-ra?",
+  "audio": "audio/w/w0013.mp3",
+  "ex_audio": "audio/e/w0013.mp3",
+  "note": "Spójnik „e” wymawia się „i”."
+ },
+ {
+  "id": "w0014",
+  "rank": 14,
+  "pt": "de",
+  "pl": "z / od (czegoś)",
+  "en": "of / from",
+  "pron_pl": "di",
+  "kind": "word",
+  "region": "geral",
+  "topic": "podstawy",
+  "accept_pt": [
+   "de",
+   "do",
+   "da"
+  ],
+  "accept_pl": [
+   "z",
+   "od (czegoś)",
+   "od"
+  ],
+  "accept_en": [
+   "of",
+   "from"
+  ],
+  "ex_pt": "Sou de Varsóvia, e você?",
+  "ex_pl": "Jestem z Warszawy, a ty?",
+  "ex_en": "I'm from Warsaw, and you?",
+  "ex_pron_pl": "so di vah-SO-via, i vo-SE?",
+  "audio": "audio/w/w0014.mp3",
+  "ex_audio": "audio/e/w0014.mp3",
+  "note": "Łączy się: de + o = do, de + a = da."
+ },
+ {
+  "id": "w0015",
+  "rank": 15,
+  "pt": "o / a",
+  "pl": "(rodzajnik) ten / ta",
+  "en": "the",
+  "pron_pl": "u / a",
+  "kind": "word",
+  "region": "geral",
+  "topic": "podstawy",
+  "accept_pt": [
+   "o",
+   "a",
+   "os",
+   "as"
+  ],
+  "accept_pl": [
+   "(rodzajnik) ten",
+   "ta",
+   "ten"
+  ],
+  "accept_en": [
+   "the"
+  ],
+  "ex_pt": "O mar tá lindo hoje.",
+  "ex_pl": "Morze jest dziś piękne.",
+  "ex_en": "The sea is beautiful today.",
+  "ex_pron_pl": "u mah ta LĨ-du O-żi.",
+  "audio": "audio/w/w0015.mp3",
+  "ex_audio": "audio/e/w0015.mp3",
+  "note": "Rodzajnik określony: „o” męski (wymawiane „u”), „a” żeński."
+ },
+ {
+  "id": "w0016",
+  "rank": 16,
+  "pt": "um / uma",
+  "pl": "jeden / jedna (rodzajnik)",
+  "en": "a / one",
+  "pron_pl": "ũ / U-ma",
+  "kind": "word",
+  "region": "geral",
+  "topic": "podstawy",
+  "accept_pt": [
+   "um",
+   "uma",
+   "uns",
+   "umas"
+  ],
+  "accept_pl": [
+   "jeden",
+   "jedna (rodzajnik)",
+   "jakiś",
+   "jakaś",
+   "jedna"
+  ],
+  "accept_en": [
+   "a",
+   "one",
+   "an"
+  ],
+  "ex_pt": "Me vê uma água, por favor.",
+  "ex_pl": "Poproszę wodę.",
+  "ex_en": "I'll have a water, please.",
+  "ex_pron_pl": "mi ve U-ma A-gua, poh fa-VO(h).",
+  "audio": "audio/w/w0016.mp3",
+  "ex_audio": "audio/e/w0016.mp3"
+ },
+ {
+  "id": "w0017",
+  "rank": 17,
+  "pt": "com",
+  "pl": "z (kimś/czymś)",
+  "en": "with",
+  "pron_pl": "kõ",
+  "kind": "word",
+  "region": "geral",
+  "topic": "podstawy",
+  "accept_pt": [
+   "com"
+  ],
+  "accept_pl": [
+   "z (kimś/czymś)",
+   "razem z"
+  ],
+  "accept_en": [
+   "with"
+  ],
+  "ex_pt": "Vou com você pra praia.",
+  "ex_pl": "Pójdę z tobą na plażę.",
+  "ex_en": "I'll go to the beach with you.",
+  "ex_pron_pl": "vo kõ vo-SE pra PRA-ja.",
+  "audio": "audio/w/w0017.mp3",
+  "ex_audio": "audio/e/w0017.mp3"
+ },
+ {
+  "id": "w0018",
+  "rank": 18,
+  "pt": "pra",
+  "pl": "do / dla",
+  "en": "to / for",
+  "pron_pl": "pra",
+  "kind": "word",
+  "region": "geral",
+  "topic": "podstawy",
+  "accept_pt": [
+   "pra",
+   "para"
+  ],
+  "accept_pl": [
+   "do",
+   "dla",
+   "na"
+  ],
+  "accept_en": [
+   "to",
+   "for"
+  ],
+  "ex_pt": "Bora pra casa?",
+  "ex_pl": "Idziemy do domu?",
+  "ex_en": "Shall we go home?",
+  "ex_pron_pl": "BO-ra pra KA-za?",
+  "audio": "audio/w/w0018.mp3",
+  "ex_audio": "audio/e/w0018.mp3",
+  "note": "Potoczna forma „para”. „Pra mim” = „dla mnie”."
+ },
+ {
+  "id": "w0019",
+  "rank": 19,
+  "pt": "aqui",
+  "pl": "tu",
+  "en": "here",
+  "pron_pl": "a-KI",
+  "kind": "word",
+  "region": "geral",
+  "topic": "miejsca",
+  "accept_pt": [
+   "aqui",
+   "cá"
+  ],
+  "accept_pl": [
+   "tu",
+   "tutaj"
+  ],
+  "accept_en": [
+   "here",
+   "over here"
+  ],
+  "ex_pt": "Pode parar aqui, por favor.",
+  "ex_pl": "Może się pan tu zatrzymać, proszę.",
+  "ex_en": "You can stop here, please.",
+  "ex_pron_pl": "PO-di pa-RA(h) a-KI, poh fa-VO(h).",
+  "audio": "audio/w/w0019.mp3",
+  "ex_audio": "audio/e/w0019.mp3"
+ },
+ {
+  "id": "w0020",
+  "rank": 20,
+  "pt": "eita",
+  "pl": "o rety! / ojej!",
+  "en": "wow! / whoa! / oh no!",
+  "pron_pl": "EJ-ta",
+  "kind": "word",
+  "region": "nordeste",
+  "topic": "slang",
+  "accept_pt": [
+   "eita",
+   "eita porra",
+   "êta"
+  ],
+  "accept_pl": [
+   "o rety!",
+   "ojej!",
+   "o kurczę",
+   "ojej",
+   "ale"
+  ],
+  "accept_en": [
+   "wow!",
+   "whoa!",
+   "oh no!",
+   "wow",
+   "whoa",
+   "oh boy"
+  ],
+  "ex_pt": "Eita, esqueci a chave!",
+  "ex_pl": "O rety, zapomniałem klucza!",
+  "ex_en": "Oh no, I forgot the key!",
+  "ex_pron_pl": "EJ-ta, es-ke-SI a SZA-vi!",
+  "audio": "audio/w/w0020.mp3",
+  "ex_audio": "audio/e/w0020.mp3",
+  "note": "Uniwersalny wykrzyknik z Nordeste: zaskoczenie, radość, kłopot. „Eita, lasqueira!” = „ale klops!”."
+ },
+ {
+  "id": "w0021",
+  "rank": 21,
+  "pt": "bom",
+  "pl": "dobry",
+  "en": "good",
+  "pron_pl": "bõ",
+  "kind": "word",
+  "region": "geral",
+  "topic": "opisy",
+  "accept_pt": [
+   "bom",
+   "boa"
+  ],
+  "accept_pl": [
+   "dobry",
+   "dobra",
+   "dobre"
+  ],
+  "accept_en": [
+   "good",
+   "nice"
+  ],
+  "ex_pt": "O peixe aqui é muito bom.",
+  "ex_pl": "Ryba tutaj jest bardzo dobra.",
+  "ex_en": "The fish here is really good.",
+  "ex_pron_pl": "u PEJ-szi a-KI e MŨJ-tu bõ.",
+  "audio": "audio/w/w0021.mp3",
+  "ex_audio": "audio/e/w0021.mp3",
+  "note": "Żeńska forma „boa” („BO-a”)."
+ },
+ {
+  "id": "w0022",
+  "rank": 22,
+  "pt": "muito",
+  "pl": "bardzo / dużo",
+  "en": "very / a lot",
+  "pron_pl": "MŨJ-tu",
+  "kind": "word",
+  "region": "geral",
+  "topic": "podstawy",
+  "accept_pt": [
+   "muito",
+   "muita",
+   "muitos",
+   "muitas"
+  ],
+  "accept_pl": [
+   "bardzo",
+   "dużo",
+   "wiele",
+   "mnóstwo"
+  ],
+  "accept_en": [
+   "very",
+   "a lot",
+   "much",
+   "many",
+   "so"
+  ],
+  "ex_pt": "Muito obrigado, de verdade.",
+  "ex_pl": "Bardzo dziękuję, naprawdę.",
+  "ex_en": "Thank you so much, really.",
+  "ex_pron_pl": "MŨJ-tu o-bri-GA-du, di veh-DA-di.",
+  "audio": "audio/w/w0022.mp3",
+  "ex_audio": "audio/e/w0022.mp3"
+ },
+ {
+  "id": "w0023",
+  "rank": 23,
+  "pt": "tudo",
+  "pl": "wszystko",
+  "en": "everything",
+  "pron_pl": "TU-du",
+  "kind": "word",
+  "region": "geral",
+  "topic": "podstawy",
+  "accept_pt": [
+   "tudo"
+  ],
+  "accept_pl": [
+   "wszystko",
+   "całość"
+  ],
+  "accept_en": [
+   "everything",
+   "all"
+  ],
+  "ex_pt": "Tudo aqui é bonito.",
+  "ex_pl": "Wszystko tu jest ładne.",
+  "ex_en": "Everything here is pretty.",
+  "ex_pron_pl": "TU-du a-KI e bo-NI-tu.",
+  "audio": "audio/w/w0023.mp3",
+  "ex_audio": "audio/e/w0023.mp3"
+ },
+ {
+  "id": "w0024",
+  "rank": 24,
+  "pt": "mais",
+  "pl": "więcej / bardziej",
+  "en": "more",
+  "pron_pl": "majs",
+  "kind": "word",
+  "region": "geral",
+  "topic": "podstawy",
+  "accept_pt": [
+   "mais"
+  ],
+  "accept_pl": [
+   "więcej",
+   "bardziej",
+   "jeszcze"
+  ],
+  "accept_en": [
+   "more",
+   "most"
+  ],
+  "ex_pt": "Quero mais um pouco.",
+  "ex_pl": "Chcę jeszcze trochę.",
+  "ex_en": "I want a little more.",
+  "ex_pron_pl": "KE-ru majs ũ PO-ku.",
+  "audio": "audio/w/w0024.mp3",
+  "ex_audio": "audio/e/w0024.mp3"
+ },
+ {
+  "id": "w0025",
+  "rank": 25,
+  "pt": "agora",
+  "pl": "teraz",
+  "en": "now",
+  "pron_pl": "a-GO-ra",
+  "kind": "word",
+  "region": "geral",
+  "topic": "czas",
+  "accept_pt": [
+   "agora",
+   "agorinha"
+  ],
+  "accept_pl": [
+   "teraz",
+   "w tej chwili",
+   "zaraz"
+  ],
+  "accept_en": [
+   "now",
+   "right now"
+  ],
+  "ex_pt": "Agora não posso, tô trabalhando.",
+  "ex_pl": "Teraz nie mogę, pracuję.",
+  "ex_en": "I can't now, I'm working.",
+  "ex_pron_pl": "a-GO-ra nãu PO-su, to tra-ba-LIÃ-du.",
+  "audio": "audio/w/w0025.mp3",
+  "ex_audio": "audio/e/w0025.mp3",
+  "note": "„Agorinha” = przed chwilą / za chwilę."
+ },
+ {
+  "id": "w0026",
+  "rank": 26,
+  "pt": "também",
+  "pl": "też",
+  "en": "also / too",
+  "pron_pl": "tã-BẼJ",
+  "kind": "word",
+  "region": "geral",
+  "topic": "podstawy",
+  "accept_pt": [
+   "também"
+  ],
+  "accept_pl": [
+   "też",
+   "także",
+   "również"
+  ],
+  "accept_en": [
+   "also",
+   "too",
+   "as well"
+  ],
+  "ex_pt": "Eu também gosto de praia.",
+  "ex_pl": "Ja też lubię plażę.",
+  "ex_en": "I like the beach too.",
+  "ex_pron_pl": "ew tã-BẼJ GOSZ-tu di PRA-ja.",
+  "audio": "audio/w/w0026.mp3",
+  "ex_audio": "audio/e/w0026.mp3"
+ },
+ {
+  "id": "w0027",
+  "rank": 27,
+  "pt": "já",
+  "pl": "już",
+  "en": "already",
+  "pron_pl": "ża",
+  "kind": "word",
+  "region": "geral",
+  "topic": "czas",
+  "accept_pt": [
+   "já"
+  ],
+  "accept_pl": [
+   "już",
+   "od razu",
+   "zaraz"
+  ],
+  "accept_en": [
+   "already",
+   "right away"
+  ],
+  "ex_pt": "Já tô chegando, peraí!",
+  "ex_pl": "Już dojeżdżam, czekaj!",
+  "ex_en": "I'm almost there, hang on!",
+  "ex_pron_pl": "ża to sze-GÃ-du, pe-ra-I!",
+  "audio": "audio/w/w0027.mp3",
+  "ex_audio": "audio/e/w0027.mp3",
+  "note": "„Já volto” = zaraz wracam."
+ },
+ {
+  "id": "w0028",
+  "rank": 28,
+  "pt": "só",
+  "pl": "tylko",
+  "en": "only / just",
+  "pron_pl": "so",
+  "kind": "word",
+  "region": "geral",
+  "topic": "podstawy",
+  "accept_pt": [
+   "só",
+   "somente"
+  ],
+  "accept_pl": [
+   "tylko",
+   "jedynie",
+   "sam"
+  ],
+  "accept_en": [
+   "only",
+   "just"
+  ],
+  "ex_pt": "Só um pouquinho, por favor.",
+  "ex_pl": "Tylko troszkę, proszę.",
+  "ex_en": "Just a little bit, please.",
+  "ex_pron_pl": "so ũ po-KI-niu, poh fa-VO(h).",
+  "audio": "audio/w/w0028.mp3",
+  "ex_audio": "audio/e/w0028.mp3"
+ },
+ {
+  "id": "w0029",
+  "rank": 29,
+  "pt": "bem",
+  "pl": "dobrze",
+  "en": "well / fine",
+  "pron_pl": "bẽj",
+  "kind": "word",
+  "region": "geral",
+  "topic": "opisy",
+  "accept_pt": [
+   "bem"
+  ],
+  "accept_pl": [
+   "dobrze",
+   "w porządku"
+  ],
+  "accept_en": [
+   "well",
+   "fine",
+   "good"
+  ],
+  "ex_pt": "Tô bem, graças a Deus.",
+  "ex_pl": "Mam się dobrze, dzięki Bogu.",
+  "ex_en": "I'm fine, thank God.",
+  "ex_pron_pl": "to bẽj, GRA-sas a DEWS.",
+  "audio": "audio/w/w0029.mp3",
+  "ex_audio": "audio/e/w0029.mp3"
+ },
+ {
+  "id": "w0030",
+  "rank": 30,
+  "pt": "massa",
+  "pl": "super / świetny",
+  "en": "cool / awesome",
+  "pron_pl": "MA-sa",
+  "kind": "word",
+  "region": "nordeste",
+  "topic": "slang",
+  "accept_pt": [
+   "massa",
+   "é massa"
+  ],
+  "accept_pl": [
+   "super",
+   "świetny",
+   "świetnie",
+   "fajny",
+   "fajnie"
+  ],
+  "accept_en": [
+   "cool",
+   "awesome",
+   "great"
+  ],
+  "ex_pt": "O show foi massa demais!",
+  "ex_pl": "Koncert był mega super!",
+  "ex_en": "The show was so awesome!",
+  "ex_pron_pl": "u szoł foj MA-sa di-MAJS!",
+  "audio": "audio/w/w0030.mp3",
+  "ex_audio": "audio/e/w0030.mp3",
+  "note": "Ulubione słowo w Natal i Recife na „świetne, fajne”. Dosłownie „masa”."
+ },
+ {
+  "id": "w0031",
+  "rank": 31,
+  "pt": "então",
+  "pl": "to / więc",
+  "en": "so / then",
+  "pron_pl": "ẽ-TÃU",
+  "kind": "word",
+  "region": "geral",
+  "topic": "rozmowa",
+  "accept_pt": [
+   "então",
+   "aí",
+   "entonces"
+  ],
+  "accept_pl": [
+   "to",
+   "więc",
+   "no to"
+  ],
+  "accept_en": [
+   "so",
+   "then",
+   "well"
+  ],
+  "ex_pt": "Então, bora ou não bora?",
+  "ex_pl": "To co, idziemy czy nie?",
+  "ex_en": "So, are we going or not?",
+  "ex_pron_pl": "ẽ-TÃU, BO-ra ow nãu BO-ra?",
+  "audio": "audio/w/w0031.mp3",
+  "ex_audio": "audio/e/w0031.mp3"
+ },
+ {
+  "id": "w0032",
+  "rank": 32,
+  "pt": "mas",
+  "pl": "ale",
+  "en": "but",
+  "pron_pl": "majs",
+  "kind": "word",
+  "region": "geral",
+  "topic": "podstawy",
+  "accept_pt": [
+   "mas"
+  ],
+  "accept_pl": [
+   "ale",
+   "lecz"
+  ],
+  "accept_en": [
+   "but",
+   "however"
+  ],
+  "ex_pt": "Quero ir, mas tô cansado.",
+  "ex_pl": "Chcę iść, ale jestem zmęczony.",
+  "ex_en": "I want to go, but I'm tired.",
+  "ex_pron_pl": "KE-ru i(h), majs to kã-SA-du.",
+  "audio": "audio/w/w0032.mp3",
+  "ex_audio": "audio/e/w0032.mp3",
+  "note": "W mowie „mas” brzmi prawie jak „mais” („majs”)."
+ },
+ {
+  "id": "w0033",
+  "rank": 33,
+  "pt": "porque",
+  "pl": "bo / ponieważ",
+  "en": "because",
+  "pron_pl": "poh-KE",
+  "kind": "word",
+  "region": "geral",
+  "topic": "podstawy",
+  "accept_pt": [
+   "porque",
+   "pq"
+  ],
+  "accept_pl": [
+   "bo",
+   "ponieważ",
+   "dlatego że"
+  ],
+  "accept_en": [
+   "because",
+   "cause",
+   "since"
+  ],
+  "ex_pt": "Não vou porque tá chovendo.",
+  "ex_pl": "Nie idę, bo pada.",
+  "ex_en": "I'm not going because it's raining.",
+  "ex_pron_pl": "nãu vo poh-KE ta szo-VẼ-du.",
+  "audio": "audio/w/w0033.mp3",
+  "ex_audio": "audio/e/w0033.mp3",
+  "note": "Pytanie „dlaczego?” to „por quê?” (osobno, z akcentem)."
+ },
+ {
+  "id": "w0034",
+  "rank": 34,
+  "pt": "cadê?",
+  "pl": "gdzie jest?",
+  "en": "where is?",
+  "pron_pl": "ka-DE?",
+  "kind": "phrase",
+  "region": "geral",
+  "topic": "pytania",
+  "accept_pt": [
+   "cadê?",
+   "cadê"
+  ],
+  "accept_pl": [
+   "gdzie jest?",
+   "gdzie",
+   "gdzie są"
+  ],
+  "accept_en": [
+   "where is?",
+   "where's",
+   "where are"
+  ],
+  "ex_pt": "Cadê meu celular?",
+  "ex_pl": "Gdzie jest mój telefon?",
+  "ex_en": "Where's my phone?",
+  "ex_pron_pl": "ka-DE mew se-lu-LA(h)?",
+  "audio": "audio/w/w0034.mp3",
+  "ex_audio": "audio/e/w0034.mp3",
+  "note": "Bardzo potoczne, zamiast „onde está?”."
+ },
+ {
+  "id": "w0035",
+  "rank": 35,
+  "pt": "onde?",
+  "pl": "gdzie?",
+  "en": "where?",
+  "pron_pl": "Õ-di?",
+  "kind": "word",
+  "region": "geral",
+  "topic": "pytania",
+  "accept_pt": [
+   "onde?",
+   "onde"
+  ],
+  "accept_pl": [
+   "gdzie?",
+   "dokąd",
+   "gdzie jest"
+  ],
+  "accept_en": [
+   "where?",
+   "where to"
+  ],
+  "ex_pt": "Onde fica a praia?",
+  "ex_pl": "Gdzie jest plaża?",
+  "ex_en": "Where is the beach?",
+  "ex_pron_pl": "Õ-di FI-ka a PRA-ja?",
+  "audio": "audio/w/w0035.mp3",
+  "ex_audio": "audio/e/w0035.mp3",
+  "note": "W Natal bez zmiękczenia: „Õ-di”, nie „Õ-dżi”."
+ },
+ {
+  "id": "w0036",
+  "rank": 36,
+  "pt": "como?",
+  "pl": "jak?",
+  "en": "how?",
+  "pron_pl": "KO-mu?",
+  "kind": "word",
+  "region": "geral",
+  "topic": "pytania",
+  "accept_pt": [
+   "como?",
+   "como"
+  ],
+  "accept_pl": [
+   "jak?",
+   "w jaki sposób",
+   "słucham"
+  ],
+  "accept_en": [
+   "how?",
+   "how",
+   "what"
+  ],
+  "ex_pt": "Como você vai pro trabalho?",
+  "ex_pl": "Jak jeździsz do pracy?",
+  "ex_en": "How do you get to work?",
+  "ex_pron_pl": "KO-mu vo-SE vaj pru tra-BA-liu?",
+  "audio": "audio/w/w0036.mp3",
+  "ex_audio": "audio/e/w0036.mp3",
+  "note": "„Como?” samo = „Słucham? / Że co?”."
+ },
+ {
+  "id": "w0037",
+  "rank": 37,
+  "pt": "quem?",
+  "pl": "kto?",
+  "en": "who?",
+  "pron_pl": "kẽj?",
+  "kind": "word",
+  "region": "geral",
+  "topic": "pytania",
+  "accept_pt": [
+   "quem?",
+   "quem"
+  ],
+  "accept_pl": [
+   "kto?",
+   "kogo"
+  ],
+  "accept_en": [
+   "who?",
+   "whom"
+  ],
+  "ex_pt": "Quem vai na festa hoje?",
+  "ex_pl": "Kto idzie dziś na imprezę?",
+  "ex_en": "Who's going to the party today?",
+  "ex_pron_pl": "kẽj vaj na FESZ-ta O-żi?",
+  "audio": "audio/w/w0037.mp3",
+  "ex_audio": "audio/e/w0037.mp3"
+ },
+ {
+  "id": "w0038",
+  "rank": 38,
+  "pt": "o quê?",
+  "pl": "co?",
+  "en": "what?",
+  "pron_pl": "u KE?",
+  "kind": "phrase",
+  "region": "geral",
+  "topic": "pytania",
+  "accept_pt": [
+   "o quê?",
+   "quê",
+   "o que"
+  ],
+  "accept_pl": [
+   "co?",
+   "że co",
+   "słucham"
+  ],
+  "accept_en": [
+   "what?",
+   "what",
+   "pardon"
+  ],
+  "ex_pt": "O quê? Não ouvi direito.",
+  "ex_pl": "Co? Nie dosłyszałem.",
+  "ex_en": "What? I didn't hear properly.",
+  "ex_pron_pl": "u KE? nãu o-VI di-REJ-tu.",
+  "audio": "audio/w/w0038.mp3",
+  "ex_audio": "audio/e/w0038.mp3"
+ },
+ {
+  "id": "w0039",
+  "rank": 39,
+  "pt": "quando?",
+  "pl": "kiedy?",
+  "en": "when?",
+  "pron_pl": "KUÃ-du?",
+  "kind": "word",
+  "region": "geral",
+  "topic": "pytania",
+  "accept_pt": [
+   "quando?",
+   "quando"
+  ],
+  "accept_pl": [
+   "kiedy?",
+   "o której"
+  ],
+  "accept_en": [
+   "when?",
+   "what time"
+  ],
+  "ex_pt": "Quando você volta pra Natal?",
+  "ex_pl": "Kiedy wracasz do Natal?",
+  "ex_en": "When are you coming back to Natal?",
+  "ex_pron_pl": "KUÃ-du vo-SE VOŁ-ta pra na-TAŁ?",
+  "audio": "audio/w/w0039.mp3",
+  "ex_audio": "audio/e/w0039.mp3"
+ },
+ {
+  "id": "w0040",
+  "rank": 40,
+  "pt": "tá massa",
+  "pl": "jest super / spoko",
+  "en": "it's cool / great",
+  "pron_pl": "ta MA-sa",
+  "kind": "phrase",
+  "region": "nordeste",
+  "topic": "slang",
+  "accept_pt": [
+   "tá massa",
+   "massa",
+   "tá massa demais"
+  ],
+  "accept_pl": [
+   "jest super",
+   "spoko",
+   "super",
+   "fajnie"
+  ],
+  "accept_en": [
+   "it's cool",
+   "great",
+   "cool",
+   "awesome",
+   "nice"
+  ],
+  "ex_pt": "Tá massa a festa, visse?",
+  "ex_pl": "Super impreza, wiesz?",
+  "ex_en": "The party's great, you know?",
+  "ex_pron_pl": "ta MA-sa a FESZ-ta, VI-si?",
+  "audio": "audio/w/w0040.mp3",
+  "ex_audio": "audio/e/w0040.mp3",
+  "note": "Typowa odpowiedź w Natal na „co słychać?” albo pochwała czegoś."
+ },
+ {
+  "id": "w0041",
+  "rank": 41,
+  "pt": "quanto custa?",
+  "pl": "ile kosztuje?",
+  "en": "how much is it?",
+  "pron_pl": "KUÃ-tu KUSZ-ta?",
+  "kind": "phrase",
+  "region": "geral",
+  "topic": "zakupy",
+  "accept_pt": [
+   "quanto custa?",
+   "quanto é",
+   "quanto que é"
+  ],
+  "accept_pl": [
+   "ile kosztuje?",
+   "ile to kosztuje",
+   "po ile"
+  ],
+  "accept_en": [
+   "how much is it?",
+   "how much",
+   "how much does it cost"
+  ],
+  "ex_pt": "Moço, quanto custa a tapioca?",
+  "ex_pl": "Proszę pana, ile kosztuje tapioca?",
+  "ex_en": "Excuse me, how much is the tapioca?",
+  "ex_pron_pl": "MO-su, KUÃ-tu KUSZ-ta a ta-pi-O-ka?",
+  "audio": "audio/w/w0041.mp3",
+  "ex_audio": "audio/e/w0041.mp3"
+ },
+ {
+  "id": "w0042",
+  "rank": 42,
+  "pt": "qual?",
+  "pl": "który? / jaki?",
+  "en": "which? / what?",
+  "pron_pl": "kuał?",
+  "kind": "word",
+  "region": "geral",
+  "topic": "pytania",
+  "accept_pt": [
+   "qual?",
+   "qual",
+   "quais"
+  ],
+  "accept_pl": [
+   "który?",
+   "jaki?",
+   "która",
+   "które"
+  ],
+  "accept_en": [
+   "which?",
+   "what?",
+   "which one"
+  ],
+  "ex_pt": "Qual é seu nome?",
+  "ex_pl": "Jak masz na imię?",
+  "ex_en": "What's your name?",
+  "ex_pron_pl": "kuał e sew NO-mi?",
+  "audio": "audio/w/w0042.mp3",
+  "ex_audio": "audio/e/w0042.mp3"
+ },
+ {
+  "id": "w0043",
+  "rank": 43,
+  "pt": "por quê?",
+  "pl": "dlaczego?",
+  "en": "why?",
+  "pron_pl": "poh KE?",
+  "kind": "phrase",
+  "region": "geral",
+  "topic": "pytania",
+  "accept_pt": [
+   "por quê?",
+   "por que",
+   "porque"
+  ],
+  "accept_pl": [
+   "dlaczego?",
+   "czemu"
+  ],
+  "accept_en": [
+   "why?",
+   "why",
+   "how come"
+  ],
+  "ex_pt": "Por quê? Aconteceu alguma coisa?",
+  "ex_pl": "Dlaczego? Coś się stało?",
+  "ex_en": "Why? Did something happen?",
+  "ex_pron_pl": "poh KE? a-kõ-te-SEW ał-GU-ma KO-za?",
+  "audio": "audio/w/w0043.mp3",
+  "ex_audio": "audio/e/w0043.mp3"
+ },
+ {
+  "id": "w0044",
+  "rank": 44,
+  "pt": "ele / ela",
+  "pl": "on / ona",
+  "en": "he / she",
+  "pron_pl": "E-li / E-la",
+  "kind": "word",
+  "region": "geral",
+  "topic": "ludzie",
+  "accept_pt": [
+   "ele",
+   "ela"
+  ],
+  "accept_pl": [
+   "on",
+   "ona",
+   "jego",
+   "ją"
+  ],
+  "accept_en": [
+   "he",
+   "she",
+   "him",
+   "her"
+  ],
+  "ex_pt": "Ela mora em Ponta Negra.",
+  "ex_pl": "Ona mieszka w Ponta Negra.",
+  "ex_en": "She lives in Ponta Negra.",
+  "ex_pron_pl": "E-la MO-ra ẽj PÕ-ta NE-gra.",
+  "audio": "audio/w/w0044.mp3",
+  "ex_audio": "audio/e/w0044.mp3"
+ },
+ {
+  "id": "w0045",
+  "rank": 45,
+  "pt": "a gente",
+  "pl": "my (potocznie)",
+  "en": "we / us",
+  "pron_pl": "a ŻẼ-ti",
+  "kind": "phrase",
+  "region": "geral",
+  "topic": "ludzie",
+  "accept_pt": [
+   "a gente",
+   "nós"
+  ],
+  "accept_pl": [
+   "my (potocznie)",
+   "nas",
+   "my wszyscy"
+  ],
+  "accept_en": [
+   "we",
+   "us"
+  ],
+  "ex_pt": "A gente vai pra praia amanhã.",
+  "ex_pl": "Jutro idziemy na plażę.",
+  "ex_en": "We're going to the beach tomorrow.",
+  "ex_pron_pl": "a ŻẼ-ti vaj pra PRA-ja a-ma-NIÃ.",
+  "audio": "audio/w/w0045.mp3",
+  "ex_audio": "audio/e/w0045.mp3",
+  "note": "W mowie prawie zawsze zamiast „nós”. Czasownik jak przy „ele”: „a gente vai”."
+ },
+ {
+  "id": "w0046",
+  "rank": 46,
+  "pt": "eles / elas",
+  "pl": "oni / one",
+  "en": "they",
+  "pron_pl": "E-lis / E-las",
+  "kind": "word",
+  "region": "geral",
+  "topic": "ludzie",
+  "accept_pt": [
+   "eles",
+   "elas"
+  ],
+  "accept_pl": [
+   "oni",
+   "one",
+   "ich",
+   "je"
+  ],
+  "accept_en": [
+   "they",
+   "them"
+  ],
+  "ex_pt": "Eles chegam hoje à noite.",
+  "ex_pl": "Oni przyjeżdżają dziś wieczorem.",
+  "ex_en": "They arrive tonight.",
+  "ex_pron_pl": "E-lis SZE-gãu O-żi a NOJ-ti.",
+  "audio": "audio/w/w0046.mp3",
+  "ex_audio": "audio/e/w0046.mp3"
+ },
+ {
+  "id": "w0047",
+  "rank": 47,
+  "pt": "meu / minha",
+  "pl": "mój / moja",
+  "en": "my",
+  "pron_pl": "mew / MI-nia",
+  "kind": "word",
+  "region": "geral",
+  "topic": "ludzie",
+  "accept_pt": [
+   "meu",
+   "minha",
+   "meus",
+   "minhas"
+  ],
+  "accept_pl": [
+   "mój",
+   "moja",
+   "moje"
+  ],
+  "accept_en": [
+   "my",
+   "mine"
+  ],
+  "ex_pt": "Essa é minha casa.",
+  "ex_pl": "To jest mój dom.",
+  "ex_en": "This is my house.",
+  "ex_pron_pl": "E-sa e MI-nia KA-za.",
+  "audio": "audio/w/w0047.mp3",
+  "ex_audio": "audio/e/w0047.mp3"
+ },
+ {
+  "id": "w0048",
+  "rank": 48,
+  "pt": "seu / sua",
+  "pl": "twój / twoja",
+  "en": "your",
+  "pron_pl": "sew / SU-a",
+  "kind": "word",
+  "region": "geral",
+  "topic": "ludzie",
+  "accept_pt": [
+   "seu",
+   "sua",
+   "teu",
+   "tua"
+  ],
+  "accept_pl": [
+   "twój",
+   "twoja",
+   "pana",
+   "pani",
+   "jego"
+  ],
+  "accept_en": [
+   "your",
+   "yours"
+  ],
+  "ex_pt": "Qual é seu número?",
+  "ex_pl": "Jaki jest twój numer?",
+  "ex_en": "What's your number?",
+  "ex_pron_pl": "kuał e sew NU-me-ru?",
+  "audio": "audio/w/w0048.mp3",
+  "ex_audio": "audio/e/w0048.mp3",
+  "note": "W Natal często „teu / tua” (do „tu”)."
+ },
+ {
+  "id": "w0049",
+  "rank": 49,
+  "pt": "tchau",
+  "pl": "cześć (na pożegnanie)",
+  "en": "bye",
+  "pron_pl": "czau",
+  "kind": "word",
+  "region": "geral",
+  "topic": "powitania",
+  "accept_pt": [
+   "tchau",
+   "tchauzinho"
+  ],
+  "accept_pl": [
+   "cześć (na pożegnanie)",
+   "pa",
+   "na razie",
+   "do widzenia"
+  ],
+  "accept_en": [
+   "bye",
+   "goodbye",
+   "see ya"
+  ],
+  "ex_pt": "Tchau, até amanhã!",
+  "ex_pl": "Pa, do jutra!",
+  "ex_en": "Bye, see you tomorrow!",
+  "ex_pron_pl": "czau, a-TE a-ma-NIÃ!",
+  "audio": "audio/w/w0049.mp3",
+  "ex_audio": "audio/e/w0049.mp3",
+  "note": "„Tch” tu naprawdę brzmi jak „cz” — to inne słowo (z włoskiego „ciao”)."
+ },
+ {
+  "id": "w0050",
+  "rank": 50,
+  "pt": "vixe",
+  "pl": "o matko! / ojej!",
+  "en": "oh my! / yikes!",
+  "pron_pl": "VI-szi",
+  "kind": "word",
+  "region": "nordeste",
+  "topic": "slang",
+  "accept_pt": [
+   "vixe",
+   "vish",
+   "vige"
+  ],
+  "accept_pl": [
+   "o matko!",
+   "ojej!",
+   "ojej",
+   "o rany"
+  ],
+  "accept_en": [
+   "oh my!",
+   "yikes!",
+   "oh my god",
+   "yikes",
+   "oh no"
+  ],
+  "ex_pt": "Vixe, perdi o ônibus!",
+  "ex_pl": "O matko, uciekł mi autobus!",
+  "ex_en": "Yikes, I missed the bus!",
+  "ex_pron_pl": "VI-szi, peh-DI u O-ni-bus!",
+  "audio": "audio/w/w0050.mp3",
+  "ex_audio": "audio/e/w0050.mp3",
+  "note": "Od „Virgem Maria”. Zaskoczenie lub lekki strach."
+ },
+ {
+  "id": "w0051",
+  "rank": 51,
+  "pt": "bom dia",
+  "pl": "dzień dobry",
+  "en": "good morning",
+  "pron_pl": "bõ DI-a",
+  "kind": "phrase",
+  "region": "geral",
+  "topic": "powitania",
+  "accept_pt": [
+   "bom dia",
+   "bom diaa"
+  ],
+  "accept_pl": [
+   "dzień dobry",
+   "dzień dobry rano"
+  ],
+  "accept_en": [
+   "good morning",
+   "morning"
+  ],
+  "ex_pt": "Bom dia! Dormiu bem?",
+  "ex_pl": "Dzień dobry! Dobrze spałeś?",
+  "ex_en": "Good morning! Did you sleep well?",
+  "ex_pron_pl": "bõ DI-a! doh-MIW bẽj?",
+  "audio": "audio/w/w0051.mp3",
+  "ex_audio": "audio/e/w0051.mp3",
+  "note": "Mówi się do ok. 12:00. W Natal „DI-a” bez zmiękczenia."
+ },
+ {
+  "id": "w0052",
+  "rank": 52,
+  "pt": "boa tarde",
+  "pl": "dzień dobry (po południu)",
+  "en": "good afternoon",
+  "pron_pl": "BO-a TAH-di",
+  "kind": "phrase",
+  "region": "geral",
+  "topic": "powitania",
+  "accept_pt": [
+   "boa tarde"
+  ],
+  "accept_pl": [
+   "dzień dobry (po południu)",
+   "dobry wieczór"
+  ],
+  "accept_en": [
+   "good afternoon",
+   "afternoon"
+  ],
+  "ex_pt": "Boa tarde, tudo bem com o senhor?",
+  "ex_pl": "Dzień dobry, wszystko u pana dobrze?",
+  "ex_en": "Good afternoon, how are you, sir?",
+  "ex_pron_pl": "BO-a TAH-di, TU-du bẽj kõ u se-NIO(h)?",
+  "audio": "audio/w/w0052.mp3",
+  "ex_audio": "audio/e/w0052.mp3",
+  "note": "Od ok. 12:00 do zmroku."
+ },
+ {
+  "id": "w0053",
+  "rank": 53,
+  "pt": "boa noite",
+  "pl": "dobry wieczór / dobranoc",
+  "en": "good evening / good night",
+  "pron_pl": "BO-a NOJ-ti",
+  "kind": "phrase",
+  "region": "geral",
+  "topic": "powitania",
+  "accept_pt": [
+   "boa noite"
+  ],
+  "accept_pl": [
+   "dobry wieczór",
+   "dobranoc"
+  ],
+  "accept_en": [
+   "good evening",
+   "good night",
+   "evening"
+  ],
+  "ex_pt": "Boa noite, gente! Até amanhã.",
+  "ex_pl": "Dobranoc wszystkim! Do jutra.",
+  "ex_en": "Good night, everyone! See you tomorrow.",
+  "ex_pron_pl": "BO-a NOJ-ti, ŻẼ-ti! a-TE a-ma-NIÃ.",
+  "audio": "audio/w/w0053.mp3",
+  "ex_audio": "audio/e/w0053.mp3",
+  "note": "Na powitanie wieczorem i na pożegnanie."
+ },
+ {
+  "id": "w0054",
+  "rank": 54,
+  "pt": "por favor",
+  "pl": "proszę",
+  "en": "please",
+  "pron_pl": "poh fa-VO(h)",
+  "kind": "phrase",
+  "region": "geral",
+  "topic": "powitania",
+  "accept_pt": [
+   "por favor",
+   "pfv"
+  ],
+  "accept_pl": [
+   "proszę",
+   "poproszę"
+  ],
+  "accept_en": [
+   "please"
+  ],
+  "ex_pt": "Uma água de coco, por favor.",
+  "ex_pl": "Poproszę wodę kokosową.",
+  "ex_en": "A coconut water, please.",
+  "ex_pron_pl": "U-ma A-gua di KO-ku, poh fa-VO(h).",
+  "audio": "audio/w/w0054.mp3",
+  "ex_audio": "audio/e/w0054.mp3"
+ },
+ {
+  "id": "w0055",
+  "rank": 55,
+  "pt": "desculpa",
+  "pl": "przepraszam",
+  "en": "sorry",
+  "pron_pl": "des-KUŁ-pa",
+  "kind": "word",
+  "region": "geral",
+  "topic": "powitania",
+  "accept_pt": [
+   "desculpa",
+   "desculpe",
+   "foi mal"
+  ],
+  "accept_pl": [
+   "przepraszam",
+   "sorki",
+   "wybacz"
+  ],
+  "accept_en": [
+   "sorry",
+   "I'm sorry",
+   "excuse me"
+  ],
+  "ex_pt": "Desculpa, não foi por querer.",
+  "ex_pl": "Przepraszam, to niechcący.",
+  "ex_en": "Sorry, I didn't mean it.",
+  "ex_pron_pl": "des-KUŁ-pa, nãu foj poh ke-RE(h).",
+  "audio": "audio/w/w0055.mp3",
+  "ex_audio": "audio/e/w0055.mp3"
+ },
+ {
+  "id": "w0056",
+  "rank": 56,
+  "pt": "com licença",
+  "pl": "przepraszam (przepuść mnie)",
+  "en": "excuse me",
+  "pron_pl": "kõ li-SẼ-sa",
+  "kind": "phrase",
+  "region": "geral",
+  "topic": "powitania",
+  "accept_pt": [
+   "com licença",
+   "licença"
+  ],
+  "accept_pl": [
+   "przepraszam (przepuść mnie)",
+   "przepraszam",
+   "można przejść"
+  ],
+  "accept_en": [
+   "excuse me",
+   "pardon me"
+  ],
+  "ex_pt": "Com licença, posso passar?",
+  "ex_pl": "Przepraszam, mogę przejść?",
+  "ex_en": "Excuse me, can I get through?",
+  "ex_pron_pl": "kõ li-SẼ-sa, PO-su pa-SA(h)?",
+  "audio": "audio/w/w0056.mp3",
+  "ex_audio": "audio/e/w0056.mp3",
+  "note": "Gdy chcesz przejść albo przerwać komuś."
+ },
+ {
+  "id": "w0057",
+  "rank": 57,
+  "pt": "de nada",
+  "pl": "nie ma za co",
+  "en": "you're welcome",
+  "pron_pl": "di NA-da",
+  "kind": "phrase",
+  "region": "geral",
+  "topic": "powitania",
+  "accept_pt": [
+   "de nada",
+   "por nada",
+   "imagina"
+  ],
+  "accept_pl": [
+   "nie ma za co",
+   "proszę bardzo"
+  ],
+  "accept_en": [
+   "you're welcome",
+   "no problem",
+   "not at all"
+  ],
+  "ex_pt": "— Obrigado! — De nada!",
+  "ex_pl": "— Dziękuję! — Nie ma za co!",
+  "ex_en": "— Thanks! — You're welcome!",
+  "ex_pron_pl": "o-bri-GA-du! di NA-da!",
+  "audio": "audio/w/w0057.mp3",
+  "ex_audio": "audio/e/w0057.mp3",
+  "note": "W Natal też często „Nada!” albo „Imagina!”."
+ },
+ {
+  "id": "w0058",
+  "rank": 58,
+  "pt": "tudo bom",
+  "pl": "wszystko dobrze",
+  "en": "all good / I'm good",
+  "pron_pl": "TU-du bõ",
+  "kind": "phrase",
+  "region": "geral",
+  "topic": "powitania",
+  "accept_pt": [
+   "tudo bom",
+   "tudo bom?",
+   "tudo bom e você"
+  ],
+  "accept_pl": [
+   "wszystko dobrze",
+   "jak się masz"
+  ],
+  "accept_en": [
+   "all good",
+   "I'm good",
+   "how are you"
+  ],
+  "ex_pt": "Oi! Tudo bom? Quanto tempo!",
+  "ex_pl": "Cześć! Co słychać? Kopę lat!",
+  "ex_en": "Hi! How are you? Long time no see!",
+  "ex_pron_pl": "oj! TU-du bõ? KUÃ-tu TẼ-pu!",
+  "audio": "audio/w/w0058.mp3",
+  "ex_audio": "audio/e/w0058.mp3",
+  "note": "Pytanie i odpowiedź jednocześnie, jak „tudo bem”."
+ },
+ {
+  "id": "w0059",
+  "rank": 59,
+  "pt": "beleza",
+  "pl": "w porządku / spoko",
+  "en": "okay / cool",
+  "pron_pl": "be-LE-za",
+  "kind": "word",
+  "region": "geral",
+  "topic": "rozmowa",
+  "accept_pt": [
+   "beleza",
+   "blz",
+   "beleza pura"
+  ],
+  "accept_pl": [
+   "w porządku",
+   "spoko",
+   "okej",
+   "dobra"
+  ],
+  "accept_en": [
+   "okay",
+   "cool",
+   "ok",
+   "sure",
+   "great"
+  ],
+  "ex_pt": "Beleza, te vejo às oito.",
+  "ex_pl": "Spoko, widzimy się o ósmej.",
+  "ex_en": "Cool, see you at eight.",
+  "ex_pron_pl": "be-LE-za, ti VE-żu as OJ-tu.",
+  "audio": "audio/w/w0059.mp3",
+  "ex_audio": "audio/e/w0059.mp3",
+  "note": "Dosłownie „piękno”. Na powitanie: „E aí, beleza?”."
+ },
+ {
+  "id": "w0060",
+  "rank": 60,
+  "pt": "oxente",
+  "pl": "no co ty! / co jest?!",
+  "en": "what?! / come on!",
+  "pron_pl": "o-SZẼ-ti",
+  "kind": "word",
+  "region": "nordeste",
+  "topic": "slang",
+  "accept_pt": [
+   "oxente",
+   "oxe"
+  ],
+  "accept_pl": [
+   "no co ty!",
+   "co jest?!",
+   "co ty",
+   "serio"
+  ],
+  "accept_en": [
+   "what?!",
+   "come on!",
+   "what",
+   "come on",
+   "huh"
+  ],
+  "ex_pt": "Oxente, por que tu fez isso?",
+  "ex_pl": "No co ty, czemu to zrobiłeś?",
+  "ex_en": "What?! Why did you do that?",
+  "ex_pron_pl": "o-SZẼ-ti, poh ke tu fejs I-su?",
+  "audio": "audio/w/w0060.mp3",
+  "ex_audio": "audio/e/w0060.mp3",
+  "note": "Pełna forma „oxe”. Typowe dla całego Nordeste."
+ },
+ {
+  "id": "w0061",
+  "rank": 61,
+  "pt": "legal",
+  "pl": "fajny / fajnie",
+  "en": "cool / nice",
+  "pron_pl": "le-GAŁ",
+  "kind": "word",
+  "region": "geral",
+  "topic": "opisy",
+  "accept_pt": [
+   "legal",
+   "legalzinho"
+  ],
+  "accept_pl": [
+   "fajny",
+   "fajnie",
+   "super",
+   "spoko"
+  ],
+  "accept_en": [
+   "cool",
+   "nice",
+   "great"
+  ],
+  "ex_pt": "Que legal, adorei a ideia!",
+  "ex_pl": "Fajnie, podoba mi się pomysł!",
+  "ex_en": "How cool, I love the idea!",
+  "ex_pron_pl": "ki le-GAŁ, a-do-REJ a i-DEJ-a!",
+  "audio": "audio/w/w0061.mp3",
+  "ex_audio": "audio/e/w0061.mp3",
+  "note": "Nie znaczy „legalny” — znaczy „fajny”."
+ },
+ {
+  "id": "w0062",
+  "rank": 62,
+  "pt": "claro",
+  "pl": "jasne / oczywiście",
+  "en": "of course",
+  "pron_pl": "KLA-ru",
+  "kind": "word",
+  "region": "geral",
+  "topic": "rozmowa",
+  "accept_pt": [
+   "claro",
+   "claro que sim"
+  ],
+  "accept_pl": [
+   "jasne",
+   "oczywiście",
+   "pewnie"
+  ],
+  "accept_en": [
+   "of course",
+   "sure"
+  ],
+  "ex_pt": "Claro, pode contar comigo!",
+  "ex_pl": "Jasne, możesz na mnie liczyć!",
+  "ex_en": "Sure, you can count on me!",
+  "ex_pron_pl": "KLA-ru, PO-di kõ-TA(h) ko-MI-gu!",
+  "audio": "audio/w/w0062.mp3",
+  "ex_audio": "audio/e/w0062.mp3",
+  "note": "Też „jasny” (kolor)."
+ },
+ {
+  "id": "w0063",
+  "rank": 63,
+  "pt": "certo",
+  "pl": "dobrze / zgadza się",
+  "en": "right / correct",
+  "pron_pl": "SEH-tu",
+  "kind": "word",
+  "region": "geral",
+  "topic": "rozmowa",
+  "accept_pt": [
+   "certo",
+   "tá certo"
+  ],
+  "accept_pl": [
+   "dobrze",
+   "zgadza się",
+   "zgoda",
+   "słusznie",
+   "okej"
+  ],
+  "accept_en": [
+   "right",
+   "correct",
+   "okay"
+  ],
+  "ex_pt": "Certo, então a gente se vê lá.",
+  "ex_pl": "Dobrze, to widzimy się tam.",
+  "ex_en": "Right, so we'll see each other there.",
+  "ex_pron_pl": "SEH-tu, ẽ-TÃU a ŻẼ-ti si ve la.",
+  "audio": "audio/w/w0063.mp3",
+  "ex_audio": "audio/e/w0063.mp3"
+ },
+ {
+  "id": "w0064",
+  "rank": 64,
+  "pt": "tá bom",
+  "pl": "dobra / okej",
+  "en": "okay",
+  "pron_pl": "ta bõ",
+  "kind": "phrase",
+  "region": "geral",
+  "topic": "rozmowa",
+  "accept_pt": [
+   "tá bom",
+   "tá",
+   "tá bom então"
+  ],
+  "accept_pl": [
+   "dobra",
+   "okej",
+   "w porządku",
+   "niech będzie"
+  ],
+  "accept_en": [
+   "okay",
+   "ok",
+   "alright",
+   "fine"
+  ],
+  "ex_pt": "Tá bom, eu pago dessa vez.",
+  "ex_pl": "Dobra, tym razem ja płacę.",
+  "ex_en": "Okay, I'll pay this time.",
+  "ex_pron_pl": "ta bõ, ew PA-gu DE-sa vejs.",
+  "audio": "audio/w/w0064.mp3",
+  "ex_audio": "audio/e/w0064.mp3"
+ },
+ {
+  "id": "w0065",
+  "rank": 65,
+  "pt": "não sei",
+  "pl": "nie wiem",
+  "en": "I don't know",
+  "pron_pl": "nãu sej",
+  "kind": "phrase",
+  "region": "geral",
+  "topic": "rozmowa",
+  "accept_pt": [
+   "não sei",
+   "sei não",
+   "num sei"
+  ],
+  "accept_pl": [
+   "nie wiem",
+   "nie mam pojęcia"
+  ],
+  "accept_en": [
+   "I don't know",
+   "no idea",
+   "dunno"
+  ],
+  "ex_pt": "Não sei onde ele mora.",
+  "ex_pl": "Nie wiem, gdzie on mieszka.",
+  "ex_en": "I don't know where he lives.",
+  "ex_pron_pl": "nãu sej Õ-di E-li MO-ra.",
+  "audio": "audio/w/w0065.mp3",
+  "ex_audio": "audio/e/w0065.mp3",
+  "note": "W Natal często „sei não” albo „num sei”."
+ },
+ {
+  "id": "w0066",
+  "rank": 66,
+  "pt": "sei",
+  "pl": "wiem",
+  "en": "I know",
+  "pron_pl": "sej",
+  "kind": "word",
+  "region": "geral",
+  "topic": "czasowniki",
+  "accept_pt": [
+   "sei",
+   "eu sei"
+  ],
+  "accept_pl": [
+   "wiem",
+   "rozumiem"
+  ],
+  "accept_en": [
+   "I know",
+   "got it"
+  ],
+  "ex_pt": "Eu sei, eu sei, tô atrasado.",
+  "ex_pl": "Wiem, wiem, jestem spóźniony.",
+  "ex_en": "I know, I know, I'm late.",
+  "ex_pron_pl": "ew sej, ew sej, to a-tra-ZA-du.",
+  "audio": "audio/w/w0066.mp3",
+  "ex_audio": "audio/e/w0066.mp3",
+  "note": "Od „saber” (wiedzieć)."
+ },
+ {
+  "id": "w0067",
+  "rank": 67,
+  "pt": "quero",
+  "pl": "chcę",
+  "en": "I want",
+  "pron_pl": "KE-ru",
+  "kind": "word",
+  "region": "geral",
+  "topic": "czasowniki",
+  "accept_pt": [
+   "quero",
+   "eu quero"
+  ],
+  "accept_pl": [
+   "chcę",
+   "poproszę",
+   "chciałbym"
+  ],
+  "accept_en": [
+   "I want",
+   "I'd like"
+  ],
+  "ex_pt": "Quero uma tapioca de queijo.",
+  "ex_pl": "Chcę tapiokę z serem.",
+  "ex_en": "I want a cheese tapioca.",
+  "ex_pron_pl": "KE-ru U-ma ta-pi-O-ka di KEJ-żu.",
+  "audio": "audio/w/w0067.mp3",
+  "ex_audio": "audio/e/w0067.mp3",
+  "note": "Od „querer”. Uprzejmiej: „queria” (chciałbym)."
+ },
+ {
+  "id": "w0068",
+  "rank": 68,
+  "pt": "vou",
+  "pl": "idę / pójdę",
+  "en": "I'm going / I'll go",
+  "pron_pl": "vo",
+  "kind": "word",
+  "region": "geral",
+  "topic": "czasowniki",
+  "accept_pt": [
+   "vou",
+   "eu vou"
+  ],
+  "accept_pl": [
+   "idę",
+   "pójdę",
+   "jadę",
+   "pojadę"
+  ],
+  "accept_en": [
+   "I'm going",
+   "I'll go",
+   "I'm going to"
+  ],
+  "ex_pt": "Vou pra praia depois do almoço.",
+  "ex_pl": "Idę na plażę po obiedzie.",
+  "ex_en": "I'm going to the beach after lunch.",
+  "ex_pron_pl": "vo pra PRA-ja de-POJS du ał-MO-su.",
+  "audio": "audio/w/w0068.mp3",
+  "ex_audio": "audio/e/w0068.mp3",
+  "note": "Od „ir”. „Vou + bezokolicznik” = przyszłość: „vou comer” = zjem."
+ },
+ {
+  "id": "w0069",
+  "rank": 69,
+  "pt": "vai",
+  "pl": "idzie / idź",
+  "en": "goes / go",
+  "pron_pl": "vaj",
+  "kind": "word",
+  "region": "geral",
+  "topic": "czasowniki",
+  "accept_pt": [
+   "vai",
+   "vai lá"
+  ],
+  "accept_pl": [
+   "idzie",
+   "idź",
+   "jedzie",
+   "dawaj",
+   "śmiało"
+  ],
+  "accept_en": [
+   "goes",
+   "go",
+   "go ahead"
+  ],
+  "ex_pt": "Vai, pode ir na frente.",
+  "ex_pl": "Idź, możesz iść pierwszy.",
+  "ex_en": "Go on, you can go ahead.",
+  "ex_pron_pl": "vaj, PO-di i(h) na FRẼ-ti.",
+  "audio": "audio/w/w0069.mp3",
+  "ex_audio": "audio/e/w0069.mp3",
+  "note": "„Vai!” = „Dawaj!”. Pytanie „Tu vai?” = „Idziesz?”."
+ },
+ {
+  "id": "w0070",
+  "rank": 70,
+  "pt": "visse?",
+  "pl": "wiesz? / dobra?",
+  "en": "you know? / okay?",
+  "pron_pl": "VI-si?",
+  "kind": "word",
+  "region": "nordeste",
+  "topic": "slang",
+  "accept_pt": [
+   "visse?",
+   "viu",
+   "viu?"
+  ],
+  "accept_pl": [
+   "wiesz?",
+   "dobra?",
+   "wiesz",
+   "rozumiesz",
+   "jasne"
+  ],
+  "accept_en": [
+   "you know?",
+   "okay?",
+   "okay",
+   "you see"
+  ],
+  "ex_pt": "Te espero às oito, visse?",
+  "ex_pl": "Czekam na ciebie o ósmej, dobra?",
+  "ex_en": "I'll wait for you at eight, okay?",
+  "ex_pron_pl": "ti esz-PE-ru as OJ-tu, VI-si?",
+  "audio": "audio/w/w0070.mp3",
+  "ex_audio": "audio/e/w0070.mp3",
+  "note": "Natalska/nordestyńska wersja „viu?” — na końcu zdania, dla podkreślenia."
+ },
+ {
+  "id": "w0071",
+  "rank": 71,
+  "pt": "tenho",
+  "pl": "mam",
+  "en": "I have",
+  "pron_pl": "TẼ-niu",
+  "kind": "word",
+  "region": "geral",
+  "topic": "czasowniki",
+  "accept_pt": [
+   "tenho",
+   "eu tenho"
+  ],
+  "accept_pl": [
+   "mam",
+   "posiadam"
+  ],
+  "accept_en": [
+   "I have",
+   "I've got"
+  ],
+  "ex_pt": "Tenho dois irmãos.",
+  "ex_pl": "Mam dwóch braci.",
+  "ex_en": "I have two brothers.",
+  "ex_pron_pl": "TẼ-niu dojs ih-MÃUS.",
+  "audio": "audio/w/w0071.mp3",
+  "ex_audio": "audio/e/w0071.mp3",
+  "note": "Od „ter”. „Tenho que…” = muszę…"
+ },
+ {
+  "id": "w0072",
+  "rank": 72,
+  "pt": "tem",
+  "pl": "ma / jest (są)",
+  "en": "has / there is",
+  "pron_pl": "tẽj",
+  "kind": "word",
+  "region": "geral",
+  "topic": "czasowniki",
+  "accept_pt": [
+   "tem",
+   "tem sim"
+  ],
+  "accept_pl": [
+   "ma",
+   "jest (są)",
+   "są",
+   "mają"
+  ],
+  "accept_en": [
+   "has",
+   "there is",
+   "there are",
+   "have"
+  ],
+  "ex_pt": "Tem cerveja gelada aí?",
+  "ex_pl": "Jest tam zimne piwo?",
+  "ex_en": "Is there cold beer there?",
+  "ex_pron_pl": "tẽj seh-VE-ża że-LA-da a-I?",
+  "audio": "audio/w/w0072.mp3",
+  "ex_audio": "audio/e/w0072.mp3",
+  "note": "Bardzo częste „tem” = „jest/są” (zamiast „há”)."
+ },
+ {
+  "id": "w0073",
+  "rank": 73,
+  "pt": "posso?",
+  "pl": "czy mogę?",
+  "en": "can I?",
+  "pron_pl": "PO-su?",
+  "kind": "word",
+  "region": "geral",
+  "topic": "czasowniki",
+  "accept_pt": [
+   "posso?",
+   "posso"
+  ],
+  "accept_pl": [
+   "czy mogę?",
+   "można"
+  ],
+  "accept_en": [
+   "can I?",
+   "may I"
+  ],
+  "ex_pt": "Posso sentar aqui?",
+  "ex_pl": "Mogę tu usiąść?",
+  "ex_en": "Can I sit here?",
+  "ex_pron_pl": "PO-su sẽ-TA(h) a-KI?",
+  "audio": "audio/w/w0073.mp3",
+  "ex_audio": "audio/e/w0073.mp3",
+  "note": "Od „poder”."
+ },
+ {
+  "id": "w0074",
+  "rank": 74,
+  "pt": "pode",
+  "pl": "możesz / można",
+  "en": "you can / go ahead",
+  "pron_pl": "PO-di",
+  "kind": "word",
+  "region": "geral",
+  "topic": "czasowniki",
+  "accept_pt": [
+   "pode",
+   "pode sim"
+  ],
+  "accept_pl": [
+   "możesz",
+   "można",
+   "proszę bardzo",
+   "śmiało"
+  ],
+  "accept_en": [
+   "you can",
+   "go ahead",
+   "sure",
+   "can"
+  ],
+  "ex_pt": "Pode deixar, eu resolvo.",
+  "ex_pl": "Zostaw, ja to załatwię.",
+  "ex_en": "Leave it to me, I'll sort it.",
+  "ex_pron_pl": "PO-di dej-SZA(h), ew he-ZOŁ-vu.",
+  "audio": "audio/w/w0074.mp3",
+  "ex_audio": "audio/e/w0074.mp3",
+  "note": "„Pode!” = „Śmiało! / Proszę!”."
+ },
+ {
+  "id": "w0075",
+  "rank": 75,
+  "pt": "preciso",
+  "pl": "potrzebuję / muszę",
+  "en": "I need",
+  "pron_pl": "pre-SI-zu",
+  "kind": "word",
+  "region": "geral",
+  "topic": "czasowniki",
+  "accept_pt": [
+   "preciso",
+   "eu preciso",
+   "preciso de"
+  ],
+  "accept_pl": [
+   "potrzebuję",
+   "muszę"
+  ],
+  "accept_en": [
+   "I need",
+   "I need to",
+   "I have to"
+  ],
+  "ex_pt": "Preciso de um táxi agora.",
+  "ex_pl": "Potrzebuję teraz taksówki.",
+  "ex_en": "I need a taxi now.",
+  "ex_pron_pl": "pre-SI-zu di ũ TA-ksi a-GO-ra.",
+  "audio": "audio/w/w0075.mp3",
+  "ex_audio": "audio/e/w0075.mp3",
+  "note": "Od „precisar”. „Preciso ir” = muszę iść."
+ },
+ {
+  "id": "w0076",
+  "rank": 76,
+  "pt": "gosto",
+  "pl": "lubię",
+  "en": "I like",
+  "pron_pl": "GOSZ-tu",
+  "kind": "word",
+  "region": "geral",
+  "topic": "czasowniki",
+  "accept_pt": [
+   "gosto",
+   "eu gosto",
+   "gosto de"
+  ],
+  "accept_pl": [
+   "lubię",
+   "podoba mi się"
+  ],
+  "accept_en": [
+   "I like",
+   "I like it",
+   "I enjoy"
+  ],
+  "ex_pt": "Gosto muito de camarão.",
+  "ex_pl": "Bardzo lubię krewetki.",
+  "ex_en": "I really like shrimp.",
+  "ex_pron_pl": "GOSZ-tu MŨJ-tu di ka-ma-RÃU.",
+  "audio": "audio/w/w0076.mp3",
+  "ex_audio": "audio/e/w0076.mp3",
+  "note": "Od „gostar de”. W Natal „s” przed „t” = „sz”: „GOSZ-tu”."
+ },
+ {
+  "id": "w0077",
+  "rank": 77,
+  "pt": "acho",
+  "pl": "myślę / sądzę",
+  "en": "I think",
+  "pron_pl": "A-szu",
+  "kind": "word",
+  "region": "geral",
+  "topic": "czasowniki",
+  "accept_pt": [
+   "acho",
+   "eu acho",
+   "acho que"
+  ],
+  "accept_pl": [
+   "myślę",
+   "sądzę",
+   "uważam"
+  ],
+  "accept_en": [
+   "I think",
+   "I guess",
+   "I reckon"
+  ],
+  "ex_pt": "Acho que ele não vem.",
+  "ex_pl": "Myślę, że on nie przyjdzie.",
+  "ex_en": "I think he's not coming.",
+  "ex_pron_pl": "A-szu ki E-li nãu vẽj.",
+  "audio": "audio/w/w0077.mp3",
+  "ex_audio": "audio/e/w0077.mp3",
+  "note": "Od „achar”. Też „znaleźć”: „achei!” = znalazłem!"
+ },
+ {
+  "id": "w0078",
+  "rank": 78,
+  "pt": "tô",
+  "pl": "jestem (skrót od „estou”)",
+  "en": "I am (short for “estou”)",
+  "pron_pl": "to",
+  "kind": "word",
+  "region": "geral",
+  "topic": "czasowniki",
+  "accept_pt": [
+   "tô",
+   "estou",
+   "to"
+  ],
+  "accept_pl": [
+   "jestem (skrót od „estou”)",
+   "jestem"
+  ],
+  "accept_en": [
+   "I am (short for “estou”)",
+   "I'm"
+  ],
+  "ex_pt": "Tô na praia, vem!",
+  "ex_pl": "Jestem na plaży, chodź!",
+  "ex_en": "I'm at the beach, come!",
+  "ex_pron_pl": "to na PRA-ja, vẽj!",
+  "audio": "audio/w/w0078.mp3",
+  "ex_audio": "audio/e/w0078.mp3",
+  "note": "Potoczny skrót „estou” — w mowie prawie zawsze."
+ },
+ {
+  "id": "w0079",
+  "rank": 79,
+  "pt": "sou",
+  "pl": "jestem (kimś/skądś)",
+  "en": "I am",
+  "pron_pl": "so",
+  "kind": "word",
+  "region": "geral",
+  "topic": "czasowniki",
+  "accept_pt": [
+   "sou",
+   "eu sou"
+  ],
+  "accept_pl": [
+   "jestem (kimś/skądś)",
+   "jestem z"
+  ],
+  "accept_en": [
+   "I am",
+   "I'm"
+  ],
+  "ex_pt": "Sou engenheiro, e você?",
+  "ex_pl": "Jestem inżynierem, a ty?",
+  "ex_en": "I'm an engineer, and you?",
+  "ex_pron_pl": "so ẽ-że-NIEJ-ru, i vo-SE?",
+  "audio": "audio/w/w0079.mp3",
+  "ex_audio": "audio/e/w0079.mp3",
+  "note": "Od „ser”: cechy stałe, zawód, pochodzenie."
+ },
+ {
+  "id": "w0080",
+  "rank": 80,
+  "pt": "arretado",
+  "pl": "świetny / zarąbisty (też: wściekły)",
+  "en": "awesome (also: angry)",
+  "pron_pl": "a-he-TA-du",
+  "kind": "word",
+  "region": "nordeste",
+  "topic": "slang",
+  "accept_pt": [
+   "arretado",
+   "arretada",
+   "arretado demais"
+  ],
+  "accept_pl": [
+   "świetny",
+   "zarąbisty (też: wściekły)",
+   "super",
+   "zarąbisty",
+   "wkurzony"
+  ],
+  "accept_en": [
+   "awesome (also: angry)",
+   "amazing",
+   "great",
+   "furious"
+  ],
+  "ex_pt": "O forró ontem tava arretado!",
+  "ex_pl": "Wczorajsze forró było zarąbiste!",
+  "ex_en": "Yesterday's forró was amazing!",
+  "ex_pron_pl": "u fo-HO Õ-tẽj TA-va a-he-TA-du!",
+  "audio": "audio/w/w0080.mp3",
+  "ex_audio": "audio/e/w0080.mp3",
+  "note": "Dwa znaczenia z kontekstu: „coś świetnego” albo „ktoś wściekły” („ele ficou arretado”)."
+ },
+ {
+  "id": "w0081",
+  "rank": 81,
+  "pt": "estou",
+  "pl": "jestem (teraz, w stanie)",
+  "en": "I am (state)",
+  "pron_pl": "esz-TO",
+  "kind": "word",
+  "region": "geral",
+  "topic": "czasowniki",
+  "accept_pt": [
+   "estou",
+   "tô",
+   "eu estou"
+  ],
+  "accept_pl": [
+   "jestem (teraz, w stanie)",
+   "jestem"
+  ],
+  "accept_en": [
+   "I am (state)",
+   "I'm"
+  ],
+  "ex_pt": "Estou um pouco cansado hoje.",
+  "ex_pl": "Jestem dziś trochę zmęczony.",
+  "ex_en": "I'm a little tired today.",
+  "ex_pron_pl": "esz-TO ũ PO-ku kã-SA-du O-żi.",
+  "audio": "audio/w/w0081.mp3",
+  "ex_audio": "audio/e/w0081.mp3",
+  "note": "Od „estar”: stan chwilowy, miejsce. W mowie zwykle „tô”."
+ },
+ {
+  "id": "w0082",
+  "rank": 82,
+  "pt": "foi",
+  "pl": "był / było / poszedł",
+  "en": "was / went",
+  "pron_pl": "foj",
+  "kind": "word",
+  "region": "geral",
+  "topic": "czasowniki",
+  "accept_pt": [
+   "foi",
+   "foi sim"
+  ],
+  "accept_pl": [
+   "był",
+   "było",
+   "poszedł",
+   "poszła"
+  ],
+  "accept_en": [
+   "was",
+   "went",
+   "it was"
+  ],
+  "ex_pt": "Foi muito bom te ver!",
+  "ex_pl": "Super było cię zobaczyć!",
+  "ex_en": "It was great to see you!",
+  "ex_pron_pl": "foj MŨJ-tu bõ ti ve(h)!",
+  "audio": "audio/w/w0082.mp3",
+  "ex_audio": "audio/e/w0082.mp3",
+  "note": "Od „ser” i „ir” (ta sama forma)."
+ },
+ {
+  "id": "w0083",
+  "rank": 83,
+  "pt": "fui",
+  "pl": "byłem / poszedłem",
+  "en": "I was / I went",
+  "pron_pl": "fuj",
+  "kind": "word",
+  "region": "geral",
+  "topic": "czasowniki",
+  "accept_pt": [
+   "fui",
+   "eu fui"
+  ],
+  "accept_pl": [
+   "byłem",
+   "poszedłem",
+   "pojechałem",
+   "byłam"
+  ],
+  "accept_en": [
+   "I was",
+   "I went"
+  ],
+  "ex_pt": "Fui pra Pipa no sábado.",
+  "ex_pl": "W sobotę pojechałem do Pipy.",
+  "ex_en": "I went to Pipa on Saturday.",
+  "ex_pron_pl": "fuj pra PI-pa nu SA-ba-du.",
+  "audio": "audio/w/w0083.mp3",
+  "ex_audio": "audio/e/w0083.mp3"
+ },
+ {
+  "id": "w0084",
+  "rank": 84,
+  "pt": "vamos",
+  "pl": "chodźmy / jedźmy",
+  "en": "let's go",
+  "pron_pl": "VÃ-mus",
+  "kind": "word",
+  "region": "geral",
+  "topic": "czasowniki",
+  "accept_pt": [
+   "vamos",
+   "vambora",
+   "bora"
+  ],
+  "accept_pl": [
+   "chodźmy",
+   "jedźmy",
+   "idziemy"
+  ],
+  "accept_en": [
+   "let's go",
+   "let's",
+   "come on"
+  ],
+  "ex_pt": "Vamos comer alguma coisa?",
+  "ex_pl": "Zjemy coś?",
+  "ex_en": "Shall we eat something?",
+  "ex_pron_pl": "VÃ-mus ko-ME(h) ał-GU-ma KO-za?",
+  "audio": "audio/w/w0084.mp3",
+  "ex_audio": "audio/e/w0084.mp3",
+  "note": "Potocznie „bora” albo „vambora”."
+ },
+ {
+  "id": "w0085",
+  "rank": 85,
+  "pt": "bora",
+  "pl": "chodźmy! / dawaj!",
+  "en": "let's go!",
+  "pron_pl": "BO-ra",
+  "kind": "word",
+  "region": "geral",
+  "topic": "czasowniki",
+  "accept_pt": [
+   "bora",
+   "bora lá",
+   "vambora",
+   "vamos"
+  ],
+  "accept_pl": [
+   "chodźmy!",
+   "dawaj!",
+   "idziemy",
+   "jedziemy",
+   "dawaj"
+  ],
+  "accept_en": [
+   "let's go!",
+   "let's do it",
+   "come on"
+  ],
+  "ex_pt": "Bora pra praia, galera!",
+  "ex_pl": "Chodźmy na plażę, ekipa!",
+  "ex_en": "Let's go to the beach, guys!",
+  "ex_pron_pl": "BO-ra pra PRA-ja, ga-LE-ra!",
+  "audio": "audio/w/w0085.mp3",
+  "ex_audio": "audio/e/w0085.mp3",
+  "note": "Skrót od „embora/vamos embora”. W Natal ciągle w użyciu: „Bora?” – „Bora!”."
+ },
+ {
+  "id": "w0086",
+  "rank": 86,
+  "pt": "olha",
+  "pl": "patrz / słuchaj",
+  "en": "look / listen",
+  "pron_pl": "O-lia",
+  "kind": "word",
+  "region": "geral",
+  "topic": "czasowniki",
+  "accept_pt": [
+   "olha",
+   "olhe",
+   "ó"
+  ],
+  "accept_pl": [
+   "patrz",
+   "słuchaj",
+   "spójrz"
+  ],
+  "accept_en": [
+   "look",
+   "listen",
+   "hey"
+  ],
+  "ex_pt": "Olha, que pôr do sol lindo!",
+  "ex_pl": "Patrz, jaki piękny zachód słońca!",
+  "ex_en": "Look, what a beautiful sunset!",
+  "ex_pron_pl": "O-lia, ki po(h) du soł LĨ-du!",
+  "audio": "audio/w/w0086.mp3",
+  "ex_audio": "audio/e/w0086.mp3",
+  "note": "Też na początku zdania jak „słuchaj…”. Skrót „ó”."
+ },
+ {
+  "id": "w0087",
+  "rank": 87,
+  "pt": "espera",
+  "pl": "czekaj",
+  "en": "wait",
+  "pron_pl": "esz-PE-ra",
+  "kind": "word",
+  "region": "geral",
+  "topic": "czasowniki",
+  "accept_pt": [
+   "espera",
+   "espere",
+   "peraí"
+  ],
+  "accept_pl": [
+   "czekaj",
+   "zaczekaj",
+   "poczekaj"
+  ],
+  "accept_en": [
+   "wait",
+   "hold on",
+   "hang on"
+  ],
+  "ex_pt": "Espera, já tô descendo.",
+  "ex_pl": "Czekaj, już schodzę.",
+  "ex_en": "Wait, I'm coming down now.",
+  "ex_pron_pl": "esz-PE-ra, ża to de-SẼ-du.",
+  "audio": "audio/w/w0087.mp3",
+  "ex_audio": "audio/e/w0087.mp3",
+  "note": "Od „esperar” (czekać, też mieć nadzieję)."
+ },
+ {
+  "id": "w0088",
+  "rank": 88,
+  "pt": "vem",
+  "pl": "chodź / przyjdź",
+  "en": "come",
+  "pron_pl": "vẽj",
+  "kind": "word",
+  "region": "geral",
+  "topic": "czasowniki",
+  "accept_pt": [
+   "vem",
+   "vem cá",
+   "venha"
+  ],
+  "accept_pl": [
+   "chodź",
+   "przyjdź",
+   "chodź tu"
+  ],
+  "accept_en": [
+   "come",
+   "come here",
+   "come on"
+  ],
+  "ex_pt": "Vem cá, quero te mostrar.",
+  "ex_pl": "Chodź tu, chcę ci pokazać.",
+  "ex_en": "Come here, I want to show you.",
+  "ex_pron_pl": "vẽj ka, KE-ru ti mosz-TRA(h).",
+  "audio": "audio/w/w0088.mp3",
+  "ex_audio": "audio/e/w0088.mp3",
+  "note": "Od „vir”."
+ },
+ {
+  "id": "w0089",
+  "rank": 89,
+  "pt": "faz",
+  "pl": "robi / zrób",
+  "en": "does / makes",
+  "pron_pl": "fajs",
+  "kind": "word",
+  "region": "geral",
+  "topic": "czasowniki",
+  "accept_pt": [
+   "faz",
+   "faça"
+  ],
+  "accept_pl": [
+   "robi",
+   "zrób",
+   "robisz"
+  ],
+  "accept_en": [
+   "does",
+   "makes",
+   "do",
+   "make"
+  ],
+  "ex_pt": "O que você faz no Brasil?",
+  "ex_pl": "Co robisz w Brazylii?",
+  "ex_en": "What do you do in Brazil?",
+  "ex_pron_pl": "u ki vo-SE fajs nu bra-ZIŁ?",
+  "audio": "audio/w/w0089.mp3",
+  "ex_audio": "audio/e/w0089.mp3",
+  "note": "Od „fazer”. „Faz calor” = jest gorąco; „faz tempo” = dawno."
+ },
+ {
+  "id": "w0090",
+  "rank": 90,
+  "pt": "potiguar",
+  "pl": "potiguar (mieszkaniec Rio Grande do Norte)",
+  "en": "potiguar (person from Rio Grande do Norte)",
+  "pron_pl": "po-ti-GUA(h)",
+  "kind": "word",
+  "region": "natal",
+  "topic": "Natal",
+  "accept_pt": [
+   "potiguar",
+   "potiguares"
+  ],
+  "accept_pl": [
+   "potiguar (mieszkaniec Rio Grande do Norte)",
+   "z Rio Grande do Norte",
+   "natalczyk"
+  ],
+  "accept_en": [
+   "potiguar (person from Rio Grande do Norte)",
+   "from Rio Grande do Norte"
+  ],
+  "ex_pt": "Ela é potiguar, de Natal.",
+  "ex_pl": "Ona jest z Rio Grande do Norte, z Natal.",
+  "ex_en": "She's potiguar, from Natal.",
+  "ex_pron_pl": "E-la e po-ti-GUA(h), di na-TAŁ.",
+  "audio": "audio/w/w0090.mp3",
+  "ex_audio": "audio/e/w0090.mp3",
+  "note": "Od ludu Potiguara („zjadacze krewetek” w języku tupi). Nazwa apki!"
+ },
+ {
+  "id": "w0091",
+  "rank": 91,
+  "pt": "fala",
+  "pl": "mówi / powiedz",
+  "en": "speaks / say",
+  "pron_pl": "FA-la",
+  "kind": "word",
+  "region": "geral",
+  "topic": "czasowniki",
+  "accept_pt": [
+   "fala",
+   "fale",
+   "fala aí"
+  ],
+  "accept_pl": [
+   "mówi",
+   "powiedz",
+   "mów"
+  ],
+  "accept_en": [
+   "speaks",
+   "say",
+   "talk",
+   "tell me"
+  ],
+  "ex_pt": "Fala mais alto, não tô ouvindo.",
+  "ex_pl": "Mów głośniej, nie słyszę.",
+  "ex_en": "Speak louder, I can't hear.",
+  "ex_pron_pl": "FA-la majs AŁ-tu, nãu to o-VĨ-du.",
+  "audio": "audio/w/w0091.mp3",
+  "ex_audio": "audio/e/w0091.mp3",
+  "note": "Od „falar”. „Fala!” = „Siema! / Mów!”."
+ },
+ {
+  "id": "w0092",
+  "rank": 92,
+  "pt": "dá",
+  "pl": "daje / da się",
+  "en": "gives / it's possible",
+  "pron_pl": "da",
+  "kind": "word",
+  "region": "geral",
+  "topic": "czasowniki",
+  "accept_pt": [
+   "dá",
+   "dá sim"
+  ],
+  "accept_pl": [
+   "daje",
+   "da się",
+   "da radę",
+   "można"
+  ],
+  "accept_en": [
+   "gives",
+   "it's possible",
+   "can",
+   "is possible"
+  ],
+  "ex_pt": "Dá pra ir a pé?",
+  "ex_pl": "Da się dojść pieszo?",
+  "ex_en": "Can you walk there?",
+  "ex_pron_pl": "da pra i(h) a pe?",
+  "audio": "audio/w/w0092.mp3",
+  "ex_audio": "audio/e/w0092.mp3",
+  "note": "Od „dar”. „Dá pra…?” = czy da się…? Bardzo częste."
+ },
+ {
+  "id": "w0093",
+  "rank": 93,
+  "pt": "deixa",
+  "pl": "zostaw / pozwól",
+  "en": "leave it / let",
+  "pron_pl": "DEJ-sza",
+  "kind": "word",
+  "region": "geral",
+  "topic": "czasowniki",
+  "accept_pt": [
+   "deixa",
+   "deixa pra lá",
+   "deixe"
+  ],
+  "accept_pl": [
+   "zostaw",
+   "pozwól",
+   "daj spokój",
+   "niech"
+  ],
+  "accept_en": [
+   "leave it",
+   "let",
+   "let it go",
+   "let me"
+  ],
+  "ex_pt": "Deixa, eu pago o café.",
+  "ex_pl": "Zostaw, ja płacę za kawę.",
+  "ex_en": "Leave it, I'll pay for the coffee.",
+  "ex_pron_pl": "DEJ-sza, ew PA-gu u ka-FE.",
+  "audio": "audio/w/w0093.mp3",
+  "ex_audio": "audio/e/w0093.mp3",
+  "note": "Od „deixar”. „Deixa pra lá” = nieważne, odpuść."
+ },
+ {
+  "id": "w0094",
+  "rank": 94,
+  "pt": "sabe?",
+  "pl": "wiesz?",
+  "en": "you know?",
+  "pron_pl": "SA-bi?",
+  "kind": "word",
+  "region": "geral",
+  "topic": "rozmowa",
+  "accept_pt": [
+   "sabe?",
+   "sabe",
+   "sabia"
+  ],
+  "accept_pl": [
+   "wiesz?",
+   "rozumiesz"
+  ],
+  "accept_en": [
+   "you know?",
+   "you know",
+   "know what"
+  ],
+  "ex_pt": "Ela é muito legal, sabe?",
+  "ex_pl": "Ona jest bardzo fajna, wiesz?",
+  "ex_en": "She's really nice, you know?",
+  "ex_pron_pl": "E-la e MŨJ-tu le-GAŁ, SA-bi?",
+  "audio": "audio/w/w0094.mp3",
+  "ex_audio": "audio/e/w0094.mp3",
+  "note": "Od „saber”. Wtrącenie na końcu zdania."
+ },
+ {
+  "id": "w0095",
+  "rank": 95,
+  "pt": "entendi",
+  "pl": "rozumiem / zrozumiałem",
+  "en": "I see / got it",
+  "pron_pl": "ẽ-tẽ-DI",
+  "kind": "word",
+  "region": "geral",
+  "topic": "rozmowa",
+  "accept_pt": [
+   "entendi",
+   "entendo",
+   "tendi"
+  ],
+  "accept_pl": [
+   "rozumiem",
+   "zrozumiałem",
+   "jasne",
+   "kumam"
+  ],
+  "accept_en": [
+   "I see",
+   "got it",
+   "understood",
+   "I get it"
+  ],
+  "ex_pt": "Ah, entendi! Agora faz sentido.",
+  "ex_pl": "Aha, rozumiem! Teraz ma sens.",
+  "ex_en": "Oh, I get it! Now it makes sense.",
+  "ex_pron_pl": "a, ẽ-tẽ-DI! a-GO-ra fajs sẽ-TI-du.",
+  "audio": "audio/w/w0095.mp3",
+  "ex_audio": "audio/e/w0095.mp3",
+  "note": "Od „entender”. Bez zmiękczenia: „DI”, nie „dżi”."
+ },
+ {
+  "id": "w0096",
+  "rank": 96,
+  "pt": "não entendi",
+  "pl": "nie rozumiem / nie zrozumiałem",
+  "en": "I didn't understand",
+  "pron_pl": "nãu ẽ-tẽ-DI",
+  "kind": "phrase",
+  "region": "geral",
+  "topic": "rozmowa",
+  "accept_pt": [
+   "não entendi",
+   "não entendo",
+   "num entendi"
+  ],
+  "accept_pl": [
+   "nie rozumiem",
+   "nie zrozumiałem",
+   "nie kumam"
+  ],
+  "accept_en": [
+   "I didn't understand",
+   "I don't understand",
+   "sorry what"
+  ],
+  "ex_pt": "Desculpa, não entendi. Pode repetir?",
+  "ex_pl": "Przepraszam, nie zrozumiałem. Możesz powtórzyć?",
+  "ex_en": "Sorry, I didn't get it. Can you repeat?",
+  "ex_pron_pl": "des-KUŁ-pa, nãu ẽ-tẽ-DI. PO-di he-pe-TI(h)?",
+  "audio": "audio/w/w0096.mp3",
+  "ex_audio": "audio/e/w0096.mp3"
+ },
+ {
+  "id": "w0097",
+  "rank": 97,
+  "pt": "pode repetir?",
+  "pl": "możesz powtórzyć?",
+  "en": "can you repeat?",
+  "pron_pl": "PO-di he-pe-TI(h)?",
+  "kind": "phrase",
+  "region": "geral",
+  "topic": "rozmowa",
+  "accept_pt": [
+   "pode repetir?",
+   "repete",
+   "repete por favor"
+  ],
+  "accept_pl": [
+   "możesz powtórzyć?",
+   "powtórz",
+   "proszę powtórzyć"
+  ],
+  "accept_en": [
+   "can you repeat?",
+   "could you repeat",
+   "say again"
+  ],
+  "ex_pt": "Pode repetir mais devagar?",
+  "ex_pl": "Możesz powtórzyć wolniej?",
+  "ex_en": "Can you repeat it more slowly?",
+  "ex_pron_pl": "PO-di he-pe-TI(h) majs de-va-GA(h)?",
+  "audio": "audio/w/w0097.mp3",
+  "ex_audio": "audio/e/w0097.mp3"
+ },
+ {
+  "id": "w0098",
+  "rank": 98,
+  "pt": "fala devagar, por favor",
+  "pl": "mów wolniej, proszę",
+  "en": "speak slowly, please",
+  "pron_pl": "FA-la de-va-GA(h), poh fa-VO(h)",
+  "kind": "phrase",
+  "region": "geral",
+  "topic": "rozmowa",
+  "accept_pt": [
+   "fala devagar, por favor",
+   "fala devagar",
+   "mais devagar"
+  ],
+  "accept_pl": [
+   "mów wolniej, proszę",
+   "wolniej proszę",
+   "mów wolno"
+  ],
+  "accept_en": [
+   "speak slowly, please",
+   "slower please",
+   "speak slower"
+  ],
+  "ex_pt": "Fala devagar, por favor, tô aprendendo.",
+  "ex_pl": "Mów wolniej, proszę, uczę się.",
+  "ex_en": "Speak slowly, please, I'm learning.",
+  "ex_pron_pl": "FA-la de-va-GA(h), poh fa-VO(h), to a-prẽ-DẼ-du.",
+  "audio": "audio/w/w0098.mp3",
+  "ex_audio": "audio/e/w0098.mp3",
+  "note": "Najważniejsze zdanie ratunkowe na start."
+ },
+ {
+  "id": "w0099",
+  "rank": 99,
+  "pt": "como é que é?",
+  "pl": "że co? / jak to?",
+  "en": "come again?",
+  "pron_pl": "KO-mu E ki E?",
+  "kind": "phrase",
+  "region": "geral",
+  "topic": "rozmowa",
+  "accept_pt": [
+   "como é que é?",
+   "como é",
+   "é o quê"
+  ],
+  "accept_pl": [
+   "że co?",
+   "jak to?",
+   "słucham",
+   "co proszę"
+  ],
+  "accept_en": [
+   "come again?",
+   "sorry, what",
+   "what was that"
+  ],
+  "ex_pt": "Como é que é? Tu vai casar?",
+  "ex_pl": "Że co? Bierzesz ślub?",
+  "ex_en": "Come again? You're getting married?",
+  "ex_pron_pl": "KO-mu E ki E? tu vaj ka-ZA(h)?",
+  "audio": "audio/w/w0099.mp3",
+  "ex_audio": "audio/e/w0099.mp3",
+  "note": "Zdziwienie albo prośba o powtórzenie."
+ },
+ {
+  "id": "w0100",
+  "rank": 100,
+  "pt": "Natal",
+  "pl": "Natal (stolica Rio Grande do Norte)",
+  "en": "Natal (capital of Rio Grande do Norte)",
+  "pron_pl": "na-TAŁ",
+  "kind": "word",
+  "region": "natal",
+  "topic": "Natal",
+  "accept_pt": [
+   "Natal",
+   "natal"
+  ],
+  "accept_pl": [
+   "Natal (stolica Rio Grande do Norte)",
+   "Natal"
+  ],
+  "accept_en": [
+   "Natal (capital of Rio Grande do Norte)",
+   "Natal"
+  ],
+  "ex_pt": "Natal é a cidade do sol.",
+  "ex_pl": "Natal to miasto słońca.",
+  "ex_en": "Natal is the city of the sun.",
+  "ex_pron_pl": "na-TAŁ e a si-DA-di du soł.",
+  "audio": "audio/w/w0100.mp3",
+  "ex_audio": "audio/e/w0100.mp3",
+  "note": "Słowo „natal” znaczy też „Boże Narodzenie” — miasto założono 25 grudnia 1599."
+ }
+]

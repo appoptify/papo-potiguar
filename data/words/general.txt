@@ -1,0 +1,698 @@
+# Hasła ogólne (codzienny brazylijski), kolejność ≈ frekwencja w mowie. Jedna pozycja na linię.
+oi
+sim
+não
+tudo bem?
+obrigado
+é
+eu
+você
+tá
+isso
+que
+e
+de
+o / a
+um / uma
+com
+pra
+aqui
+bom
+muito
+tudo
+mais
+agora
+também
+já
+só
+bem
+então
+mas
+porque
+cadê?
+onde?
+como?
+quem?
+o quê?
+quando?
+quanto custa?
+qual?
+por quê?
+ele / ela
+a gente
+eles / elas
+meu / minha
+seu / sua
+tchau
+bom dia
+boa tarde
+boa noite
+por favor
+desculpa
+com licença
+de nada
+tudo bom
+beleza
+legal
+claro
+certo
+tá bom
+não sei
+sei
+quero
+vou
+vai
+tenho
+tem
+posso?
+pode
+preciso
+gosto
+acho
+tô
+sou
+estou
+foi
+fui
+vamos
+bora
+olha
+espera
+vem
+faz
+fala
+dá
+deixa
+sabe?
+entendi
+não entendi
+pode repetir?
+fala devagar, por favor
+como é que é?
+hoje
+amanhã
+ontem
+dia
+noite
+tarde
+hora
+semana
+ano
+mês
+casa
+água
+café
+cerveja
+comida
+amigo / amiga
+gente
+pessoa
+homem
+mulher
+menino / menina
+nome
+como você se chama?
+meu nome é
+prazer
+de onde você é?
+sou da Polônia
+polonês / polonesa
+Brasil
+brasileiro / brasileira
+aí
+lá
+ali
+perto
+longe
+grande
+pequeno
+novo
+velho
+bonito / bonita
+feio
+quente
+frio
+caro
+barato
+fácil
+difícil
+melhor
+pior
+tão
+nada
+nunca
+sempre
+às vezes
+ainda
+depois
+antes
+logo
+cedo
+tarde demais
+rápido
+devagar
+um pouco
+demais
+de novo
+junto
+sozinho
+outro / outra
+mesmo
+cada
+todo mundo
+alguém
+ninguém
+alguma coisa
+coisa
+lugar
+vez
+tempo
+dinheiro
+trabalho
+problema
+sem problema
+verdade
+é verdade?
+sério?
+nossa!
+caramba!
+que legal!
+que pena
+que bom
+graças a Deus
+se Deus quiser
+com certeza
+pode ser
+talvez
+acho que sim
+acho que não
+de jeito nenhum
+tanto faz
+tô com fome
+tô com sede
+tô cansado
+tô com calor
+tô com frio
+tô bem
+e você?
+tudo certo
+mais ou menos
+um, dois, três
+quatro
+cinco
+seis
+sete
+oito
+nove
+dez
+vinte
+cem
+mil
+primeiro
+último
+metade
+filho / filha
+pai
+mãe
+irmão / irmã
+família
+namorado / namorada
+marido
+esposa
+avô / avó
+tio / tia
+primo / prima
+criança
+bebê
+cachorro
+gato
+rua
+cidade
+centro
+bairro
+loja
+mercado
+farmácia
+banco
+hospital
+hotel
+pousada
+restaurante
+bar
+praia
+mar
+festa
+música
+dança
+dançar
+cantar
+comer
+beber
+dormir
+acordar
+trabalhar
+estudar
+morar
+moro em
+viajar
+passear
+conhecer
+encontrar
+procurar
+achar
+ver
+ouvir
+escutar
+dizer
+perguntar
+responder
+entender
+lembrar
+esquecer
+pensar
+amar
+voltar
+chegar
+sair
+entrar
+ficar
+levar
+trazer
+pegar
+comprar
+vender
+pagar
+custar
+abrir
+fechar
+começar
+terminar
+ajudar
+me ajuda?
+usar
+jogar
+ler
+escrever
+ligar
+mandar mensagem
+tomar
+tomar banho
+andar
+correr
+nadar
+sentar
+levantar
+descansar
+mudar
+perder
+ganhar
+tentar
+conseguir
+colocar
+mostrar
+chamar
+casar
+nascer
+morrer
+viver
+sentir
+cuidar
+quanto é?
+a conta, por favor
+cardápio
+mesa
+garçom
+pedir
+prato
+copo
+garrafa
+gelado
+pão
+arroz
+feijão
+carne
+frango
+peixe
+ovo
+queijo
+leite
+suco
+fruta
+banana
+manga
+abacaxi
+coco
+açúcar
+sal
+pimenta
+sorvete
+doce
+salgado
+gostoso
+delicioso
+café da manhã
+almoço
+jantar
+lanche
+fome
+sede
+banheiro
+onde fica o banheiro?
+quarto
+cama
+porta
+janela
+chave
+celular
+carregador
+internet
+wi-fi
+senha
+foto
+tirar foto
+vídeo
+mensagem
+WhatsApp
+me manda no zap
+número
+telefone
+endereço
+carro
+ônibus
+avião
+aeroporto
+estrada
+ponte
+esquerda
+direita
+reto
+em frente
+do lado
+atrás
+em cima
+embaixo
+dentro
+fora
+perto daqui
+é longe?
+quanto tempo?
+que horas são?
+são duas horas
+meio-dia
+meia-noite
+de manhã
+à tarde
+à noite
+fim de semana
+segunda-feira
+sexta-feira
+sábado
+domingo
+feriado
+férias
+aniversário
+parabéns!
+feliz
+triste
+cansado
+doente
+bêbado
+preocupado
+nervoso
+calmo
+animado
+apaixonado
+com saudade
+saudade
+sinto sua falta
+te amo
+gosto de você
+lindo / linda
+fofo
+engraçado
+chato
+simpático
+legal demais
+inteligente
+louco
+doido
+forte
+fraco
+alto
+baixo
+gordo
+magro
+jovem
+cabelo
+olho
+boca
+mão
+pé
+cabeça
+corpo
+coração
+dor
+dor de cabeça
+remédio
+médico
+tá doendo
+socorro!
+cuidado!
+calma!
+para!
+vai devagar
+peraí
+pera aí, já volto
+já volto
+volto logo
+tô chegando
+tô indo
+tô aqui
+cheguei
+até logo
+até mais
+até amanhã
+falou!
+valeu!
+fica com Deus
+se cuida
+boa viagem
+bem-vindo
+saúde!
+bom apetite
+o que você faz?
+trabalho com
+você fala inglês?
+falo um pouco de português
+tô aprendendo português
+como se diz…?
+o que significa…?
+escreve pra mim?
+fala de novo
+não tem
+tem sim
+acabou
+de verdade
+tô brincando
+é sério
+fala sério!
+imagina!
+pois é
+né?
+ué
+tipo
+aliás
+enfim
+na verdade
+por exemplo
+qualquer coisa
+tanto
+mesmo assim
+pelo menos
+de repente
+tá ligado?
+sacou?
+deu certo
+deu ruim
+dá pra…?
+não dá
+não precisa
+precisa não
+tranquilo
+de boa
+relaxa
+fica à vontade
+pode deixar
+combinado
+fechado!
+vamos marcar
+que horas?
+onde a gente se encontra?
+te pego às oito
+me espera
+tô atrasado
+desculpa o atraso
+cedo demais
+ao vivo
+show
+ingresso
+fila
+tá cheio
+tá vazio
+barulho
+silêncio
+roupa
+camisa
+camiseta
+bermuda
+calça
+sapato
+óculos de sol
+chapéu
+bolsa
+mochila
+tamanho
+cor
+branco
+preto
+azul
+verde
+amarelo
+vermelho
+escuro
+caro demais
+tem desconto?
+aceita cartão?
+pix
+troco
+dinheiro vivo
+recibo
+nota
+preço
+grátis
+promoção
+pagar a conta
+dividir a conta
+eu pago
+é por minha conta
+gorjeta
+reserva
+mesa pra dois
+sem gelo
+com gelo
+mais uma
+a saideira
+o mesmo
+bem passado
+mal passado
+pra viagem
+aqui mesmo
+tá bom assim
+só isso
+mais alguma coisa?
+é só isso, obrigado
+quente demais
+o tempo
+chuva
+sol
+vento
+nuvem
+céu
+estrela
+lua
+calor
+tá quente hoje
+vai chover
+tempo bom
+natureza
+árvore
+flor
+rio
+lagoa
+ilha
+montanha
+pedra
+areia
+onda
+peixinho
+barco
+pescar
+mergulhar
+surfar
+pegar onda
+biquíni
+sunga
+toalha
+guarda-sol
+chinelo
+protetor solar
+bronzeado
+queimado de sol
+quinze
+trinta
+cinquenta
+minuto
+segundo
+e aí?
+e aí, beleza?
+tudo joia?
+cara
+mano
+galera
+parceiro
+tô de folga
+tô ocupado
+tô livre
+bora tomar uma?
+que horas abre?
+tá aberto?
+tá fechado
+me vê uma
+me dá
+quero ir pra
+como chego em…?
+pode me levar?
+pode parar aqui
+aqui tá bom
+vamos juntos
+não acredito!
+que saudade!
+que delícia!
+que calor!
+que lindo!
+que isso!
+a gente se vê
+boa sorte
+foi mal
+sem querer
+tô perdido
+tô com pressa
+não tenho tempo
+tenho que ir
+tô com sono
+vou dormir
+sonho
+apartamento
+vizinho
+chefe
+colega
+empresa
+escritório
+reunião
+folga
+salário
+emprego
+polícia
+documento
+passaporte
+mala
+carteira
+cartão
+padaria
+feira
+shopping
+academia
+igreja
+escola
+parque
+ventilador

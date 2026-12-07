@@ -1,0 +1,304 @@
+# Hasła regionalne (Nordeste = n, Natal/RN = t), kolejność ≈ przydatność. Format: hasło|n|t
+oxe|n
+eita|n
+massa|n
+tá massa|n
+vixe|n
+oxente|n
+visse?|n
+arretado|n
+potiguar|t
+Natal|t
+nordestino / nordestina|n
+Ponta Negra|t
+tapioca|n
+camarão|t
+forró|n
+painho|n
+mainha|n
+macaxeira|n
+cuscuz|n
+oxe, tudo bom?|n
+bora pra praia?|t
+água de coco|n
+vixe Maria!|n
+eita, danado!|n
+cabra|n
+bichinho / bichinha|n
+abestado|n
+aperreado|n
+avexado|n
+se avexe não|n
+brocado|n
+tô brocado|n
+pantim|n
+mangar|n
+tá mangando de mim?|n
+pirangueiro|n
+botar boneco|n
+cabra da peste|n
+macho|n
+ô, macho!|n
+mulher!|n
+rapaz!|n
+menino!|n
+apois|n
+pense!|n
+pense num calor!|n
+bom que só|n
+da gota|n
+porreta|n
+danado de bom|n
+arrodeio|n
+arengar|n
+fuxico|n
+fuleiro|n
+gaiato|n
+galego / galega|n
+liso|n
+tô liso|n
+zuada|n
+munganga|n
+xodó|n
+chamego|n
+leseira|n
+lesado|n
+botar|n
+estribado|n
+cabreiro|n
+encabulado|n
+agoniado|n
+aperreio|n
+dindin|n
+bodega|n
+sinal|n
+parada|n
+topique|t
+mototáxi|n
+jerimum|n
+carne de sol|n
+manteiga da terra|n
+queijo coalho|n
+queijo de manteiga|n
+ginga com tapioca|t
+caju|n
+cajuína|n
+castanha de caju|t
+suco de caju|n
+acerola|n
+cajá|n
+graviola|n
+mangaba|n
+seriguela|n
+pitomba|n
+umbu|n
+baião de dois|n
+feijão verde|n
+paçoca de carne de sol|n
+farofa|n
+rapadura|n
+mungunzá|n
+canjica|n
+pamonha|n
+buchada|n
+sarapatel|n
+galinha caipira|n
+caldinho|n
+peixe frito|t
+lagosta|t
+caranguejo|n
+ostra|t
+espetinho|n
+picolé|n
+sorvete de tapioca|t
+pé de moleque|n
+bolo de rolo|n
+beiju|n
+mel de engenho|n
+moqueca|n
+cachaça|n
+gelada|n
+uma gelada, por favor|n
+barraca de praia|t
+barraqueiro|t
+Morro do Careca|t
+dunas|t
+Genipabu|t
+buggy|t
+bugueiro|t
+com emoção ou sem emoção?|t
+com emoção!|t
+esquibunda|t
+aerobunda|t
+dromedário|t
+jangada|t
+jangadeiro|t
+piscinas naturais|t
+parrachos|t
+Maracajaú|t
+Pipa|t
+golfinho|t
+tartaruga|t
+maré|n
+maré alta|n
+maré baixa|n
+coqueiro|n
+pôr do sol|t
+Via Costeira|t
+Praia do Meio|t
+Praia dos Artistas|t
+Forte dos Reis Magos|t
+Redinha|t
+ponte Newton Navarro|t
+rio Potengi|t
+Cajueiro de Pirangi|t
+Lagoa de Pitangui|t
+Areia Preta|t
+São Miguel do Gostoso|t
+kitesurf|t
+Rio Grande do Norte|t
+RN|t
+natalense|t
+Mossoró|t
+sertão|n
+sertanejo|n
+agreste|n
+litoral|n
+Seridó|t
+Nordeste|n
+Arena das Dunas|t
+ABC e América|t
+Carnatal|t
+São João|n
+quadrilha|n
+fogueira|n
+milho|n
+forró pé de serra|n
+xote|n
+xaxado|n
+baião|n
+sanfona|n
+zabumba|n
+triângulo|n
+Luiz Gonzaga|n
+vaquejada|n
+vaqueiro|n
+gibão|n
+chapéu de couro|n
+cordel|n
+repentista|n
+bumba meu boi|n
+rede|n
+armar a rede|n
+renda de bilro|t
+artesanato|n
+inverno|n
+verão|n
+mormaço|n
+quentura|n
+tá um sol de rachar|n
+o vento tá bom hoje|t
+tu|n
+tu vai?|n
+nera?|n
+num|n
+num sei não|n
+sei não|n
+é não|n
+é mesmo, é?|n
+pois é, visse|n
+oxe, e eu sei?|n
+deixe de pantim|n
+deixe de onda|n
+pare de mangar|n
+se lascou|n
+tô aperreado|n
+tô avexado|n
+tô morrendo de calor|n
+tá doido, é?|n
+tá com a gota|n
+meu rei|n
+minha filha|n
+meu filho|n
+véi|n
+boy|n
+boyzinho|n
+a galera do rolê|t
+rolê|n
+bora pro rolê?|n
+barzinho|n
+bora tomar uma gelada?|n
+forrozeiro|n
+bora dançar um forró?|n
+dançar coladinho|n
+arrasta-pé|n
+festa junina|n
+Feliz São João!|n
+cidade do sol|t
+noiva do sol|t
+Natal é massa!|t
+eu amo Natal|t
+moro em Natal|t
+vou pra Pipa|t
+passeio de buggy|t
+passeio de barco|t
+passeio de jangada|t
+quanto é o passeio?|t
+leva a gente pras dunas?|t
+pegar um bronze|n
+bater um papo|n
+papo|n
+resenha|n
+fazer uma resenha|n
+mangue|n
+caranguejada|n
+peixada|t
+frutos do mar|t
+camarão alho e óleo|t
+bobó de camarão|n
+camarão na moranga|t
+tapioqueira|t
+tapioca de queijo coalho|t
+cuscuz com ovo|n
+café com cuscuz|n
+bolo de macaxeira|n
+cocada|n
+chiclete de banana|n
+mercado de artesanato|t
+Centro de Turismo|t
+Alecrim|t
+feira do Alecrim|t
+Cidade Alta|t
+Ribeira|t
+Petrópolis|t
+Lagoa Nova|t
+Capim Macio|t
+Parnamirim|t
+São Gonçalo do Amarante|t
+aeroporto de Natal|t
+BR-101|t
+rodoviária|n
+alternativo|n
+cobrador|n
+pegar o ônibus|n
+descer na próxima|n
+motorista|n
+corrida|n
+chama um Uber|n
+o Uber tá chegando|n
+fica perto da praia?|t
+na beira-mar|t
+calçadão|t
+quiosque|t
+salva-vidas|n
+bandeira vermelha|n
+água-viva|n
+tubarão|t
+mar tá agitado|n
+mar tá calmo|n
+lua cheia|n
+noite de lua|n
+sereia|t
+pescador|n
+rede de pesca|n
+vela|n
