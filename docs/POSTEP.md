@@ -38,3 +38,14 @@ Kroki: [x] fonty [x] main.css [x] home.ts [x] ikony SVG zamiast emoji [x] ciemny
 ## FAZA 5 — nagrania ElevenLabs (GOTOWE)
 Model `eleven_v3`, `language_code=pt`, głos Eduardo (jeden głos także dla osoby B w dialogach). Polecenie: `ELEVENLABS_MODEL_ID=eleven_v3 ELEVENLABS_LANGUAGE_CODE=pt NODE_USE_ENV_PROXY=1 node scripts/generate-audio.mjs …`.
 [x] słówka 1000 (audio/w) [x] zdania 1000 (audio/e) [x] lekcje 324 (audio/l) [x] dryle 240 (audio/d) [x] przycięta cisza we wszystkich 4 katalogach. Rejestr: 55 248 / 65 000 znaków. Do zrobienia: odsłuch Radka na iPhonie.
+
+## FAZA 5b — reszta kredytów (W TOKU: kod i treść gotowe, nagranie czeka na nową sesję)
+Wybór Radka: zwroty apki + 40 lekcji (l41–l80) + wolne słówka + wolne zdania; budżet 120 000 znaków (DECYZJE 51). Wszystko zacommitowane na gałęzi `claude/epic-johnson-1oayzl` (main ma tylko Fazę 5).
+[x] kod: phrases.json + build-phrases, sayPt po tekście, sayPtSlow, przycisk „wolniej”, Tryb Auto, offline, test zwrotów
+[x] skrypt nagrań: phrases/slow/slowex (v2, tempo 0,8); próbka 10 wolnych słówek OK
+[x] 40 lekcji w lessons.json, walidacja OK, 40 testów OK
+[ ] NAGRANIE (strażnik pętli doszedł do limitu w poprzedniej sesji). W nowej sesji: scalić gałąź `claude/epic-johnson-1oayzl`, dry-run, potem jedno uruchomienie:
+    `ELEVENLABS_BUDGET_CHARS=120000 ELEVENLABS_MODEL_ID=eleven_v3 ELEVENLABS_LANGUAGE_CODE=pt NODE_USE_ENV_PROXY=1 node scripts/generate-audio.mjs --all --confirm`
+    (56 143 znaków, ok. 2622 pliki, ok. 40 min; skrypt czytać narzędziem Read; nazwy skryptu nie wpisywać w innych poleceniach Bash — strażnik liczy każde)
+[ ] `node scripts/trim-silence.mjs public/audio/l public/audio/d public/audio/p public/audio/ws public/audio/es`
+[ ] validate, test, build, wyniki w DECYZJE 51, commit z budget/elevenlabs-ledger.json, jeden push na main, checklista iPhone
