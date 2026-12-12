@@ -1,12 +1,16 @@
 /** Pobranie wszystkich nagrań do pamięci offline (cache service workera). */
-import { loadWords, loadLessons } from './data';
+import { loadWords, loadLessons, loadPhrases } from './data';
 import { assetUrl } from './audio';
 
 const AUDIO_CACHE = 'papo-audio-v1';
 
 export async function allAudioPaths(): Promise<string[]> {
-  const [w, l] = await Promise.all([loadWords(), loadLessons()]);
-  return [...w.flatMap((x) => [x.audio, x.ex_audio]), ...l.flatMap((x) => [...x.lines.map((y) => y.audio), ...x.drill.map((y) => y.audio)])];
+  const [w, l, p] = await Promise.all([loadWords(), loadLessons(), loadPhrases()]);
+  return [
+    ...w.flatMap((x) => [x.audio, x.ex_audio, x.slow_audio, x.ex_slow_audio].filter((a): a is string => !!a)),
+    ...l.flatMap((x) => [...x.lines.map((y) => y.audio), ...x.drill.map((y) => y.audio)]),
+    ...p.map((x) => x.audio),
+  ];
 }
 
 /** Pobiera brakujące pliki (max 4 naraz, każdy plik max 2 próby). */

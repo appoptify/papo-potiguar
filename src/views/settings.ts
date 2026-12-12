@@ -45,7 +45,7 @@ const settings: View = async (root) => {
   recordingsReady().then((ok) => {
     voiceInfo.textContent = ok ? 'Lektor PT: nagrania (ElevenLabs).' : 'Lektor PT: tymczasowy — głos systemowy iPhone’a (pt-BR). Nagrania z głosem z Nordeste dojdą później.';
     if (!ok) { offlineBox.append(h('p', { class: 'hint' }, 'Apka i słówka działają offline po pierwszym otwarciu. Lektor tymczasowy (głos systemowy) też działa bez internetu; rozpoznawanie mowy na iPhonie potrzebuje internetu.')); return; }
-    const status = h('p', { class: 'hint' }, 'Nagrania zapisują się same przy pierwszym odtworzeniu.');
+    const status = h('p', { class: 'hint' }, 'Nagrania zapisują się same przy pierwszym odtworzeniu. Wszystkie naraz to ok. 50 MB — najlepiej przez Wi‑Fi.');
     const btn = h('button', { class: 'btn', onclick: async () => {
       btn.setAttribute('disabled', '');
       const r = await downloadAll((d, t, f) => { status.textContent = `Pobrano ${d} / ${t}${f ? ` (błędy: ${f})` : ''}`; });

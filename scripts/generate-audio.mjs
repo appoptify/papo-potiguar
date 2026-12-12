@@ -8,7 +8,7 @@
 //    node scripts/generate-audio.mjs --dry-run       # policz znaki i koszt
 //    node scripts/generate-audio.mjs --sample 10     # 10 próbek do odsłuchu
 //    node scripts/generate-audio.mjs --all --confirm # całość (tylko po zgodzie Radka)
-//    opcjonalnie: --only words|examples|lessons|drills
+//    opcjonalnie: --only words|examples|lessons|drills|phrases|slow|slowex
 //
 //  Bezpieczniki (NIE USUWAĆ, NIE OBCHODZIĆ — decyzja Radka):
 //   1. Budżet znaków ELEVENLABS_BUDGET_CHARS (domyślnie 100 000) liczony
@@ -71,6 +71,12 @@ const KEY = ENV.ELEVENLABS_API_KEY || '';
 const VOICE = ENV.ELEVENLABS_VOICE_ID || '';
 const MODEL = ENV.ELEVENLABS_MODEL_ID || '';
 const LANG = ENV.ELEVENLABS_LANGUAGE_CODE || '';
+// Wolne słówka (audio/ws) w tempie 0,8. eleven_v3 nie obsługuje tempa (speed),
+// więc te nagrania idą modelem v2 tym samym głosem (zgoda Radka, DECYZJE 51).
+const SLOW_SPEED = 0.8;
+const SLOW_MODEL = ENV.ELEVENLABS_SLOW_MODEL_ID || 'eleven_multilingual_v2';
+// Jak spoken() w apce: bez nawiasów, „a / b” → „a, b”, bez wielokropków.
+const spokenText = (t) => String(t).replace(/\s*\([^)]*\)/g, '').replace(/\s+\/\s+/g, ', ').replace(/[…_]+/g, ' ').replace(/\s+/g, ' ').trim();
 const BUDGET = parseInt(ENV.ELEVENLABS_BUDGET_CHARS || '100000', 10);
 // Chmura (Claude Code w przeglądarce): klucz dokleja proxy jako „network secret”,
 // więc w sesji go nie ma i nie wysyłamy nagłówka sami.
@@ -109,11 +115,11 @@ process.on('exit', cleanup);
 // ---------- lista zadań ----------
 function buildJobs() {
   const jobs = [];
-  const add = (kind, text, rel, region) => {
+  const add = (kind, text, rel, region, opts = {}) => {
     if (!text || !rel) return;
     if (ONLY && ONLY !== kind) return;
     const out = path.join(PUBLIC, rel.replace(/^\/+/, ''));
-    jobs.push({ kind, text: String(text).trim(), out, rel, region });
+    jobs.push({ kind, text: String(text).trim(), out, rel, region, ...opts });
   };
   const words = readJson(path.join(PUBLIC, 'data', 'words.json'), []);
   for (const w of words) {
@@ -125,6 +131,12 @@ function buildJobs() {
     for (const line of l.lines || []) add('lessons', line.pt, line.audio, 'lesson');
     for (const d of l.drill || []) add('drills', d.pt, d.audio, 'drill');
   }
+  const phrases = readJson(path.join(PUBLIC, 'data', 'phrases.json'), []);
+  for (const p of phrases) add('phrases', p.pt, p.audio, 'phrase');
+  // Wolne wersje na końcu kolejki (najmniej pilne, gdyby zadziałał limit czasu).
+  const slow = { model: SLOW_MODEL, speed: SLOW_SPEED };
+  for (const w of words) add('slow', spokenText(w.pt), w.slow_audio || `audio/ws/${w.id}.mp3`, w.region, slow);
+  for (const w of words) add('slowex', spokenText(w.ex_pt || ''), w.ex_slow_audio || `audio/es/${w.id}.mp3`, w.region, slow);
   // bez duplikatów ścieżek
   const seen = new Set();
   return jobs.filter((j) => (seen.has(j.out) ? false : seen.add(j.out)));
@@ -151,10 +163,11 @@ async function apiGet(p) {
   const r = await fetch(API + p, { headers: authHeaders() });
   return { status: r.status, body: r.ok ? await r.json() : null };
 }
-async function tts(text) {
+async function tts(j) {
   const url = `${API}/v1/text-to-speech/${encodeURIComponent(VOICE)}?output_format=mp3_44100_64`;
-  const body = { text, model_id: MODEL, voice_settings: { stability: 0.5, similarity_boost: 0.75 } };
-  if (LANG) body.language_code = LANG;
+  const model = j.model || MODEL;
+  const body = { text: j.text, model_id: model, voice_settings: { stability: 0.5, similarity_boost: 0.75, ...(j.speed ? { speed: j.speed } : {}) } };
+  if (LANG && model === MODEL) body.language_code = LANG; // v2 (wolne słówka) bez language_code
   const r = await fetch(url, {
     method: 'POST',
     headers: { ...authHeaders(), 'Content-Type': 'application/json', Accept: 'audio/mpeg' },
@@ -189,6 +202,7 @@ async function tts(text) {
   const byKind = {};
   for (const j of pending) byKind[j.kind] = (byKind[j.kind] || 0) + j.text.length;
   for (const [k, v] of Object.entries(byKind)) console.log(`    - ${k.padEnd(9)} ${fmt(v)} znaków`);
+  if (byKind.slow || byKind.slowex) console.log(`  Wolne słówka:         model ${SLOW_MODEL}, tempo ${SLOW_SPEED}`);
 
   if (ledger.used_chars + allNeed > BUDGET) {
     console.log(`\n  ! Całość (${fmt(ledger.used_chars + allNeed)}) przekracza budżet ${fmt(BUDGET)}. Pełne generowanie zostanie zablokowane.`);
@@ -234,7 +248,7 @@ async function tts(text) {
         attempt++;
         if (++requests > maxRequests) { stopReason = 'przekroczony limit zapytań (możliwa pętla)'; break; }
         try {
-          const audio = await tts(j.text);
+          const audio = await tts(j);
           fs.mkdirSync(path.dirname(j.out), { recursive: true });
           fs.writeFileSync(j.out, audio);
           ledger.used_chars += j.text.length; ledger.requests++;

@@ -8,6 +8,7 @@ const P: Record<string, string> = {
   eye: '<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
   back: '<path d="M15 5l-7 7 7 7"/>',
   arrow: '<path d="M5 12h14M13 6l6 6-6 6"/>',
+  slow: '<path d="M2 19h17a3 3 0 0 0 3-3v-2"/><circle cx="10" cy="13" r="6"/><path d="M10 13a2.5 2.5 0 1 1 2.5-2.5"/><path d="M19 14l-1-5M22 14l1-5"/>',
   car: '<path d="M3 13l2-6h14l2 6v4H3z"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/>',
 };
 export function icon(name: keyof typeof P | string): HTMLSpanElement {

@@ -4,9 +4,11 @@ export interface Word {
   kind: 'word' | 'phrase'; region: 'geral' | 'nordeste' | 'natal'; topic: string;
   accept_pt: string[]; accept_pl: string[]; accept_en: string[];
   ex_pt: string; ex_pl: string; ex_en: string; ex_pron_pl: string;
-  note?: string; audio: string; ex_audio: string;
+  note?: string; audio: string; ex_audio: string; slow_audio?: string; ex_slow_audio?: string;
 }
 
+/** Stały zwrot apki (Tryb Auto, powitania, wyzwania mówienia) z nagraniem. */
+export interface Phrase { id: string; pt: string; pl?: string; audio: string }
 export interface LessonLine { speaker: string; pt: string; pl: string; en?: string; pron_pl: string; audio: string }
 export interface DrillItem { pl: string; en?: string; pt: string; accept_pt?: string[]; audio: string }
 export interface Lesson {

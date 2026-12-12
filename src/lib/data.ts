@@ -1,9 +1,10 @@
-import type { Lesson, Word } from './types';
+import type { Lesson, Phrase, Word } from './types';
 
 const BASE = import.meta.env.BASE_URL;
 let wordsP: Promise<Word[]> | null = null;
 let lessonsP: Promise<Lesson[]> | null = null;
 let byId: Map<string, Word> | null = null;
+let phrasesP: Promise<Phrase[]> | null = null;
 
 export function loadWords(): Promise<Word[]> {
   if (!wordsP) {
@@ -24,4 +25,12 @@ export function loadLessons(): Promise<Lesson[]> {
     lessonsP = fetch(BASE + 'data/lessons.json').then((r) => (r.ok ? r.json() : [])).catch(() => { lessonsP = null; return []; });
   }
   return lessonsP;
+}
+
+/** Zwroty apki z nagraniami (public/data/phrases.json); brak pliku = pusta lista. */
+export function loadPhrases(): Promise<Phrase[]> {
+  if (!phrasesP) {
+    phrasesP = fetch(BASE + 'data/phrases.json').then((r) => (r.ok ? r.json() : [])).catch(() => { phrasesP = null; return []; });
+  }
+  return phrasesP;
 }

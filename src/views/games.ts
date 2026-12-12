@@ -5,7 +5,7 @@ import type { View } from '../router';
 import { topbar } from './ui';
 import * as store from '../lib/store';
 import { loadWords } from '../lib/data';
-import { sayPt } from '../lib/voice';
+import { sayPt, sayPtSlow } from '../lib/voice';
 import { stopSpeaking, unlockSpeech } from '../lib/tts';
 import { playSound, unlockAudio } from '../lib/audio';
 import { gamePool, makeMatch, makeQuiz, makeScramble, scrambleCorrect, makeCloze, makeTrueFalse, dictationScore, DICTATION_THRESHOLD, shuffle } from '../lib/games';
@@ -80,7 +80,9 @@ export async function mountGame(host: HTMLElement, type: GameType, onDone?: () =
       const word = h('div', { class: 'g-hidden', lang: 'pt-BR' }, '?');
       area.append(h('div', { class: 'card-box g-card' },
         h('div', { class: 'muted' }, `${i + 1} / ${items.length} — co słyszysz?`),
-        h('button', { class: 'btn big teal', onclick: () => sayPt(q.word.pt, q.word.audio) }, icon('speaker'), ' Posłuchaj jeszcze raz'),
+        h('div', { class: 'row-btns' },
+          h('button', { class: 'btn big teal', onclick: () => sayPt(q.word.pt, q.word.audio) }, icon('speaker'), ' Posłuchaj jeszcze raz'),
+          h('button', { class: 'btn big', 'aria-label': 'Posłuchaj wolniej', onclick: () => sayPtSlow(q.word.pt, q.word.slow_audio) }, icon('slow'), ' Wolniej')),
         word,
         h('div', { class: 'options' }, ...q.options.map((o) => {
           const b = h('button', { class: 'option' }, o.pl, h('small', null, o.en));
@@ -224,7 +226,9 @@ export async function mountGame(host: HTMLElement, type: GameType, onDone?: () =
       input.addEventListener('keydown', (e) => { if (e.key === 'Enter') (area.querySelector('.g-card .btn.primary') as HTMLButtonElement)?.click(); });
       area.append(h('div', { class: 'card-box g-card' },
         h('div', { class: 'muted' }, `${i + 1} / ${items.length} — napisz, co słyszysz`),
-        h('button', { class: 'btn big teal', onclick: () => sayPt(w.pt, w.audio) }, icon('speaker'), ' Posłuchaj'),
+        h('div', { class: 'row-btns' },
+          h('button', { class: 'btn big teal', onclick: () => sayPt(w.pt, w.audio) }, icon('speaker'), ' Posłuchaj'),
+          h('button', { class: 'btn big', 'aria-label': 'Posłuchaj wolniej', onclick: () => sayPtSlow(w.pt, w.slow_audio) }, icon('slow'), ' Wolniej')),
         h('div', { class: 'hint' }, 'Podpowiedź: ' + w.pl),
         input, result, h('div', { class: 'row-btns' }, check)));
       await sleep(250); if (alive) sayPt(w.pt, w.audio);

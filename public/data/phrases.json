@@ -1,0 +1,371 @@
+[
+ {
+  "id": "qual-e-o-seu-nome",
+  "pt": "Qual é o seu nome?",
+  "pl": "Jak masz na imię?",
+  "audio": "audio/p/qual-e-o-seu-nome.mp3"
+ },
+ {
+  "id": "meu-nome-e-radek",
+  "pt": "Meu nome é Radek.",
+  "audio": "audio/p/meu-nome-e-radek.mp3"
+ },
+ {
+  "id": "de-onde-voce-e",
+  "pt": "De onde você é?",
+  "pl": "Skąd jesteś?",
+  "audio": "audio/p/de-onde-voce-e.mp3"
+ },
+ {
+  "id": "sou-da-polonia",
+  "pt": "Sou da Polônia.",
+  "audio": "audio/p/sou-da-polonia.mp3"
+ },
+ {
+  "id": "tudo-bem-com-voce",
+  "pt": "Tudo bem com você?",
+  "pl": "Wszystko u ciebie dobrze?",
+  "audio": "audio/p/tudo-bem-com-voce.mp3"
+ },
+ {
+  "id": "tudo-bem-e-voce",
+  "pt": "Tudo bem, e você?",
+  "audio": "audio/p/tudo-bem-e-voce.mp3"
+ },
+ {
+  "id": "voce-gosta-de-praia",
+  "pt": "Você gosta de praia?",
+  "pl": "Lubisz plażę?",
+  "audio": "audio/p/voce-gosta-de-praia.mp3"
+ },
+ {
+  "id": "gosto-muito-de-praia",
+  "pt": "Gosto muito de praia!",
+  "audio": "audio/p/gosto-muito-de-praia.mp3"
+ },
+ {
+  "id": "o-que-voce-quer-comer-hoje",
+  "pt": "O que você quer comer hoje?",
+  "pl": "Co chcesz dziś zjeść?",
+  "audio": "audio/p/o-que-voce-quer-comer-hoje.mp3"
+ },
+ {
+  "id": "quero-comer-uma-tapioca",
+  "pt": "Quero comer uma tapioca.",
+  "audio": "audio/p/quero-comer-uma-tapioca.mp3"
+ },
+ {
+  "id": "bora-pra-praia-amanha",
+  "pt": "Bora pra praia amanhã?",
+  "pl": "Idziemy jutro na plażę?",
+  "audio": "audio/p/bora-pra-praia-amanha.mp3"
+ },
+ {
+  "id": "bora-que-horas",
+  "pt": "Bora! Que horas?",
+  "audio": "audio/p/bora-que-horas.mp3"
+ },
+ {
+  "id": "voce-fala-portugues",
+  "pt": "Você fala português?",
+  "pl": "Mówisz po portugalsku?",
+  "audio": "audio/p/voce-fala-portugues.mp3"
+ },
+ {
+  "id": "falo-um-pouco-to-aprendendo",
+  "pt": "Falo um pouco, tô aprendendo.",
+  "audio": "audio/p/falo-um-pouco-to-aprendendo.mp3"
+ },
+ {
+  "id": "o-que-voce-faz",
+  "pt": "O que você faz?",
+  "pl": "Czym się zajmujesz?",
+  "audio": "audio/p/o-que-voce-faz.mp3"
+ },
+ {
+  "id": "sou-engenheiro",
+  "pt": "Sou engenheiro.",
+  "audio": "audio/p/sou-engenheiro.mp3"
+ },
+ {
+  "id": "onde-voce-mora",
+  "pt": "Onde você mora?",
+  "pl": "Gdzie mieszkasz?",
+  "audio": "audio/p/onde-voce-mora.mp3"
+ },
+ {
+  "id": "moro-na-polonia",
+  "pt": "Moro na Polônia.",
+  "audio": "audio/p/moro-na-polonia.mp3"
+ },
+ {
+  "id": "voce-tem-irmaos",
+  "pt": "Você tem irmãos?",
+  "pl": "Masz rodzeństwo?",
+  "audio": "audio/p/voce-tem-irmaos.mp3"
+ },
+ {
+  "id": "tenho-um-irmao-e-uma-irma",
+  "pt": "Tenho um irmão e uma irmã.",
+  "audio": "audio/p/tenho-um-irmao-e-uma-irma.mp3"
+ },
+ {
+  "id": "ta-com-fome",
+  "pt": "Tá com fome?",
+  "pl": "Jesteś głodny?",
+  "audio": "audio/p/ta-com-fome.mp3"
+ },
+ {
+  "id": "to-brocado-visse",
+  "pt": "Tô brocado, visse!",
+  "audio": "audio/p/to-brocado-visse.mp3"
+ },
+ {
+  "id": "o-que-voce-vai-fazer-no-fim-de-semana",
+  "pt": "O que você vai fazer no fim de semana?",
+  "pl": "Co robisz w weekend?",
+  "audio": "audio/p/o-que-voce-vai-fazer-no-fim-de-semana.mp3"
+ },
+ {
+  "id": "vou-pra-praia-e-depois-pro-forro",
+  "pt": "Vou pra praia e depois pro forró.",
+  "audio": "audio/p/vou-pra-praia-e-depois-pro-forro.mp3"
+ },
+ {
+  "id": "voce-gosta-de-forro",
+  "pt": "Você gosta de forró?",
+  "pl": "Lubisz forró?",
+  "audio": "audio/p/voce-gosta-de-forro.mp3"
+ },
+ {
+  "id": "gosto-mas-nao-sei-dancar",
+  "pt": "Gosto, mas não sei dançar.",
+  "audio": "audio/p/gosto-mas-nao-sei-dancar.mp3"
+ },
+ {
+  "id": "qual-e-sua-comida-favorita",
+  "pt": "Qual é sua comida favorita?",
+  "pl": "Jakie jest twoje ulubione jedzenie?",
+  "audio": "audio/p/qual-e-sua-comida-favorita.mp3"
+ },
+ {
+  "id": "camarao-com-certeza",
+  "pt": "Camarão, com certeza!",
+  "audio": "audio/p/camarao-com-certeza.mp3"
+ },
+ {
+  "id": "como-ta-o-tempo-hoje",
+  "pt": "Como tá o tempo hoje?",
+  "pl": "Jaka jest dziś pogoda?",
+  "audio": "audio/p/como-ta-o-tempo-hoje.mp3"
+ },
+ {
+  "id": "ta-um-sol-de-rachar",
+  "pt": "Tá um sol de rachar!",
+  "audio": "audio/p/ta-um-sol-de-rachar.mp3"
+ },
+ {
+  "id": "quanto-tempo-voce-fica-em-natal",
+  "pt": "Quanto tempo você fica em Natal?",
+  "pl": "Jak długo zostajesz w Natal?",
+  "audio": "audio/p/quanto-tempo-voce-fica-em-natal.mp3"
+ },
+ {
+  "id": "fico-duas-semanas",
+  "pt": "Fico duas semanas.",
+  "audio": "audio/p/fico-duas-semanas.mp3"
+ },
+ {
+  "id": "ja-foi-pra-pipa",
+  "pt": "Já foi pra Pipa?",
+  "pl": "Byłeś już w Pipie?",
+  "audio": "audio/p/ja-foi-pra-pipa.mp3"
+ },
+ {
+  "id": "ainda-nao-mas-quero-ir",
+  "pt": "Ainda não, mas quero ir.",
+  "audio": "audio/p/ainda-nao-mas-quero-ir.mp3"
+ },
+ {
+  "id": "buggy-com-emocao-ou-sem-emocao",
+  "pt": "Buggy com emoção ou sem emoção?",
+  "pl": "Buggy z emocjami czy bez?",
+  "audio": "audio/p/buggy-com-emocao-ou-sem-emocao.mp3"
+ },
+ {
+  "id": "com-emocao-claro",
+  "pt": "Com emoção, claro!",
+  "audio": "audio/p/com-emocao-claro.mp3"
+ },
+ {
+  "id": "o-que-voce-achou-de-natal",
+  "pt": "O que você achou de Natal?",
+  "pl": "Jak ci się podoba Natal?",
+  "audio": "audio/p/o-que-voce-achou-de-natal.mp3"
+ },
+ {
+  "id": "achei-massa-demais",
+  "pt": "Achei massa demais!",
+  "audio": "audio/p/achei-massa-demais.mp3"
+ },
+ {
+  "id": "bora-tomar-uma-gelada",
+  "pt": "Bora tomar uma gelada?",
+  "pl": "Idziemy na zimne piwko?",
+  "audio": "audio/p/bora-tomar-uma-gelada.mp3"
+ },
+ {
+  "id": "bora-onde",
+  "pt": "Bora! Onde?",
+  "audio": "audio/p/bora-onde.mp3"
+ },
+ {
+  "id": "voce-ja-dancou-forro-pe-de-serra",
+  "pt": "Você já dançou forró pé de serra?",
+  "pl": "Tańczyłeś już forró pé de serra?",
+  "audio": "audio/p/voce-ja-dancou-forro-pe-de-serra.mp3"
+ },
+ {
+  "id": "ainda-nao-me-ensina",
+  "pt": "Ainda não, me ensina?",
+  "audio": "audio/p/ainda-nao-me-ensina.mp3"
+ },
+ {
+  "id": "como-foi-o-sao-joao",
+  "pt": "Como foi o São João?",
+  "pl": "Jak było na São João?",
+  "audio": "audio/p/como-foi-o-sao-joao.mp3"
+ },
+ {
+  "id": "foi-massa-dancei-forro-a-noite-toda",
+  "pt": "Foi massa, dancei forró a noite toda.",
+  "audio": "audio/p/foi-massa-dancei-forro-a-noite-toda.mp3"
+ },
+ {
+  "id": "quando-voce-volta-pra-natal",
+  "pt": "Quando você volta pra Natal?",
+  "pl": "Kiedy wracasz do Natal?",
+  "audio": "audio/p/quando-voce-volta-pra-natal.mp3"
+ },
+ {
+  "id": "volto-no-verao-se-deus-quiser",
+  "pt": "Volto no verão, se Deus quiser.",
+  "audio": "audio/p/volto-no-verao-se-deus-quiser.mp3"
+ },
+ {
+  "id": "o-que-voce-mais-gosta-no-nordeste",
+  "pt": "O que você mais gosta no Nordeste?",
+  "pl": "Co najbardziej lubisz w Nordeste?",
+  "audio": "audio/p/o-que-voce-mais-gosta-no-nordeste.mp3"
+ },
+ {
+  "id": "gosto-do-povo-e-da-comida",
+  "pt": "Gosto do povo e da comida.",
+  "audio": "audio/p/gosto-do-povo-e-da-comida.mp3"
+ },
+ {
+  "id": "bora",
+  "pt": "Bora!",
+  "audio": "audio/p/bora.mp3"
+ },
+ {
+  "id": "bora-comecamos",
+  "pt": "Bora! Começamos.",
+  "audio": "audio/p/bora-comecamos.mp3"
+ },
+ {
+  "id": "massa-te-ouvi",
+  "pt": "Massa! Te ouvi.",
+  "audio": "audio/p/massa-te-ouvi.mp3"
+ },
+ {
+  "id": "mais-dez-minutos-ta-indo-bem",
+  "pt": "Mais dez minutos. Tá indo bem!",
+  "audio": "audio/p/mais-dez-minutos-ta-indo-bem.mp3"
+ },
+ {
+  "id": "fim-ta-massa-visse",
+  "pt": "Fim! Tá massa, visse?",
+  "audio": "audio/p/fim-ta-massa-visse.mp3"
+ },
+ {
+  "id": "isso",
+  "pt": "Isso!",
+  "audio": "audio/p/isso.mp3"
+ },
+ {
+  "id": "arretado",
+  "pt": "Arretado!",
+  "audio": "audio/p/arretado.mp3"
+ },
+ {
+  "id": "massa",
+  "pt": "Massa!",
+  "audio": "audio/p/massa.mp3"
+ },
+ {
+  "id": "ta-massa-visse",
+  "pt": "Tá massa, visse?",
+  "audio": "audio/p/ta-massa-visse.mp3"
+ },
+ {
+  "id": "muito-bem",
+  "pt": "Muito bem!",
+  "audio": "audio/p/muito-bem.mp3"
+ },
+ {
+  "id": "boa",
+  "pt": "Boa!",
+  "audio": "audio/p/boa.mp3"
+ },
+ {
+  "id": "oxe-quase",
+  "pt": "Oxe, quase!",
+  "audio": "audio/p/oxe-quase.mp3"
+ },
+ {
+  "id": "quase",
+  "pt": "Quase!",
+  "audio": "audio/p/quase.mp3"
+ },
+ {
+  "id": "bora-de-novo",
+  "pt": "Bora de novo.",
+  "audio": "audio/p/bora-de-novo.mp3"
+ },
+ {
+  "id": "oi-radek-bora-estudar",
+  "pt": "Oi, Radek! Bora estudar?",
+  "pl": "Cześć, Radek! Uczymy się?",
+  "audio": "audio/p/oi-radek-bora-estudar.mp3"
+ },
+ {
+  "id": "e-ai-radek-tudo-massa",
+  "pt": "E aí, Radek, tudo massa?",
+  "pl": "Siema, Radek, wszystko super?",
+  "audio": "audio/p/e-ai-radek-tudo-massa.mp3"
+ },
+ {
+  "id": "oxe-radek-bora-pro-portugues",
+  "pt": "Oxe, Radek! Bora pro português?",
+  "pl": "Ej, Radek! Lecimy z portugalskim?",
+  "audio": "audio/p/oxe-radek-bora-pro-portugues.mp3"
+ },
+ {
+  "id": "bom-dia-meu-rei-vamos-la",
+  "pt": "Bom dia, meu rei! Vamos lá?",
+  "pl": "Dzień dobry, królu! Lecimy?",
+  "audio": "audio/p/bom-dia-meu-rei-vamos-la.mp3"
+ },
+ {
+  "id": "eita-radek-hoje-tem-papo-novo",
+  "pt": "Eita, Radek! Hoje tem papo novo.",
+  "pl": "O, Radek! Dziś nowa pogadanka.",
+  "audio": "audio/p/eita-radek-hoje-tem-papo-novo.mp3"
+ },
+ {
+  "id": "oi-radek-bora-esquentar",
+  "pt": "Oi, Radek! Bora esquentar?",
+  "audio": "audio/p/oi-radek-bora-esquentar.mp3"
+ }
+]

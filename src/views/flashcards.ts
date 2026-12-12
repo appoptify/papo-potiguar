@@ -4,7 +4,7 @@ import { icon } from '../lib/icons';
 import { loadWords, wordById } from '../lib/data';
 import * as store from '../lib/store';
 import { Queue, type QItem } from '../lib/session';
-import { sayPt, sayPl, sayEn } from '../lib/voice';
+import { sayPt, sayPtSlow, sayPl, sayEn } from '../lib/voice';
 import { stopSpeaking } from '../lib/tts';
 import { stopAudio, playSound, unlockAudio } from '../lib/audio';
 import { listen, sttSupported, sttErrorPl } from '../lib/stt';
@@ -53,21 +53,23 @@ export async function mountFlashcards(host: HTMLElement, opts: FlashOpts): Promi
   const controls = h('div', { class: 'fc-controls' });
 
   host.append(h('div', { class: 'fc-wrap' }, h('div', { class: 'fc-top' }, counter, exToggle), stage, heard, controls,
-    h('p', { class: 'hint fc-keys' }, 'Mac: spacja = obróć · → wiedziałem · ← nie wiedziałem · R = odtwórz')));
+    h('p', { class: 'hint fc-keys' }, 'Mac: spacja = obróć · → wiedziałem · ← nie wiedziałem · R = odtwórz · W = wolniej')));
 
   const updateCounter = () => {
     counter.textContent = `Powtórki: ${q.reviewRemaining} · Nowe: ${q.newRemaining}`;
   };
 
   const ptSide = (w: Word) => h('div', { class: 'fc-pt' },
-    h('div', { class: 'fc-pt-word', lang: 'pt-BR' }, w.pt, ' ', h('button', { class: 'icon-btn', 'aria-label': 'Odtwórz', onclick: (e: Event) => { e.stopPropagation(); sayPt(w.pt, w.audio); } }, icon('speaker'))),
+    h('div', { class: 'fc-pt-word', lang: 'pt-BR' }, w.pt, ' ', h('button', { class: 'icon-btn', 'aria-label': 'Odtwórz', onclick: (e: Event) => { e.stopPropagation(); sayPt(w.pt, w.audio); } }, icon('speaker')),
+      h('button', { class: 'icon-btn', 'aria-label': 'Odtwórz wolniej', title: 'Wolniej', onclick: (e: Event) => { e.stopPropagation(); sayPtSlow(w.pt, w.slow_audio); } }, icon('slow'))),
     s.showPron ? h('div', { class: 'fc-pron' }, '„' + w.pron_pl + '”') : null,
     w.region !== 'geral' ? h('span', { class: 'tag ' + w.region }, w.region === 'natal' ? 'Natal' : 'Nordeste') : null,
   );
   const plSide = (w: Word) => h('div', { class: 'fc-pl' }, h('span', { class: 'fc-pl-word' }, w.pl), h('span', { class: 'fc-dot' }, ' · '), h('span', { class: 'fc-en', lang: 'en' }, w.en));
   const extras = (w: Word) => h('div', { class: 'fc-extra' },
     showExamples ? h('div', { class: 'fc-ex' },
-      h('div', { class: 'fc-ex-pt', lang: 'pt-BR' }, w.ex_pt, ' ', h('button', { class: 'icon-btn small', 'aria-label': 'Odtwórz zdanie', onclick: (e: Event) => { e.stopPropagation(); sayPt(w.ex_pt, w.ex_audio); } }, icon('speaker'))),
+      h('div', { class: 'fc-ex-pt', lang: 'pt-BR' }, w.ex_pt, ' ', h('button', { class: 'icon-btn small', 'aria-label': 'Odtwórz zdanie', onclick: (e: Event) => { e.stopPropagation(); sayPt(w.ex_pt, w.ex_audio); } }, icon('speaker')),
+        h('button', { class: 'icon-btn small', 'aria-label': 'Odtwórz zdanie wolniej', title: 'Wolniej', onclick: (e: Event) => { e.stopPropagation(); sayPtSlow(w.ex_pt, w.ex_slow_audio); } }, icon('slow'))),
       s.showPron ? h('div', { class: 'fc-ex-pron' }, w.ex_pron_pl) : null,
       h('div', { class: 'fc-ex-pl' }, w.ex_pl)) : null,
     w.note ? h('div', { class: 'fc-note' }, 'Wskazówka: ' + w.note) : null,
@@ -219,6 +221,7 @@ export async function mountFlashcards(host: HTMLElement, opts: FlashOpts): Promi
     else if (e.key === 'ArrowRight') { if (pendingNext) next(); else answer(true); }
     else if (e.key === 'ArrowLeft') { if (pendingNext) next(); else answer(false); }
     else if (e.key.toLowerCase() === 'r' && current) sayPt(current.word.pt, current.word.audio);
+    else if (e.key.toLowerCase() === 'w' && current) sayPtSlow(current.word.pt, current.word.slow_audio);
   }
   window.addEventListener('keydown', onKey);
 

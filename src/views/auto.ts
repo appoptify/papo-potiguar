@@ -5,7 +5,7 @@ import type { View } from '../router';
 import * as store from '../lib/store';
 import { loadWords, loadLessons, wordById } from '../lib/data';
 import { AutoPlan, detectCommand, type AutoItem } from '../lib/auto-plan';
-import { sayPt, sayPl, sayEn } from '../lib/voice';
+import { sayPt, sayPtSlow, sayPl, sayEn } from '../lib/voice';
 import { speak, stopSpeaking, unlockSpeech } from '../lib/tts';
 import { playSound, unlockAudio, stopAudio } from '../lib/audio';
 import { listen, sttSupported, getSttStatus, setSttStatus, judgeStt, type SttLang } from '../lib/stt';
@@ -193,8 +193,8 @@ const auto: View = async (root, params) => {
         await store.introduce(w.id, true); newDone++;
         setWord(w.pt, `${w.pl} · ${w.en}`, 'pt-BR');
         await sayPl(w.pl); if (s.autoReadEnglish) await sayEn(w.en);
-        await sayPt(w.pt, w.audio); await sleep(2000);       // shadowing
-        await sayPt(w.pt, w.audio); await sleep(1500);
+        await sayPt(w.pt, w.audio); await sleep(2000);       // shadowing: normalnie, potem wolniej
+        await sayPtSlow(w.pt, w.slow_audio); await sleep(1800);
         if (s.autoExamples) { await sayPt(w.ex_pt, w.ex_audio); await sayPl(w.ex_pl); }
         plan.introduced(w.id, Date.now());
         return;
@@ -209,7 +209,10 @@ const auto: View = async (root, params) => {
       await feedback(res.ok, res.heard, pl2pt ? 'pt-BR' : 'pl-PL');
       // Zawsze poprawna odpowiedź + shadowing
       setWord(w.pt, `${w.pl} · ${w.en}`, 'pt-BR');
-      if (pl2pt) { await sayPt(w.pt, w.audio); await sleep(2000); }
+      if (pl2pt) {
+        await sayPt(w.pt, w.audio); await sleep(2000);
+        if (!res.ok && !listenOnly) { await sayPtSlow(w.pt, w.slow_audio); await sleep(1800); } // po błędzie jeszcze raz wolniej
+      }
       else { await sayPl(w.pl); if (s.autoReadEnglish) await sayEn(w.en); await sayPt(w.pt, w.audio); await sleep(1800); }
       const withExample = s.autoExamples && (item.type === 'review' || (item.type === 'test' && item.step === 0) || !res.ok);
       if (withExample) { await sayPt(w.ex_pt, w.ex_audio); await sayPl(w.ex_pl); }

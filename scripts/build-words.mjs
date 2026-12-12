@@ -37,7 +37,7 @@ for (const f of files) {
       accept_pl: uniq([...split(r.pl), ...list(r.accept_pl)]),
       accept_en: uniq([...split(r.en), ...list(r.accept_en)]),
       ex_pt: r.ex_pt, ex_pl: r.ex_pl, ex_en: r.ex_en, ex_pron_pl: r.ex_pron_pl,
-      audio: `audio/w/${id}.mp3`, ex_audio: `audio/e/${id}.mp3`,
+      audio: `audio/w/${id}.mp3`, ex_audio: `audio/e/${id}.mp3`, slow_audio: `audio/ws/${id}.mp3`, ex_slow_audio: `audio/es/${id}.mp3`,
     };
     if (r.note) w.note = r.note;
     words.push(w);

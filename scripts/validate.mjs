@@ -79,7 +79,24 @@ if (fs.existsSync(lessonsPath)) {
     if (l.requires_rank > 1000 || l.requires_rank < 1) err(`${tag}: requires_rank poza 1–1000`);
   }
   console.log(`lessons.json: ${lessons.length} lekcji`);
-  if (lessons.length && (lessons.length < 35 || lessons.length > 45)) warn(`Liczba lekcji ${lessons.length} (oczekiwane ~40)`);
+  if (lessons.length && (lessons.length < 35 || lessons.length > 90)) warn(`Liczba lekcji ${lessons.length} (oczekiwane 40–80)`);
+  const ranks = lessons.map((l) => l.requires_rank);
+  if (ranks.some((r, i) => i && r < ranks[i - 1])) err('lessons.json: lekcje muszą być ułożone wg requires_rank (Tryb Auto bierze ostatnią odblokowaną)');
+  const paths = lessons.flatMap((l) => [...(l.lines || []).map((x) => x.audio), ...(l.drill || []).map((x) => x.audio)]);
+  if (new Set(paths).size !== paths.length) err('lessons.json: zduplikowane ścieżki audio');
+}
+
+// ---- zwroty apki (nagrania spoza słówek i lekcji) ----
+const phrasesPath = path.join(ROOT, 'public/data/phrases.json');
+if (fs.existsSync(phrasesPath)) {
+  const phrases = JSON.parse(fs.readFileSync(phrasesPath, 'utf8'));
+  const ids = new Set();
+  for (const p of phrases) {
+    if (!p.id || !p.pt || !p.audio) err(`zwrot ${p.id || '?'}: brak id/pt/audio`);
+    if (ids.has(p.id)) err(`zwrot ${p.id}: zduplikowane id`); ids.add(p.id);
+    if (/[\/…()_]/.test(p.pt)) warn(`zwrot ${p.id}: znaki „/ … ( ) _” w tekście do nagrania`);
+  }
+  console.log(`phrases.json: ${phrases.length} zwrotów`);
 }
 
 if (warns.length) console.log(`Ostrzeżenia (${warns.length}):\n  ` + warns.slice(0, 60).join('\n  ') + (warns.length > 60 ? `\n  … i ${warns.length - 60} więcej` : ''));
