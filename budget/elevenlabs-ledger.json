@@ -1,0 +1,343 @@
+{
+  "used_chars": 226,
+  "requests": 20,
+  "failures": 0,
+  "runs": [
+    {
+      "at": "2026-12-12T13:23:57.207Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:23:57.207Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:23:57.207Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:23:57.207Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:23:57.207Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:23:57.207Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:23:57.207Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:23:57.207Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:23:57.207Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:23:57.207Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:23:57.207Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:23:57.207Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:23:57.207Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:23:57.207Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:23:57.207Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:23:57.207Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:23:57.207Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:23:57.207Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:23:57.207Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:23:57.207Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:23:57.207Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:24:09.044Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:24:09.044Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:24:09.044Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:24:09.044Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:24:09.044Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:24:09.044Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:24:09.044Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:24:09.044Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:24:09.044Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:24:09.044Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:24:09.044Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:24:09.044Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:24:09.044Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:24:09.044Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:24:09.044Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:24:09.044Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:24:09.044Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:24:09.044Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:24:09.044Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:24:09.044Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    },
+    {
+      "at": "2026-12-12T13:24:09.044Z",
+      "mode": "sample",
+      "planned_chars": 113,
+      "used_chars": 113,
+      "ok": 10,
+      "failed": 0
+    }
+  ]
+}

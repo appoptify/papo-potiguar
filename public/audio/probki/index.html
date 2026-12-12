@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Próbki głosu — porównanie modeli</title>
+<style>
+  body { font-family: -apple-system, system-ui, sans-serif; margin: 0; padding: 16px; background: #F3ECDD; color: #1A1410; }
+  h1 { font-size: 1.3rem; margin: 0 0 4px; }
+  p.info { margin: 0 0 16px; font-size: .9rem; }
+  .row { background: #FFFBF2; border: 2px solid #1A1410; padding: 10px 12px; margin-bottom: 12px; }
+  .pt { font-size: 1.15rem; font-weight: 600; }
+  .pl { font-size: .85rem; opacity: .75; margin-bottom: 6px; }
+  .m { display: flex; align-items: center; gap: 8px; margin-top: 6px; }
+  .m b { width: 4.5rem; font-size: .8rem; }
+  .m.v2 b { color: #00594F; }
+  .m.v3 b { color: #B3261E; }
+  audio { flex: 1; min-width: 0; }
+</style>
+</head>
+<body>
+<h1>Próbki głosu: multilingual_v2 vs v3</h1>
+<p class="info">Głos: Eduardo Monteiro (pt-BR). Te same 10 tekstów w obu modelach. <b style="color:#00594F">v2</b> = eleven_multilingual_v2, <b style="color:#B3261E">v3</b> = eleven_v3 (language_code pt).</p>
+<div id="list"></div>
+<script>
+  const items = [
+    ['w/w0001', 'oi', 'cześć'],
+    ['e/w0001', 'Oi, tudo bem com você?', 'Cześć, wszystko u ciebie dobrze?'],
+    ['w/w0002', 'sim', 'tak'],
+    ['e/w0002', 'Sim, eu quero um café.', 'Tak, chcę kawę.'],
+    ['w/w0003', 'não', 'nie'],
+    ['e/w0003', 'Não, obrigado, tô bem.', 'Nie, dziękuję, jest mi dobrze.'],
+    ['w/w0004', 'tudo bem?', 'wszystko dobrze? / jak się masz?'],
+    ['w/w0010', 'oxe', 'ej! / co ty! (zdziwienie) — Nordeste'],
+    ['e/w0010', 'Oxe, tu tá aqui também?', 'Ej, ty też tu jesteś? — Nordeste'],
+    ['w/w0020', 'eita', 'o rety! / ojej! — Nordeste'],
+  ];
+  const list = document.getElementById('list');
+  for (const [file, pt, pl] of items) {
+    const row = document.createElement('div');
+    row.className = 'row';
+    row.innerHTML =
+      `<div class="pt" lang="pt-BR">${pt}</div><div class="pl">${pl}</div>` +
+      `<div class="m v2"><b>v2</b><audio controls preload="none" src="multilingual_v2/${file}.mp3"></audio></div>` +
+      `<div class="m v3"><b>v3</b><audio controls preload="none" src="eleven_v3/${file}.mp3"></audio></div>`;
+    list.appendChild(row);
+  }
+</script>
+</body>
+</html>
