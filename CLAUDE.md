@@ -42,6 +42,7 @@ Osobista apka webowa (PWA) do nauki portugalskiego brazylijskiego (Natal / Norde
 - `npm run validate` — składa `public/data/words.json` z `data/words/batch-XX.txt` i waliduje słówka + lekcje (`validate:partial` dopuszcza < 1000)
 - `npm test` — testy vitest (ocena 70%, FSRS, kolejka fiszek, planer Trybu Auto, kopia zapasowa) — tylko lokalnie
 - `node scripts/smoke.mjs <trasy…> --out <katalog>` — lokalny test dymny w Playwright (zrzuty + błędy konsoli, limit 90 s)
+- `node scripts/trim-silence.mjs public/audio/w [--dry-run]` — przycina ciszę w nagraniach (lokalnie, ffmpeg, 0 kredytów); uruchamiać po każdym nagrywaniu
 - `node scripts/generate-audio.mjs --dry-run | --sample 10 | --all --confirm`
 
 ## Struktura
