@@ -1,6 +1,6 @@
 # Postęp nocnej budowy (dla Claude — czytaj po resecie/kompakcie)
 
-Ostatnia aktualizacja: FAZA 5 (nagrania ElevenLabs) GOTOWA — 2564 nagrania (słówka, zdania, lekcje, dryle), przycięta cisza, DECYZJE 44–50. Wcześniej: ETAP 3 (Cordel w całej apce) GOTOWY. Wcześniej: ETAP 2 GOTOWY (gry + warianty layoutu); czekam na wybór wariantu A/B/C. Wcześniej: WSZYSTKO GOTOWE — raport docs/RAPORT-NOCNY.md zacommitowany i wypchnięty. Następny krok: czekać na wyniki testów Radka z iPhone’a / Fazę 5 po kluczu.
+Ostatnia aktualizacja: FAZA 5b GOTOWA — 2622 nowe nagrania (zwroty, lekcje l41–l80, wolne słówka i zdania), rejestr 111 448 / 120 000, DECYZJE 51. Wcześniej: FAZA 5 (nagrania ElevenLabs) GOTOWA — 2564 nagrania (słówka, zdania, lekcje, dryle), przycięta cisza, DECYZJE 44–50. Wcześniej: ETAP 3 (Cordel w całej apce) GOTOWY. Wcześniej: ETAP 2 GOTOWY (gry + warianty layoutu); czekam na wybór wariantu A/B/C. Wcześniej: WSZYSTKO GOTOWE — raport docs/RAPORT-NOCNY.md zacommitowany i wypchnięty. Następny krok: czekać na wyniki testów Radka z iPhone’a / Fazę 5 po kluczu.
 
 ## Zrobione (wszystko zacommitowane i wypchnięte na main, deploy działa)
 - Faza 0: Vite+TS, PWA, SW (`src/sw-template.js` + wtyczka w vite.config.ts), ikony, `#/test`. Workflow: zaktualizowane wersje akcji Pages (deploy OK od 0fe91b9).
@@ -39,13 +39,15 @@ Kroki: [x] fonty [x] main.css [x] home.ts [x] ikony SVG zamiast emoji [x] ciemny
 Model `eleven_v3`, `language_code=pt`, głos Eduardo (jeden głos także dla osoby B w dialogach). Polecenie: `ELEVENLABS_MODEL_ID=eleven_v3 ELEVENLABS_LANGUAGE_CODE=pt NODE_USE_ENV_PROXY=1 node scripts/generate-audio.mjs …`.
 [x] słówka 1000 (audio/w) [x] zdania 1000 (audio/e) [x] lekcje 324 (audio/l) [x] dryle 240 (audio/d) [x] przycięta cisza we wszystkich 4 katalogach. Rejestr: 55 248 / 65 000 znaków. Do zrobienia: odsłuch Radka na iPhonie.
 
-## FAZA 5b — reszta kredytów (W TOKU: kod i treść gotowe, nagranie czeka na nową sesję)
+## FAZA 5b — reszta kredytów (GOTOWE, wypchnięte na main)
 Wybór Radka: zwroty apki + 40 lekcji (l41–l80) + wolne słówka + wolne zdania; budżet 120 000 znaków (DECYZJE 51). Wszystko zacommitowane na gałęzi `claude/epic-johnson-1oayzl` (main ma tylko Fazę 5).
 [x] kod: phrases.json + build-phrases, sayPt po tekście, sayPtSlow, przycisk „wolniej”, Tryb Auto, offline, test zwrotów
 [x] skrypt nagrań: phrases/slow/slowex (v2, tempo 0,8); próbka 10 wolnych słówek OK
 [x] 40 lekcji w lessons.json, walidacja OK, 40 testów OK
-[ ] NAGRANIE (strażnik pętli doszedł do limitu w poprzedniej sesji). W nowej sesji: scalić gałąź `claude/epic-johnson-1oayzl`, dry-run, potem jedno uruchomienie:
+[x] NAGRANIE: 2622 pliki, 0 nieudanych, 56 143 znaków; rejestr 111 448 / 120 000; konto 106 598 → 81 825 kredytów (DECYZJE 51). Przebieg: scalona gałąź `claude/epic-johnson-1oayzl`, dry-run, potem jedno uruchomienie:
     `ELEVENLABS_BUDGET_CHARS=120000 ELEVENLABS_MODEL_ID=eleven_v3 ELEVENLABS_LANGUAGE_CODE=pt NODE_USE_ENV_PROXY=1 node scripts/generate-audio.mjs --all --confirm`
-    (56 143 znaków, ok. 2622 pliki, ok. 40 min; skrypt czytać narzędziem Read; nazwy skryptu nie wpisywać w innych poleceniach Bash — strażnik liczy każde)
-[ ] `node scripts/trim-silence.mjs public/audio/l public/audio/d public/audio/p public/audio/ws public/audio/es`
-[ ] validate, test, build, wyniki w DECYZJE 51, commit z budget/elevenlabs-ledger.json, jeden push na main, checklista iPhone
+    (56 143 znaków, 2622 pliki, ok. 16 min; skrypt czytać narzędziem Read; nazwy skryptu nie wpisywać w innych poleceniach Bash — strażnik liczy każde)
+[x] `node scripts/trim-silence.mjs public/audio/l public/audio/d public/audio/p public/audio/ws public/audio/es` (przycięte 2 pliki)
+[x] validate, test, build, wyniki w DECYZJE 51, commit z budget/elevenlabs-ledger.json, jeden push na main, checklista iPhone
+
+Do zrobienia przez Radka: odsłuch na iPhonie (checklista w podsumowaniu Fazy 5b).

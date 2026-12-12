@@ -11,6 +11,7 @@ import { cordelSun } from './art';
 import { kvGet } from '../lib/db';
 import { ymd } from '../lib/dates';
 import { completedLessons } from '../lib/lessons';
+import { loadLessons } from '../lib/data';
 
 const GREETINGS: [string, string, string][] = [
   ['Oi, Radek! Bora estudar?', 'oj, HA-dek! BO-ra esz-tu-DA(h)?', 'Cześć, Radek! Uczymy się?'],
@@ -38,6 +39,7 @@ const home: View = async (root) => {
   const studyDay = store.studyDayNumber();
   const planDone = ((await kvGet<string[]>('plan:' + ymd())) || []).length;
   const lessonsDone = completedLessons().size;
+  const lessonsTotal = (await loadLessons().catch(() => [])).length;
   const row = (num: string, href: string, title: string, meta: string) =>
     h('a', { class: 'menu-row', href }, h('span', { class: 'menu-num', 'aria-hidden': 'true' }, num), h('span', { class: 'menu-title' }, title), h('span', { class: 'menu-meta' }, meta));
 
@@ -59,7 +61,7 @@ const home: View = async (root) => {
     h('nav', { class: 'menu', 'aria-label': 'Menu' },
       row('I', '#/auto', 'Tryb Auto', 'bez rąk'),
       row('II', '#/fiszki', 'Fiszki', due ? `${due} do powtórki` : 'nowe słówka'),
-      row('III', '#/lekcje', 'Lekcje-dialogi', `${lessonsDone} z 40`),
+      row('III', '#/lekcje', 'Lekcje-dialogi', lessonsTotal ? `${lessonsDone} z ${lessonsTotal}` : `${lessonsDone}`),
       row('IV', '#/gry', 'Gry', '6 gier'),
       row('V', '#/ustawienia', 'Ustawienia', 'kopia, głos')),
     h('section', { class: 'stats', 'aria-label': 'Postęp' },
