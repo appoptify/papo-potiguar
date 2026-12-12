@@ -1,6 +1,6 @@
 # Postęp nocnej budowy (dla Claude — czytaj po resecie/kompakcie)
 
-Ostatnia aktualizacja: ETAP 3 (Cordel w całej apce) GOTOWY. Wcześniej: ETAP 2 GOTOWY (gry + warianty layoutu); czekam na wybór wariantu A/B/C. Wcześniej: WSZYSTKO GOTOWE — raport docs/RAPORT-NOCNY.md zacommitowany i wypchnięty. Następny krok: czekać na wyniki testów Radka z iPhone’a / Fazę 5 po kluczu.
+Ostatnia aktualizacja: FAZA 5 (nagrania ElevenLabs) GOTOWA — 2564 nagrania (słówka, zdania, lekcje, dryle), przycięta cisza, DECYZJE 44–50. Wcześniej: ETAP 3 (Cordel w całej apce) GOTOWY. Wcześniej: ETAP 2 GOTOWY (gry + warianty layoutu); czekam na wybór wariantu A/B/C. Wcześniej: WSZYSTKO GOTOWE — raport docs/RAPORT-NOCNY.md zacommitowany i wypchnięty. Następny krok: czekać na wyniki testów Radka z iPhone’a / Fazę 5 po kluczu.
 
 ## Zrobione (wszystko zacommitowane i wypchnięte na main, deploy działa)
 - Faza 0: Vite+TS, PWA, SW (`src/sw-template.js` + wtyczka w vite.config.ts), ikony, `#/test`. Workflow: zaktualizowane wersje akcji Pages (deploy OK od 0fe91b9).
@@ -21,7 +21,7 @@ Ostatnia aktualizacja: ETAP 3 (Cordel w całej apce) GOTOWY. Wcześniej: ETAP 2 
 5. Ostatni commit + push, końcowa wiadomość wg punktu 9 prośby Radka.
 
 ## Zasady
-- Push tylko po fazie; strażnik pętli; nie czytać .env; Faza 5 pominięta (brak klucza).
+- Push tylko po fazie; strażnik pętli; nie czytać .env. Faza 5 zrobiona (klucz przez proxy w chmurze, DECYZJE 45–50).
 - `curl` do appoptify.github.io jest zablokowany przez proxy — deploy sprawdzać przez `gh api repos/appoptify/papo-potiguar/actions/runs`.
 
 ## ETAP 2 (prośba Radka po raporcie) — plan
@@ -34,3 +34,7 @@ Ostatnia aktualizacja: ETAP 3 (Cordel w całej apce) GOTOWY. Wcześniej: ETAP 2 
 Wzór: płótno https://claude.ai/artifact/NHaSeSgj69QZbcpVNF14k1 (C-Start, C-Fiszka, C-Auto, C-Gry; pliki w /tmp/claude-0/s/493148397105/scratchpad/canvas/project/C-*.dc.html).
 Paleta: papier #F3ECDD, karta #FFFBF2, tusz #1A1410, czerwień #B3261E, druga #4A3F35, Auto: tło #1A1410, akcent #F0A04B. Fonty Zilla Slab 600/700 (nagłówki, wersaliki) + IBM Plex Sans 400–700, self-host w public/fonts. Ramki 2.5px, twardy cień 5px 5px 0, brak zaokrągleń.
 Kroki: [x] fonty [x] main.css [x] home.ts [x] ikony SVG zamiast emoji [x] ciemny motyw [x] ikona apki + manifest [x] zrzuty, kontrast, testy (36 vitest, gry, auto) [x] DECYZJE pkt 43
+
+## FAZA 5 — nagrania ElevenLabs (GOTOWE)
+Model `eleven_v3`, `language_code=pt`, głos Eduardo (jeden głos także dla osoby B w dialogach). Polecenie: `ELEVENLABS_MODEL_ID=eleven_v3 ELEVENLABS_LANGUAGE_CODE=pt NODE_USE_ENV_PROXY=1 node scripts/generate-audio.mjs …`.
+[x] słówka 1000 (audio/w) [x] zdania 1000 (audio/e) [x] lekcje 324 (audio/l) [x] dryle 240 (audio/d) [x] przycięta cisza we wszystkich 4 katalogach. Rejestr: 55 248 / 65 000 znaków. Do zrobienia: odsłuch Radka na iPhonie.
