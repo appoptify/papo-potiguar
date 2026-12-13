@@ -144,8 +144,8 @@ async function runChallenge(host: HTMLElement, rank: number, finish: () => void)
     const res = h('div', { class: 'drill-result', 'aria-live': 'polite' });
     const example = h('div', { class: 'hint hidden' }, 'Przykładowa odpowiedź: ', h('strong', { lang: 'pt-BR' }, q.example), ' ', h('button', { class: 'icon-btn small', 'aria-label': 'Odtwórz', onclick: () => sayPt(q.example) }, icon('speaker')));
     const mic = h('button', { class: 'btn primary', onclick: async () => {
-      mic.replaceChildren(icon('mic'), ' Słucham…');
-      const r = await sayAndCheck('pt-BR', [q.example], { threshold: 2, timeoutMs: 7000, onInterim: (t) => { res.replaceChildren(icon('mic'), ' ' + t); } });
+      mic.replaceChildren(icon('mic'), ' Chwila…');
+      const r = await sayAndCheck('pt-BR', [q.example], { threshold: 2, timeoutMs: 7000, onReady: () => mic.replaceChildren(icon('mic'), ' Mów teraz'), onInterim: (t) => { res.replaceChildren(icon('mic'), ' ' + t); } });
       mic.replaceChildren(icon('mic'), ' Odpowiedz');
       if (!r.heard) { res.textContent = r.message; return; }
       const ok = keywordScore(r.heard, q.keywords) > 0 || r.heard.split(' ').length >= 3;

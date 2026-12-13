@@ -35,8 +35,8 @@ export function mountDrill(host: HTMLElement, lesson: Lesson, onDone: () => void
       await sayPt(d.pt, d.audio);
     };
     const micBtn = h('button', { class: 'btn primary', onclick: async () => {
-      micBtn.replaceChildren(icon('mic'), ' Słucham…'); micBtn.classList.add('listening');
-      const r = await sayAndCheck('pt-BR', [d.pt, ...(d.accept_pt || [])]);
+      micBtn.replaceChildren(icon('mic'), ' Chwila…'); micBtn.classList.add('listening');
+      const r = await sayAndCheck('pt-BR', [d.pt, ...(d.accept_pt || [])], { onReady: () => micBtn.replaceChildren(icon('mic'), ' Mów teraz') });
       micBtn.replaceChildren(icon('mic'), ' Powiedz'); micBtn.classList.remove('listening');
       result.textContent = r.message; result.className = 'drill-result ' + (r.ok ? 'ok' : 'bad');
       if (r.heard || r.ok) await reveal(r.ok);

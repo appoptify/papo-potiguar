@@ -5,10 +5,10 @@ import { getSettings } from './store';
 
 export interface CheckResult { ok: boolean; heard: string; score: number; message: string; noStt?: boolean }
 
-export async function sayAndCheck(lang: SttLang, accepted: string[], opts: { threshold?: number; timeoutMs?: number; onInterim?: (t: string) => void } = {}): Promise<CheckResult> {
+export async function sayAndCheck(lang: SttLang, accepted: string[], opts: { threshold?: number; timeoutMs?: number; onInterim?: (t: string) => void; onReady?: () => void } = {}): Promise<CheckResult> {
   if (!sttSupported()) return { ok: false, heard: '', score: 0, message: 'Brak rozpoznawania mowy w tej przeglądarce.', noStt: true };
   const s = getSettings();
-  const r = await listen(lang, { timeoutMs: opts.timeoutMs ?? Math.max(4000, s.autoAnswerSec * 1000), extendMs: 9000, onInterim: opts.onInterim });
+  const r = await listen(lang, { timeoutMs: opts.timeoutMs ?? Math.max(4000, s.autoAnswerSec * 1000), extendMs: 9000, onInterim: opts.onInterim, onReady: opts.onReady });
   if (!r.text) return { ok: false, heard: '', score: 0, message: sttErrorPl(r.error) || 'Nic nie usłyszałem.' };
   const b = bestScore([r.text, ...r.alternatives], accepted);
   const thr = opts.threshold ?? s.threshold;

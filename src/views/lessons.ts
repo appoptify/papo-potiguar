@@ -118,8 +118,8 @@ export const lessonPlayer: View = async (root, params) => {
               el.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
               await playSound('bip');
               if (sttSupported()) {
-                status.replaceChildren(icon('mic'), ' Twoja kolej…');
-                const r = await sayAndCheck('pt-BR', [l.pt], { threshold: Math.min(0.6, store.getSettings().threshold), timeoutMs: 6000, onInterim: (t) => { status.replaceChildren(icon('mic'), ' ' + t); } });
+                status.replaceChildren(icon('mic'), ' Chwila…');
+                const r = await sayAndCheck('pt-BR', [l.pt], { threshold: Math.min(0.6, store.getSettings().threshold), timeoutMs: 6000, onReady: () => status.replaceChildren(icon('mic'), ' Twoja kolej — mów'), onInterim: (t) => { status.replaceChildren(icon('mic'), ' ' + t); } });
                 status.textContent = r.message; status.className = 'drill-result ' + (r.ok ? 'ok' : 'bad');
                 await playSound(r.ok ? 'ok' : 'err');
               } else { status.textContent = 'Powiedz na głos…'; await sleep(2500 + l.pt.length * 60); }

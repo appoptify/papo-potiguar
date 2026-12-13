@@ -3,7 +3,7 @@ import type { View } from '../router';
 import { isStandalone, isIOS, iosVersion, hasRecognition, hasSynthesis, hasWakeLock, appUrl, safariUrl, modeKey } from '../lib/env';
 import { playFile, playSound, unlockAudio } from '../lib/audio';
 import { speak, loadVoices, pickVoice, unlockSpeech, stopSpeaking, type Lang } from '../lib/tts';
-import { listen, judgeStt, setSttStatus, getSttStatus, sttErrorPl, type SttLang } from '../lib/stt';
+import { listen, judgeStt, setSttStatus, getSttStatus, sttErrorPl, listenLog, type SttLang } from '../lib/stt';
 import { keepAwake, releaseAwake, isAwake } from '../lib/wakelock';
 import { bestScore } from '../lib/grade';
 
@@ -57,8 +57,8 @@ const test: View = (root) => {
   }
 
   async function testListen(lang: SttLang, id: string, prompt: string) {
-    setStatus(id, 'mów teraz: ' + prompt);
-    const r = await listen(lang, { timeoutMs: 5000, extendMs: 7000, onInterim: (t) => setStatus(id, '' + t) });
+    setStatus(id, 'chwila… (włączam mikrofon)');
+    const r = await listen(lang, { timeoutMs: 5000, extendMs: 7000, onReady: () => setStatus(id, 'mów teraz: ' + prompt), onInterim: (t) => setStatus(id, '' + t) });
     const st = judgeStt(r);
     if (st !== 'unknown') setSttStatus(st);
     const msg = r.text ? `„${r.text}”` + (r.alternatives.length > 1 ? ` (warianty: ${r.alternatives.slice(0, 4).join(' | ')})` : '') : sttErrorPl(r.error) || 'cisza (start: ' + (r.started ? 'tak' : 'nie') + ')';
@@ -125,9 +125,22 @@ const test: View = (root) => {
     note(withMic ? 'Pętla Auto (mikrofon)' : 'Pętla Auto (słuchanie)', verdict);
   }
 
+  /** Ostatnie nasłuchy z całej apki: kiedy mikrofon ruszył (audio@ms), co usłyszał i czemu skończył. */
+  function listenLogLines(): string[] {
+    const l = listenLog();
+    return l.length ? l.slice().reverse().map((e) => `${e.at} ${e.lang} → ${e.text ? '„' + e.text + '”' : '(nic)'} · koniec: ${e.why}${e.err ? ' · błąd: ' + e.err : ''} · ${e.ev}`) : ['(brak — użyj mikrofonu w apce)'];
+  }
+
+  const llogEl = h('pre', { class: 'log hidden' });
+  function showListenLog() {
+    llogEl.textContent = listenLogLines().join('\n');
+    llogEl.classList.remove('hidden');
+    setStatus('llog', `${listenLog().length} ostatnich (najnowsze na górze); „audio@ms” = po ilu ms mikrofon ruszył`);
+  }
+
   function report(): string {
     return ['Papo Potiguar — wyniki testu', `Adres: ${location.href}`, `UA: ${navigator.userAgent}`, '',
-      ...Object.entries(results).map(([k, v]) => `${k}: ${v}`)].join('\n');
+      ...Object.entries(results).map(([k, v]) => `${k}: ${v}`), '', 'Ostatnie nasłuchy:', ...listenLogLines()].join('\n');
   }
 
   async function copyReport() {
@@ -168,6 +181,8 @@ const test: View = (root) => {
         row('Nasłuch pt-BR — powiedz „obrigado”', 'ptbr', btn('PT', () => testListen('pt-BR', 'ptbr', 'obrigado'))),
         row('Nasłuch pl-PL — powiedz „dziękuję”', 'plpl', btn('PL', () => testListen('pl-PL', 'plpl', 'dziękuję'))),
         row('Nasłuch en-US — powiedz „thank you”', 'enus', btn('EN', () => testListen('en-US', 'enus', 'thank you'))),
+        row('Ostatnie nasłuchy w apce (fiszki, lekcje, Auto) — co usłyszał i kiedy ruszył mikrofon', 'llog', btn('pokaż', showListenLog)),
+        llogEl,
       ),
       h('section', { class: 'card-box' },
         h('h2', null, '3. Tryb Auto — próba'),

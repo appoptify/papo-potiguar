@@ -165,10 +165,11 @@ export async function mountFlashcards(host: HTMLElement, opts: FlashOpts): Promi
     const w = current.word;
     const target = current.item.dir === 'pl2pt' ? 'pt-BR' : 'pl-PL';
     const accepted = current.item.dir === 'pl2pt' ? w.accept_pt : [...w.accept_pl, ...w.accept_en];
-    btnMic.replaceChildren(icon('mic'), ' Słucham…'); btnMic.classList.add('listening');
+    btnMic.replaceChildren(icon('mic'), ' Chwila…'); btnMic.classList.add('listening');
     stopSpeaking();
-    let r = await listen(target, { timeoutMs: s.autoAnswerSec * 1000 });
-    if (current.item.dir === 'pt2pl' && !r.text && !r.error) r = await listen('en-US', { timeoutMs: s.autoAnswerSec * 1000 });
+    const onReady = () => btnMic.replaceChildren(icon('mic'), ' Mów teraz');
+    let r = await listen(target, { timeoutMs: s.autoAnswerSec * 1000, onReady });
+    if (current.item.dir === 'pt2pl' && !r.text && !r.error) r = await listen('en-US', { timeoutMs: s.autoAnswerSec * 1000, onReady });
     btnMic.replaceChildren(icon('mic'), ' Powiedz'); btnMic.classList.remove('listening');
     if (!r.text) { heard.textContent = sttErrorPl(r.error) || 'Nic nie usłyszałem — spróbuj jeszcze raz.'; return; }
     const b = bestScore([r.text, ...r.alternatives], accepted);

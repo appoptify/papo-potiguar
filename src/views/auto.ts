@@ -104,8 +104,7 @@ const auto: View = async (root, params) => {
 
     async function listenFor(lang: SttLang, ms: number) {
       controller = new AbortController();
-      mic(true);
-      const r = await listen(lang, { timeoutMs: ms, signal: controller.signal, onInterim: (t) => { info.textContent = '… ' + t; } });
+      const r = await listen(lang, { timeoutMs: ms, signal: controller.signal, onReady: () => mic(true), onInterim: (t) => { info.textContent = '… ' + t; } });
       mic(false); info.textContent = '';
       controller = null;
       const verdict = judgeStt(r);
