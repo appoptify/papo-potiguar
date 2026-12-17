@@ -23,7 +23,7 @@ export function gamePool(words: Word[], introduced: Set<string>, n: number, rng:
 
 /** Dystraktory: inne słówka, najlepiej tego samego rodzaju i o różnym znaczeniu. */
 export function distractors(target: Word, all: Word[], k: number, rng: Rng = Math.random): Word[] {
-  const differ = (w: Word) => w.id !== target.id && normalize(w.pl) !== normalize(target.pl) && normalize(w.pt) !== normalize(target.pt);
+  const differ = (w: Word) => w.id !== target.id && normalize(w.n) !== normalize(target.n) && normalize(w.t) !== normalize(target.t);
   const same = shuffle(all.filter((w) => differ(w) && w.kind === target.kind && Math.abs(w.rank - target.rank) < 300), rng);
   const rest = shuffle(all.filter((w) => differ(w) && !same.includes(w)), rng);
   return [...same, ...rest].slice(0, k);
@@ -34,8 +34,8 @@ export interface MatchRound { left: { id: string; text: string }[]; right: { id:
 export function makeMatch(pool: Word[], n = 6, rng: Rng = Math.random): MatchRound {
   const ws = pool.slice(0, n);
   return {
-    left: shuffle(ws.map((w) => ({ id: w.id, text: w.pt })), rng),
-    right: shuffle(ws.map((w) => ({ id: w.id, text: w.pl })), rng),
+    left: shuffle(ws.map((w) => ({ id: w.id, text: w.t })), rng),
+    right: shuffle(ws.map((w) => ({ id: w.id, text: w.n })), rng),
   };
 }
 
@@ -48,12 +48,12 @@ export function makeQuiz(pool: Word[], all: Word[], n = 8, rng: Rng = Math.rando
 // ---------- 3. Ułóż zdanie ----------
 export interface ScrambleItem { word: Word; tokens: string[]; answer: string[] }
 export const tokenize = (s: string) => s.replace(/([,.!?…])/g, ' ').split(/\s+/).filter(Boolean);
-const PROPER = /^(Natal|Brasil|Polônia|Radek|Ponta|Recife|Fortaleza|Deus|Maria|João|Pipa|Rio|São|Nordeste|Genipabu)$/;
+const PROPER = /^(Natal|Brasil|Polônia|Radek|Ponta|Recife|Fortaleza|Deus|Maria|João|Pipa|Rio|São|Nordeste|Genipabu|Marina|Wrocław|Wrocławiu|Wrocławia|Polska|Polsce|Polski|Brazylia|Brazylii|Kraków|Krakowie|Warszawa|Warszawie|Odra|Odrze|Rynek|Rynku|Bóg|Boże|Kasia|Tomek|Ola|Bartek|Wigilia|Wigilię|Wielkanoc|Śląsk)$/;
 export function makeScramble(pool: Word[], n = 5, rng: Rng = Math.random): ScrambleItem[] {
   const ids = new Set<string>();
-  const ok = pool.filter((w) => { const t = tokenize(w.ex_pt); if (ids.has(w.id)) return false; ids.add(w.id); return t.length >= 3 && t.length <= 9; });
+  const ok = pool.filter((w) => { const t = tokenize(w.ex_t); if (ids.has(w.id)) return false; ids.add(w.id); return t.length >= 3 && t.length <= 9; });
   return ok.slice(0, n).map((w) => {
-    const answer = tokenize(w.ex_pt);
+    const answer = tokenize(w.ex_t);
     // Wielka litera na początku zdradzałaby pierwsze słowo — zmniejszamy (poza nazwami własnymi).
     if (answer[0] && !PROPER.test(answer[0])) answer[0] = answer[0].charAt(0).toLowerCase() + answer[0].slice(1);
     let tokens = shuffle(answer, rng);
@@ -68,15 +68,15 @@ export const scrambleCorrect = (picked: string[], answer: string[]) => normalize
 export interface ClozeItem { word: Word; before: string; after: string; gap: string; options: string[] }
 /** Szuka w zdaniu formy słówka; zwraca null, gdy nie da się jej jednoznacznie wyciąć. */
 export function findGap(w: Word): { before: string; gap: string; after: string } | null {
-  const forms = [...w.accept_pt].map((f) => f.replace(/[?!.,]/g, '').trim()).filter((f) => f.length >= 2).sort((a, b) => b.length - a.length);
-  const lower = w.ex_pt.toLowerCase();
+  const forms = [...w.accept_t].map((f) => f.replace(/[?!.,]/g, '').trim()).filter((f) => f.length >= 2).sort((a, b) => b.length - a.length);
+  const lower = w.ex_t.toLowerCase();
   for (const f of forms) {
     const i = lower.indexOf(f.toLowerCase());
     if (i < 0) continue;
     const pre = lower[i - 1], post = lower[i + f.length];
     const boundary = (c?: string) => !c || !/[\p{L}]/u.test(c);
     if (!boundary(pre) || !boundary(post)) continue;
-    return { before: w.ex_pt.slice(0, i), gap: w.ex_pt.slice(i, i + f.length), after: w.ex_pt.slice(i + f.length) };
+    return { before: w.ex_t.slice(0, i), gap: w.ex_t.slice(i, i + f.length), after: w.ex_t.slice(i + f.length) };
   }
   return null;
 }
@@ -91,7 +91,7 @@ export function makeCloze(pool: Word[], all: Word[], n = 6, rng: Rng = Math.rand
     if (!g) continue;
     const cap = /^\p{Lu}/u.test(g.gap);
     const opts = distractors(w, all, 3, rng).map((d) => {
-      const t = d.pt.split(' / ')[0].replace(/[?!¿¡,.]/g, '').replace(/\s*\(.*?\)\s*/g, ' ').trim();
+      const t = d.t.split(' / ')[0].replace(/[?!¿¡,.]/g, '').replace(/\s*\(.*?\)\s*/g, ' ').trim();
       return cap ? t.charAt(0).toUpperCase() + t.slice(1) : t;
     });
     out.push({ word: w, ...g, options: shuffle([g.gap, ...opts], rng) });
@@ -100,16 +100,16 @@ export function makeCloze(pool: Word[], all: Word[], n = 6, rng: Rng = Math.rand
 }
 
 // ---------- 5. Prawda czy fałsz ----------
-export interface TFItem { pt: Word; shownPl: string; isTrue: boolean }
+export interface TFItem { w: Word; shown: string; isTrue: boolean }
 export function makeTrueFalse(pool: Word[], all: Word[], n = 10, rng: Rng = Math.random): TFItem[] {
   return pool.slice(0, n).map((w) => {
     const isTrue = rng() < 0.5;
-    return { pt: w, shownPl: isTrue ? w.pl : distractors(w, all, 1, rng)[0].pl, isTrue };
+    return { w, shown: isTrue ? w.n : distractors(w, all, 1, rng)[0].n, isTrue };
   });
 }
 
 // ---------- 6. Dyktando ----------
 export const DICTATION_THRESHOLD = 0.8;
 export function dictationScore(typed: string, w: Word): number {
-  return Math.max(...w.accept_pt.map((a) => similarity(typed, a)));
+  return Math.max(...w.accept_t.map((a) => similarity(typed, a)));
 }

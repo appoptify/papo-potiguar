@@ -1,4 +1,5 @@
 import { clear } from './lib/dom';
+import { rm } from './lib/course';
 
 export type Cleanup = (() => void) | void;
 export type View = (root: HTMLElement, params: URLSearchParams) => Cleanup | Promise<Cleanup>;
@@ -26,7 +27,7 @@ export async function render(root: HTMLElement) {
   catch {
     // Brak pliku po aktualizacji apki — jednorazowe przeładowanie.
     if (!sessionStorage.getItem('papo.reloaded')) { sessionStorage.setItem('papo.reloaded', '1'); location.reload(); return; }
-    root.textContent = 'Nie udało się wczytać ekranu. Sprawdź internet i odśwież.';
+    root.textContent = rm('Nie udało się wczytać ekranu. Sprawdź internet i odśwież.', 'Não deu para abrir a tela. Confira a internet e recarregue.');
     return;
   }
   sessionStorage.removeItem('papo.reloaded');

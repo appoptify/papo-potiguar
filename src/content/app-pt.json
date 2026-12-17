@@ -1,0 +1,50 @@
+{
+ "greetings": [
+  [
+   "Oi, Radek! Bora estudar?",
+   "oj, HA-dek! BO-ra esz-tu-DA(h)?",
+   "Cześć, Radek! Uczymy się?"
+  ],
+  [
+   "E aí, Radek, tudo massa?",
+   "i a-I, HA-dek, TU-du MA-sa?",
+   "Siema, Radek, wszystko super?"
+  ],
+  [
+   "Oxe, Radek! Bora pro português?",
+   "O-szi, HA-dek! BO-ra pru poh-tu-GEJS?",
+   "Ej, Radek! Lecimy z portugalskim?"
+  ],
+  [
+   "Bom dia, meu rei! Vamos lá?",
+   "bõ DI-a, mew hej! VÃ-mus la?",
+   "Dzień dobry, królu! Lecimy?"
+  ],
+  [
+   "Eita, Radek! Hoje tem papo novo.",
+   "EJ-ta, HA-dek! O-żi tẽj PA-pu NO-vu.",
+   "O, Radek! Dziś nowa pogadanka."
+  ]
+ ],
+ "praise": [
+  "Isso!",
+  "Arretado!",
+  "Massa!",
+  "Tá massa, visse?",
+  "Muito bem!",
+  "Boa!"
+ ],
+ "oops": [
+  "Oxe, quase!",
+  "Quase!",
+  "Bora de novo."
+ ],
+ "say": {
+  "start": "Bora! Começamos.",
+  "resume": "Bora!",
+  "micOk": "Massa! Te ouvi.",
+  "tenMin": "Mais dez minutos. Tá indo bem!",
+  "end": "Fim! Tá massa, visse?",
+  "warmup": "Oi, Radek! Bora esquentar?"
+ }
+}

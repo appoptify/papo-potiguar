@@ -1,9 +1,9 @@
 import { describe, it, expect } from 'vitest';
 import words from '../public/data/words.json';
-import type { Word } from '../src/lib/types';
+import { toWord } from '../src/lib/data';
 import { gamePool, makeMatch, makeQuiz, makeScramble, scrambleCorrect, makeCloze, findGap, makeTrueFalse, dictationScore, DICTATION_THRESHOLD, distractors } from '../src/lib/games';
 
-const W = words as Word[];
+const W = (words as Record<string, unknown>[]).map(toWord);
 let seed = 42;
 const rng = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
 
@@ -24,12 +24,12 @@ describe('mini-gry', () => {
       expect(q.options).toHaveLength(4);
       expect(new Set(q.options.map((o) => o.id)).size).toBe(4);
       expect(q.options.some((o) => o.id === q.answerId)).toBe(true);
-      expect(new Set(q.options.map((o) => o.pl)).size).toBe(4);
+      expect(new Set(q.options.map((o) => o.n)).size).toBe(4);
     }
   });
   it('dystraktory nie mają tego samego znaczenia', () => {
     const w = W[4];
-    for (const d of distractors(w, W, 3, rng)) expect(d.pl).not.toBe(w.pl);
+    for (const d of distractors(w, W, 3, rng)) expect(d.n).not.toBe(w.n);
   });
   it('ułóż zdanie: te same słowa, ocena bez akcentów', () => {
     for (const s of makeScramble(W.slice(0, 50), 5, rng)) {
@@ -42,7 +42,7 @@ describe('mini-gry', () => {
     const items = makeCloze(W.slice(0, 200), W, 50, rng);
     expect(items.length).toBeGreaterThan(30);
     for (const c of items) {
-      expect(c.before + c.gap + c.after).toBe(c.word.ex_pt);
+      expect(c.before + c.gap + c.after).toBe(c.word.ex_t);
       expect(c.options).toContain(c.gap);
       expect(c.options).toHaveLength(4);
     }
@@ -53,11 +53,11 @@ describe('mini-gry', () => {
   });
   it('prawda/fałsz: fałszywe pary mają inne znaczenie', () => {
     for (const t of makeTrueFalse(W.slice(0, 30), W, 20, rng)) {
-      if (t.isTrue) expect(t.shownPl).toBe(t.pt.pl); else expect(t.shownPl).not.toBe(t.pt.pl);
+      if (t.isTrue) expect(t.shown).toBe(t.w.n); else expect(t.shown).not.toBe(t.w.n);
     }
   });
   it('dyktando: literówka w akcencie przechodzi, inne słowo nie', () => {
-    const obrigado = W.find((w) => w.pt === 'obrigado')!;
+    const obrigado = W.find((w) => w.t === 'obrigado')!;
     expect(dictationScore('obrigado', obrigado)).toBe(1);
     expect(dictationScore('obrigadu', obrigado)).toBeGreaterThanOrEqual(DICTATION_THRESHOLD);
     expect(dictationScore('cerveja', obrigado)).toBeLessThan(DICTATION_THRESHOLD);

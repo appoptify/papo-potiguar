@@ -5,7 +5,8 @@ import type { View } from '../router';
 import * as store from '../lib/store';
 import { loadWords, loadLessons, wordById } from '../lib/data';
 import { AutoPlan, detectCommand, type AutoItem } from '../lib/auto-plan';
-import { sayPt, sayPtSlow, sayPl, sayEn } from '../lib/voice';
+import { sayT, sayTSlow, sayN, sayEn } from '../lib/voice';
+import { course, rm } from '../lib/course';
 import { speak, stopSpeaking, unlockSpeech } from '../lib/tts';
 import { playSound, unlockAudio, stopAudio } from '../lib/audio';
 import { listen, sttSupported, getSttStatus, setSttStatus, judgeStt, type SttLang } from '../lib/stt';
@@ -17,14 +18,14 @@ import type { Dir, Lesson } from '../lib/types';
 const SESSION_SOFT_MAX_MS = 50 * 60_000;
 const ANNOUNCE_EVERY_MS = 10 * 60_000;
 const MAX_ERR_STREAK = 3;      // CLAUDE.md 13: maks. 3 restarty rozpoznawania z rzędu bez wyniku
-const PRAISE = ['Isso!', 'Arretado!', 'Massa!', 'Tá massa, visse?', 'Muito bem!', 'Boa!'];
-const OOPS = ['Oxe, quase!', 'Quase!', 'Bora de novo.'];
 const pick = <T>(a: T[]) => a[Math.floor(Math.random() * a.length)];
 
 const auto: View = async (root, params) => {
   await store.load();
   const [words, lessons] = await Promise.all([loadWords(), loadLessons()]);
   const s = store.getSettings();
+  const C = course();
+  const T = C.content;
   const standalone = isStandalone();
   const sttStatus = getSttStatus();
   const micPossible = sttSupported() && !s.autoListenOnly;
@@ -41,21 +42,21 @@ const auto: View = async (root, params) => {
   const due = store.dueCards(s.autoDir).length;
   const newCount = store.newLeftToday();
   const warnSafari = standalone && isIOS() && sttStatus !== 'ok' && micPossible;
-  const modeToggle = h('label', { class: 'field toggle auto-toggle' }, h('span', null, 'Tryb słuchania', h('small', { class: 'hint' }, 'bez mikrofonu i oceniania — apka robi pauzę na Twoją odpowiedź')),
+  const modeToggle = h('label', { class: 'field toggle auto-toggle' }, h('span', null, rm('Tryb słuchania', 'Modo só ouvir'), h('small', { class: 'hint' }, rm('bez mikrofonu i oceniania — apka robi pauzę na Twoją odpowiedź', 'sem microfone e sem avaliação — o app faz uma pausa para você responder'))),
     h('input', { type: 'checkbox', checked: listenOnly, disabled: !micPossible && !s.autoListenOnly ? true : undefined, onchange: (e: Event) => { listenOnly = (e.target as HTMLInputElement).checked; } }));
 
   root.append(h('main', { class: 'page auto-start' },
-    h('header', { class: 'topbar' }, h('a', { href: '#/', class: 'back', 'aria-label': 'Wróć' }, '←'), h('h1', null, 'Tryb Auto')),
-    h('p', { class: 'auto-summary' }, `Dziś: ${due} powtórek · ${newCount} nowych słówek${store.isReviewDay() ? ' (dzień powtórki)' : ''}`),
+    h('header', { class: 'topbar' }, h('a', { href: '#/', class: 'back', 'aria-label': rm('Wróć', 'Voltar') }, '←'), h('h1', null, rm('Tryb Auto', 'Modo Auto'))),
+    h('p', { class: 'auto-summary' }, rm(`Dziś: ${due} powtórek · ${newCount} nowych słówek${store.isReviewDay() ? ' (dzień powtórki)' : ''}`, `Hoje: ${due} revisões · ${newCount} palavras novas${store.isReviewDay() ? ' (dia de revisão)' : ''}`)),
     warnSafari ? h('div', { class: 'banner warn' },
-      h('div', null, h('strong', null, sttStatus === 'fail' ? 'Rozpoznawanie mowy nie działa w trybie ekranu głównego.' : 'Na iPhonie rozpoznawanie mowy może nie działać z ekranu głównego.'),
-        h('p', null, 'Na iPhonie otwórz tryb Auto w Safari — albo jedź w trybie słuchania.')),
-      h('a', { class: 'btn small yellow', href: safariUrl('#/auto') }, 'Otwórz w Safari')) : null,
-    !sttSupported() ? h('p', { class: 'hint' }, 'Ta przeglądarka nie ma rozpoznawania mowy — będzie tryb słuchania.') : null,
-    h('button', { class: 'auto-go', 'aria-label': 'Start', onclick: () => start() }, h('span', null, 'Start')),
-    h('p', { class: 'hint center' }, 'Stuknij Start na postoju. Potem wszystko głosem. Komendy: „pauza”, „dalej”, „powtórz”, „nie wiem”, „koniec”.'),
+      h('div', null, h('strong', null, sttStatus === 'fail' ? rm('Rozpoznawanie mowy nie działa w trybie ekranu głównego.', 'O reconhecimento de fala não funciona no app da tela inicial.') : rm('Na iPhonie rozpoznawanie mowy może nie działać z ekranu głównego.', 'No iPhone o reconhecimento de fala pode não funcionar pela tela inicial.')),
+        h('p', null, rm('Na iPhonie otwórz tryb Auto w Safari — albo jedź w trybie słuchania.', 'No iPhone abra o Modo Auto no Safari — ou use o modo só ouvir.'))),
+      h('a', { class: 'btn small yellow', href: safariUrl('#/auto') }, rm('Otwórz w Safari', 'Abrir no Safari'))) : null,
+    !sttSupported() ? h('p', { class: 'hint' }, rm('Ta przeglądarka nie ma rozpoznawania mowy — będzie tryb słuchania.', 'Este navegador não reconhece fala — vai ser o modo só ouvir.')) : null,
+    h('button', { class: 'auto-go', 'aria-label': rm('Start', 'Começar'), onclick: () => start() }, h('span', null, rm('Start', 'Começar'))),
+    h('p', { class: 'hint center' }, rm('Stuknij Start na postoju. Potem wszystko głosem. Komendy: „pauza”, „dalej”, „powtórz”, „nie wiem”, „koniec”.', 'Toque em Começar com o carro parado. Depois tudo é por voz. Comandos: „pausa”, „continua”, „repete”, „não sei”, „fim”.')),
     modeToggle,
-    h('p', { class: 'hint center' }, 'Ekran nie powinien gasnąć. Jeśli gaśnie — ustaw Ustawienia → Ekran i jasność → Autoblokada → Nigdy na czas jazdy.'),
+    h('p', { class: 'hint center' }, rm('Ekran nie powinien gasnąć. Jeśli gaśnie — ustaw Ustawienia → Ekran i jasność → Autoblokada → Nigdy na czas jazdy.', 'A tela não deve apagar. Se apagar — Ajustes → Tela e Brilho → Bloqueio Automático → Nunca, durante a viagem.')),
   ));
 
   // ---------- sesja ----------
@@ -65,15 +66,15 @@ const auto: View = async (root, params) => {
     document.body.classList.add('auto-running');
     const awake = await keepAwake();
 
-    const phaseEl = h('div', { class: 'auto-phase' }, 'Start');
-    const wordEl = h('div', { class: 'auto-word' }, 'Bora!');
+    const phaseEl = h('div', { class: 'auto-phase' }, rm('Start', 'Começo'));
+    const wordEl = h('div', { class: 'auto-word' }, T.say.resume);
     const subEl = h('div', { class: 'auto-sub' }, '');
     const micEl = h('div', { class: 'auto-mic', 'aria-hidden': 'true' }, icon('mic'));
     const barFill = h('div', { class: 'bar-fill' });
     const info = h('div', { class: 'auto-info', 'aria-live': 'polite' }, '');
-    const resumeBtn = h('button', { class: 'auto-go resume hidden', 'aria-label': 'Wznów' }, h('span', null, 'Wznów'));
-    const pauseBtn = h('button', { class: 'btn small', onclick: () => { pauseRequested = true; controller?.abort(); } }, icon('pause'), ' Pauza');
-    const endBtn = h('button', { class: 'btn small coral', onclick: () => { endRequested = true; controller?.abort(); } }, icon('stop'), ' Koniec');
+    const resumeBtn = h('button', { class: 'auto-go resume hidden', 'aria-label': rm('Wznów', 'Continuar') }, h('span', null, rm('Wznów', 'Continuar')));
+    const pauseBtn = h('button', { class: 'btn small', onclick: () => { pauseRequested = true; controller?.abort(); } }, icon('pause'), rm(' Pauza', ' Pausa'));
+    const endBtn = h('button', { class: 'btn small coral', onclick: () => { endRequested = true; controller?.abort(); } }, icon('stop'), rm(' Koniec', ' Fim'));
     clear(root);
     root.append(h('main', { class: 'page auto-run' },
       h('div', { class: 'auto-head' }, phaseEl, h('div', { class: 'bar' }, barFill)),
@@ -118,35 +119,35 @@ const auto: View = async (root, params) => {
 
     async function micFailed() {
       listenOnly = true;
-      phaseEl.textContent = 'Tryb słuchania';
-      await sayPl('Rozpoznawanie mowy nie odpowiada. Przechodzę w tryb słuchania: mów odpowiedź na głos, a ja podam poprawną.');
+      phaseEl.textContent = rm('Tryb słuchania', 'Modo só ouvir');
+      await sayN(rm('Rozpoznawanie mowy nie odpowiada. Przechodzę w tryb słuchania: mów odpowiedź na głos, a ja podam poprawną.', 'O reconhecimento de fala não responde. Vou para o modo só ouvir: fale a resposta em voz alta e eu digo a certa.'));
     }
 
     async function waitResume(): Promise<void> {
       pauseRequested = false;
-      phaseEl.textContent = 'Pauza';
-      setWord('Pauza', listenOnly ? 'Stuknij „Wznów” na postoju' : 'Powiedz „dalej”');
+      phaseEl.textContent = rm('Pauza', 'Pausa');
+      setWord(rm('Pauza', 'Pausa'), listenOnly ? rm('Stuknij „Wznów” na postoju', 'Toque em „Continuar” com o carro parado') : rm('Powiedz „dalej”', 'Diga „continua”'));
       resumeBtn.classList.remove('hidden');
       let resolveTap: () => void = () => {};
       const tapped = new Promise<void>((r) => { resolveTap = r; });
       resumeBtn.onclick = () => { unlockAudio(); controller?.abort(); resolveTap(); };
-      await sayPl(listenOnly ? 'Pauza. Stuknij „Wznów”, gdy będziesz na postoju.' : 'Pauza. Powiedz „dalej”, żeby wrócić.');
+      await sayN(listenOnly ? rm('Pauza. Stuknij „Wznów”, gdy będziesz na postoju.', 'Pausa. Toque em continuar quando estiver parada.') : rm('Pauza. Powiedz „dalej”, żeby wrócić.', 'Pausa. Diga continua para voltar.'));
       let tappedFlag = false;
       tapped.then(() => { tappedFlag = true; });
       if (!listenOnly) {
         let errs = 0;
         for (let i = 0; i < 40 && alive && !tappedFlag && !endRequested; i++) {
-          const r = await listenFor('pl-PL', 8000);
+          const r = await listenFor(C.nat, 8000);
           const cmd = detectCommand([r.text, ...r.alternatives], true);
           if (cmd === 'resume') break;
           if (cmd === 'end') { endRequested = true; break; }
-          if (r.error && !['no-speech', 'aborted'].includes(r.error)) { if (++errs >= MAX_ERR_STREAK) { await sayPl('Nie słyszę komend. Stuknij „Wznów” na postoju.'); await tapped; break; } }
+          if (r.error && !['no-speech', 'aborted'].includes(r.error)) { if (++errs >= MAX_ERR_STREAK) { await sayN(rm('Nie słyszę komend. Stuknij „Wznów” na postoju.', 'Não estou ouvindo os comandos. Toque em continuar com o carro parado.')); await tapped; break; } }
           else errs = 0;
-          if (i === 39) { await sayPl('Czekam. Stuknij „Wznów” na postoju.'); await tapped; }
+          if (i === 39) { await sayN(rm('Czekam. Stuknij „Wznów” na postoju.', 'Estou esperando. Toque em continuar com o carro parado.')); await tapped; }
         }
       } else await tapped;
       resumeBtn.classList.add('hidden');
-      if (alive && !endRequested) await sayPt('Bora!');
+      if (alive && !endRequested) await sayT(T.say.resume);
     }
 
     async function ask(prompt: () => Promise<void>, lang: SttLang, accepted: string[]): Promise<{ ok: boolean; heard: string; skipped?: boolean }> {
@@ -178,9 +179,9 @@ const auto: View = async (root, params) => {
     async function feedback(ok: boolean, heard: string, lang: SttLang) {
       if (listenOnly) return;
       await playSound(ok ? 'ok' : 'err');
-      if (ok) { if (Math.random() < 0.3) await sayPt(pick(PRAISE)); }
-      else if (heard) { await sayPl('Usłyszałem:'); await speak(heard, lang); }
-      else if (Math.random() < 0.3) await sayPt(pick(OOPS));
+      if (ok) { if (Math.random() < 0.3) await sayT(pick(T.praise)); }
+      else if (heard) { await sayN(rm('Usłyszałem:', 'Eu ouvi:')); await speak(heard, lang); }
+      else if (Math.random() < 0.3) await sayT(pick(T.oops));
     }
 
     async function doWord(item: Extract<AutoItem, { wordId: string }>) {
@@ -188,33 +189,33 @@ const auto: View = async (root, params) => {
       if (!w) return;
       const dir: Dir = item.dir;
       if (item.type === 'intro') {
-        phaseEl.textContent = 'Nowe słówko';
+        phaseEl.textContent = rm('Nowe słówko', 'Palavra nova');
         await store.introduce(w.id, true); newDone++;
-        setWord(w.pt, `${w.pl} · ${w.en}`, 'pt-BR');
-        await sayPl(w.pl); if (s.autoReadEnglish) await sayEn(w.en);
-        await sayPt(w.pt, w.audio); await sleep(2000);       // shadowing: normalnie, potem wolniej
-        await sayPtSlow(w.pt, w.slow_audio); await sleep(1800);
-        if (s.autoExamples) { await sayPt(w.ex_pt, w.ex_audio); await sayPl(w.ex_pl); }
+        setWord(w.t, `${w.n} · ${w.en}`, C.tgt);
+        await sayN(w.n); if (s.autoReadEnglish) await sayEn(w.en);
+        await sayT(w.t, w.audio); await sleep(2000);       // shadowing: normalnie, potem wolniej
+        await sayTSlow(w.t, w.slow_audio); await sleep(1800);
+        if (s.autoExamples) { await sayT(w.ex_t, w.ex_audio); await sayN(w.ex_n); }
         plan.introduced(w.id, Date.now());
         return;
       }
-      phaseEl.textContent = item.type === 'review' ? 'Powtórki' : item.type === 'hard' ? 'Trudne z dziś' : 'Pytanie';
+      phaseEl.textContent = item.type === 'review' ? rm('Powtórki', 'Revisões') : item.type === 'hard' ? rm('Trudne z dziś', 'Difíceis de hoje') : rm('Pytanie', 'Pergunta');
       const pl2pt = dir === 'pl2pt';
-      setWord(pl2pt ? w.pl : w.pt, pl2pt ? w.en : '', pl2pt ? 'pl' : 'pt-BR');
+      setWord(pl2pt ? w.n : w.t, pl2pt ? w.en : '', pl2pt ? C.nat : C.tgt);
       const res = pl2pt
-        ? await ask(async () => { await sayPl(w.pl); if (s.autoReadEnglish) await sayEn(w.en); }, 'pt-BR', w.accept_pt)
-        : await ask(() => sayPt(w.pt, w.audio), 'pl-PL', [...w.accept_pl, ...w.accept_en]);
+        ? await ask(async () => { await sayN(w.n); if (s.autoReadEnglish) await sayEn(w.en); }, C.tgt, w.accept_t)
+        : await ask(() => sayT(w.t, w.audio), C.nat, [...w.accept_n, ...w.accept_en]);
       if (res.skipped) return;
-      await feedback(res.ok, res.heard, pl2pt ? 'pt-BR' : 'pl-PL');
+      await feedback(res.ok, res.heard, pl2pt ? C.tgt : C.nat);
       // Zawsze poprawna odpowiedź + shadowing
-      setWord(w.pt, `${w.pl} · ${w.en}`, 'pt-BR');
+      setWord(w.t, `${w.n} · ${w.en}`, C.tgt);
       if (pl2pt) {
-        await sayPt(w.pt, w.audio); await sleep(2000);
-        if (!res.ok && !listenOnly) { await sayPtSlow(w.pt, w.slow_audio); await sleep(1800); } // po błędzie jeszcze raz wolniej
+        await sayT(w.t, w.audio); await sleep(2000);
+        if (!res.ok && !listenOnly) { await sayTSlow(w.t, w.slow_audio); await sleep(1800); } // po błędzie jeszcze raz wolniej
       }
-      else { await sayPl(w.pl); if (s.autoReadEnglish) await sayEn(w.en); await sayPt(w.pt, w.audio); await sleep(1800); }
+      else { await sayN(w.n); if (s.autoReadEnglish) await sayEn(w.en); await sayT(w.t, w.audio); await sleep(1800); }
       const withExample = s.autoExamples && (item.type === 'review' || (item.type === 'test' && item.step === 0) || !res.ok);
-      if (withExample) { await sayPt(w.ex_pt, w.ex_audio); await sayPl(w.ex_pl); }
+      if (withExample) { await sayT(w.ex_t, w.ex_audio); await sayN(w.ex_n); }
       if (listenOnly) await store.markHeard(w.id, dir);
       else {
         await store.grade(w.id, dir, res.ok);
@@ -226,43 +227,44 @@ const auto: View = async (root, params) => {
       const l: Lesson | undefined = lessons.find((x) => x.id === item.lessonId);
       const d = l?.drill[item.index];
       if (!l || !d) return;
-      phaseEl.textContent = 'Dryl: ' + l.pattern;
-      if (item.index === 0) { await sayPl('Teraz dryl wzorca.'); await sayPt(l.pattern.replace(/_+/g, '…')); }
-      setWord(d.pl, '', 'pl');
-      const res = await ask(() => sayPl(d.pl), 'pt-BR', [d.pt, ...(d.accept_pt || [])]);
+      phaseEl.textContent = rm('Dryl: ', 'Treino: ') + l.pattern;
+      if (item.index === 0) { await sayN(rm('Teraz dryl wzorca.', 'Agora o treino de frase.')); await sayT(l.pattern.replace(/_+/g, '…')); }
+      setWord(d.n, '', C.nat);
+      const res = await ask(() => sayN(d.n), C.tgt, [d.t, ...(d.accept_t || [])]);
       if (res.skipped) return;
-      await feedback(res.ok, res.heard, 'pt-BR');
-      setWord(d.pt, d.pl, 'pt-BR');
-      await sayPt(d.pt, d.audio); await sleep(1800);
+      await feedback(res.ok, res.heard, C.tgt);
+      setWord(d.t, d.n, C.tgt);
+      await sayT(d.t, d.audio); await sleep(1800);
       if (res.ok) okCount++; else if (!listenOnly) badCount++;
     }
 
     // ---------- start ----------
-    phaseEl.textContent = 'Start';
-    await sayPt('Bora! Começamos.');
-    if (!awake) await sayPl('Uwaga: ekran może zgasnąć. Ustaw autoblokadę na nigdy.');
-    await sayPl(`Dziś ${reviews.length + unpr.length} powtórek i ${newIds.length} nowych słówek. Komendy: pauza, powtórz, nie wiem, koniec.`);
+    phaseEl.textContent = rm('Start', 'Começo');
+    await sayT(T.say.start);
+    if (!awake) await sayN(rm('Uwaga: ekran może zgasnąć. Ustaw autoblokadę na nigdy.', 'Atenção: a tela pode apagar. Coloque o bloqueio automático em nunca.'));
+    await sayN(rm(`Dziś ${reviews.length + unpr.length} powtórek i ${newIds.length} nowych słówek. Komendy: pauza, powtórz, nie wiem, koniec.`, `Hoje são ${reviews.length + unpr.length} revisões e ${newIds.length} palavras novas. Comandos: pausa, repete, não sei, fim.`));
 
     if (!listenOnly && getSttStatus() !== 'ok') {
       // Realny test mikrofonu na starcie (SPEC 4.6).
-      setWord('Powiedz: „bora”', 'test mikrofonu');
-      await sayPl('Test mikrofonu. Powiedz: bora.');
+      const testWord = rm('bora', 'cześć');
+      setWord(rm(`Powiedz: „${testWord}”`, `Diga: „${testWord}”`), rm('test mikrofonu', 'teste do microfone'));
+      await sayN(rm('Test mikrofonu. Powiedz: bora.', 'Teste do microfone. Diga em polonês: oi.'));
       await playSound('bip');
-      const r = await listenFor('pt-BR', 5000);
+      const r = await listenFor(C.tgt, 5000);
       const v = judgeStt(r);
       if (v === 'fail') {
         setSttStatus('fail');
         await micFailed();
-        if (standalone && isIOS()) await sayPl('Następnym razem otwórz tryb Auto w Safari.');
-      } else if (v === 'ok') await sayPt('Massa! Te ouvi.');
-      else await sayPl('Nic nie usłyszałem, ale jedziemy dalej.');
+        if (standalone && isIOS()) await sayN(rm('Następnym razem otwórz tryb Auto w Safari.', 'Da próxima vez abra o Modo Auto no Safari.'));
+      } else if (v === 'ok') await sayT(T.say.micOk);
+      else await sayN(rm('Nic nie usłyszałem, ale jedziemy dalej.', 'Não ouvi nada, mas vamos em frente.'));
     }
 
     while (alive && !endRequested) {
       if (pauseRequested) { await waitResume(); continue; }
       const now = Date.now();
-      if (now - lastAnnounce >= ANNOUNCE_EVERY_MS) { lastAnnounce = now; await sayPt('Mais dez minutos. Tá indo bem!'); }
-      if (now - sessionStart > SESSION_SOFT_MAX_MS) { await sayPl('Minęło ponad 45 minut. Kończymy na dziś.'); break; }
+      if (now - lastAnnounce >= ANNOUNCE_EVERY_MS) { lastAnnounce = now; await sayT(T.say.tenMin); }
+      if (now - sessionStart > SESSION_SOFT_MAX_MS) { await sayN(rm('Minęło ponad 45 minut. Kończymy na dziś.', 'Já passaram mais de 45 minutos. Por hoje é só.')); break; }
       const item = plan.next(now);
       if (!item) break;
       if (item.type === 'drill') await doDrill(item); else await doWord(item);
@@ -274,15 +276,15 @@ const auto: View = async (root, params) => {
     if (!alive) return;
     const minutes = Math.round((Date.now() - sessionStart) / 60000);
     await store.logDay({ seconds: (Date.now() - sessionStart) / 1000 });
-    phaseEl.textContent = 'Fim!';
-    setWord('Fim! Tá massa!', listenOnly ? `${minutes} min · ${newDone} nowych` : `${minutes} min · dobrze ${okCount} · do poprawy ${badCount} · nowe ${newDone}`, 'pt-BR');
+    phaseEl.textContent = rm('Fim!', 'Koniec!');
+    setWord(T.say.end, listenOnly ? rm(`${minutes} min · ${newDone} nowych`, `${minutes} min · ${newDone} novas`) : rm(`${minutes} min · dobrze ${okCount} · do poprawy ${badCount} · nowe ${newDone}`, `${minutes} min · certas ${okCount} · para melhorar ${badCount} · novas ${newDone}`), C.tgt);
     resumeBtn.classList.add('hidden');
-    await sayPt('Fim! Tá massa, visse?');
-    await sayPl(listenOnly ? `Koniec sesji. ${minutes} minut, ${newDone} nowych słówek.` : `Koniec sesji. ${minutes} minut. Dobrze: ${okCount}. Do poprawy: ${badCount}. Nowe słówka: ${newDone}.`);
+    await sayT(T.say.end);
+    await sayN(listenOnly ? rm(`Koniec sesji. ${minutes} minut, ${newDone} nowych słówek.`, `Fim da sessão. ${minutes} minutos, ${newDone} palavras novas.`) : rm(`Koniec sesji. ${minutes} minut. Dobrze: ${okCount}. Do poprawy: ${badCount}. Nowe słówka: ${newDone}.`, `Fim da sessão. ${minutes} minutos. Certas: ${okCount}. Para melhorar: ${badCount}. Palavras novas: ${newDone}.`));
     releaseAwake();
     document.body.classList.remove('auto-running');
     clear(root.querySelector('.auto-foot')!);
-    root.querySelector('.auto-foot')!.append(h('a', { class: 'btn primary big', href: '#/' }, 'Na start'));
+    root.querySelector('.auto-foot')!.append(h('a', { class: 'btn primary big', href: '#/' }, rm('Na start', 'Início')));
   }
 
   return cleanup;

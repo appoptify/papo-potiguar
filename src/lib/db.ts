@@ -1,5 +1,8 @@
 /** Mała warstwa nad IndexedDB: magazyn kart SRS i magazyn klucz–wartość. */
-const DB_NAME = 'papo-potiguar';
+import { course } from './course';
+
+/** Każdy kurs ma własną bazę (Radek: papo-potiguar, Marina: papo-polaco). */
+const DB_NAME = course().db;
 const VERSION = 1;
 let dbp: Promise<IDBDatabase> | null = null;
 

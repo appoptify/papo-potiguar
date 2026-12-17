@@ -3,6 +3,7 @@ import { getAll, kvAll, replaceAll } from './db';
 import { makeBackup, backupFileName, parseBackup, summarize, type BackupFile } from './backup-format';
 import { setMeta, reset, load } from './store';
 import type { CardState } from './types';
+import { rm } from './course';
 
 export async function exportBackup(): Promise<'shared' | 'downloaded' | 'cancelled'> {
   const [cards, kv] = await Promise.all([getAll<CardState>('cards'), kvAll()]);
@@ -14,7 +15,7 @@ export async function exportBackup(): Promise<'shared' | 'downloaded' | 'cancell
   let result: 'shared' | 'downloaded' | 'cancelled' = 'downloaded';
   const nav = navigator as Navigator & { canShare?: (d: ShareData) => boolean };
   if (nav.share && nav.canShare?.({ files: [file] })) {
-    try { await nav.share({ files: [file], title: 'Papo Potiguar — kopia' }); result = 'shared'; }
+    try { await nav.share({ files: [file], title: rm('Papo Potiguar — kopia', 'Papo Polaco — backup') }); result = 'shared'; }
     catch (e) { if ((e as DOMException).name === 'AbortError') return 'cancelled'; result = download(blob, name); }
   } else result = download(blob, name);
   await setMeta({ lastBackupAt: now.getTime() });

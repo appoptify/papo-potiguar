@@ -3,9 +3,10 @@ import type { View } from '../router';
 import { isStandalone, isIOS, iosVersion, hasRecognition, hasSynthesis, hasWakeLock, appUrl, safariUrl, modeKey } from '../lib/env';
 import { playFile, playSound, unlockAudio } from '../lib/audio';
 import { speak, loadVoices, pickVoice, unlockSpeech, stopSpeaking, type Lang } from '../lib/tts';
-import { listen, judgeStt, setSttStatus, getSttStatus, sttErrorPl, listenLog, type SttLang } from '../lib/stt';
+import { listen, judgeStt, setSttStatus, getSttStatus, sttErrorText, listenLog, type SttLang } from '../lib/stt';
 import { keepAwake, releaseAwake, isAwake } from '../lib/wakelock';
 import { bestScore } from '../lib/grade';
+import { course, rm } from '../lib/course';
 
 /** Strona diagnostyczna /#/test (SPEC 6.2). */
 const test: View = (root) => {
@@ -40,15 +41,15 @@ const test: View = (root) => {
 
   // --- testy ---
   async function testMp3() {
-    setStatus('mp3', 'gra…');
+    setStatus('mp3', rm('gra…', 'tocando…'));
     const ok = await playFile('sounds/test.mp3');
-    setStatus('mp3', ok ? 'OK' : 'nie zagrało', ok);
+    setStatus('mp3', ok ? 'OK' : rm('nie zagrało', 'não tocou'), ok);
     note('MP3', ok ? 'OK' : 'BŁĄD');
   }
 
   async function testVoice(lang: Lang, text: string, id: string) {
     const v = await pickVoice(lang);
-    setStatus(id, `mówi… (${v ? v.name : 'brak głosu ' + lang})`);
+    setStatus(id, rm('mówi… (', 'falando… (') + (v ? v.name : rm('brak głosu ', 'sem voz ') + lang) + ')');
     const t0 = Date.now();
     await speak(text, lang);
     const ms = Date.now() - t0;
@@ -57,11 +58,11 @@ const test: View = (root) => {
   }
 
   async function testListen(lang: SttLang, id: string, prompt: string) {
-    setStatus(id, 'chwila… (włączam mikrofon)');
-    const r = await listen(lang, { timeoutMs: 5000, extendMs: 7000, onReady: () => setStatus(id, 'mów teraz: ' + prompt), onInterim: (t) => setStatus(id, '' + t) });
+    setStatus(id, rm('chwila… (włączam mikrofon)', 'espera… (ligando o microfone)'));
+    const r = await listen(lang, { timeoutMs: 5000, extendMs: 7000, onReady: () => setStatus(id, rm('mów teraz: ', 'fale agora: ') + prompt), onInterim: (t) => setStatus(id, '' + t) });
     const st = judgeStt(r);
     if (st !== 'unknown') setSttStatus(st);
-    const msg = r.text ? `„${r.text}”` + (r.alternatives.length > 1 ? ` (warianty: ${r.alternatives.slice(0, 4).join(' | ')})` : '') : sttErrorPl(r.error) || 'cisza (start: ' + (r.started ? 'tak' : 'nie') + ')';
+    const msg = r.text ? `„${r.text}”` + (r.alternatives.length > 1 ? ` (warianty: ${r.alternatives.slice(0, 4).join(' | ')})` : '') : sttErrorText(r.error) || rm('cisza (start: ', 'silêncio (início: ') + (r.started ? rm('tak', 'sim') : rm('nie', 'não')) + ')';
     setStatus(id, msg, st === 'ok' ? true : st === 'fail' ? false : undefined);
     note('Nasłuch ' + lang, `${st} ${msg}`);
   }
@@ -69,12 +70,12 @@ const test: View = (root) => {
   async function testWake() {
     if (isAwake()) { await releaseAwake(); setStatus('wake', 'zwolniony'); note('Wake Lock', 'zwolniony'); return; }
     const ok = await keepAwake();
-    setStatus('wake', ok ? 'AKTYWNY — ekran nie powinien gasnąć (odczekaj dłużej niż Autoblokada)' : 'niedostępny — ustaw Autoblokadę na „Nigdy” na czas jazdy', ok);
+    setStatus('wake', ok ? rm('AKTYWNY — ekran nie powinien gasnąć (odczekaj dłużej niż Autoblokada)', 'ATIVO — a tela não deve apagar (espere mais que o Bloqueio Automático)') : rm('niedostępny — ustaw Autoblokadę na „Nigdy” na czas jazdy', 'indisponível — coloque o Bloqueio Automático em „Nunca” durante a viagem'), ok);
     note('Wake Lock', ok ? 'OK' : 'niedostępny');
   }
 
   async function testMic() {
-    setStatus('mic', 'proszę o mikrofon…');
+    setStatus('mic', rm('proszę o mikrofon…', 'pedindo o microfone…'));
     try {
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
       const AC = window.AudioContext || (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext;
@@ -88,15 +89,15 @@ const test: View = (root) => {
       while (Date.now() < until) {
         an.getByteTimeDomainData(data);
         for (const d of data) peak = Math.max(peak, Math.abs(d - 128));
-        setStatus('mic', 'poziom: ' + '█'.repeat(Math.round(peak / 8)));
+        setStatus('mic', rm('poziom: ', 'nível: ') + '█'.repeat(Math.round(peak / 8)));
         await sleep(100);
       }
       stream.getTracks().forEach((t) => t.stop());
       ctx.close();
-      setStatus('mic', `OK, szczyt ${peak}/128`, peak > 3);
+      setStatus('mic', rm(`OK, szczyt ${peak}/128`, `OK, pico ${peak}/128`), peak > 3);
       note('Mikrofon', `OK szczyt ${peak}`);
     } catch (e) {
-      setStatus('mic', 'brak dostępu: ' + String(e), false);
+      setStatus('mic', rm('brak dostępu: ', 'sem acesso: ') + String(e), false);
       note('Mikrofon', 'BŁĄD ' + String(e));
     }
   }
@@ -104,22 +105,24 @@ const test: View = (root) => {
   /** Pełna pętla jak w Trybie Auto: PL → bip → nasłuch PT → ocena → odpowiedź PT. */
   async function testLoop(withMic: boolean) {
     const id = withMic ? 'loop' : 'loop2';
-    setStatus(id, 'trwa…');
-    await speak('dziękuję', 'pl-PL');
+    setStatus(id, rm('trwa…', 'rodando…'));
+    const C = course();
+    const answers = rm(['obrigado', 'obrigada'], ['dziękuję']);
+    await speak(rm('dziękuję', 'obrigada'), C.nat);
     await speak('thank you', 'en-US');
     await playSound('bip');
-    let verdict = 'tryb słuchania';
+    let verdict = rm('tryb słuchania', 'modo só ouvir');
     if (withMic) {
-      const r = await listen('pt-BR', { timeoutMs: 4000 });
-      const s = bestScore([r.text, ...r.alternatives], ['obrigado', 'obrigada']);
+      const r = await listen(C.tgt, { timeoutMs: 4000 });
+      const s = bestScore([r.text, ...r.alternatives], answers);
       const ok = s.score >= 0.7;
       await playSound(ok ? 'ok' : 'err');
-      verdict = r.text ? `usłyszałem „${r.text}” → ${Math.round(s.score * 100)}% ${ok ? '✓' : '✗'}` : `cisza/błąd: ${sttErrorPl(r.error) || 'brak wyniku'}`;
+      verdict = r.text ? rm('usłyszałem', 'ouvi') + ` „${r.text}” → ${Math.round(s.score * 100)}% ${ok ? '✓' : '✗'}` : rm('cisza/błąd: ', 'silêncio/erro: ') + (sttErrorText(r.error) || rm('brak wyniku', 'sem resultado'));
       const st = judgeStt(r); if (st !== 'unknown') setSttStatus(st);
     } else {
       await sleep(4000);
     }
-    await speak('obrigado', 'pt-BR');
+    await speak(answers[0], C.tgt);
     await sleep(1500);
     setStatus(id, verdict);
     note(withMic ? 'Pętla Auto (mikrofon)' : 'Pętla Auto (słuchanie)', verdict);
@@ -135,18 +138,18 @@ const test: View = (root) => {
   function showListenLog() {
     llogEl.textContent = listenLogLines().join('\n');
     llogEl.classList.remove('hidden');
-    setStatus('llog', `${listenLog().length} ostatnich (najnowsze na górze); „audio@ms” = po ilu ms mikrofon ruszył`);
+    setStatus('llog', rm(`${listenLog().length} ostatnich (najnowsze na górze); „audio@ms” = po ilu ms mikrofon ruszył`, `${listenLog().length} últimas (mais novas em cima); „audio@ms” = em quantos ms o microfone ligou`));
   }
 
   function report(): string {
-    return ['Papo Potiguar — wyniki testu', `Adres: ${location.href}`, `UA: ${navigator.userAgent}`, '',
+    return [rm('Papo Potiguar', 'Papo Polaco') + ' — wyniki testu', `Adres: ${location.href}`, `UA: ${navigator.userAgent}`, '',
       ...Object.entries(results).map(([k, v]) => `${k}: ${v}`), '', 'Ostatnie nasłuchy:', ...listenLogLines()].join('\n');
   }
 
   async function copyReport() {
     const text = report();
-    try { await navigator.clipboard.writeText(text); setStatus('copy', 'skopiowano — wklej Claude’owi', true); }
-    catch { setStatus('copy', 'nie udało się skopiować — zrób zrzut ekranu', false); }
+    try { await navigator.clipboard.writeText(text); setStatus('copy', rm('skopiowano — wklej Claude’owi', 'copiado — mande para o Radek'), true); }
+    catch { setStatus('copy', rm('nie udało się skopiować — zrób zrzut ekranu', 'não deu para copiar — tire um print'), false); }
   }
 
   async function voicesList() {
@@ -160,47 +163,47 @@ const test: View = (root) => {
 
   root.append(
     h('main', { class: 'page test-page', onpointerdown: unlock },
-      h('header', { class: 'topbar' }, h('a', { href: '#/', class: 'back', 'aria-label': 'Wróć' }, '←'), h('h1', null, 'Test dźwięku i mikrofonu')),
+      h('header', { class: 'topbar' }, h('a', { href: '#/', class: 'back', 'aria-label': rm('Wróć', 'Voltar') }, '←'), h('h1', null, rm('Test dźwięku i mikrofonu', 'Teste de som e microfone'))),
       h('section', { class: 'card-box' },
-        h('h2', null, 'Środowisko'),
+        h('h2', null, rm('Środowisko', 'Ambiente')),
         h('dl', { class: 'env' }, ...env.flatMap(([k, v]) => [h('dt', null, k), h('dd', null, v)])),
         h('p', { class: 'hint' }, 'Rozpoznawanie mowy na iPhonie wymaga włączonego Siri i Dyktowania: Ustawienia → Ogólne → Klawiatura → „Włącz dyktowanie” oraz Ustawienia → Siri. Pierwszy nasłuch zapyta o zgodę na mikrofon i rozpoznawanie mowy — zezwól.'),
       ),
       h('section', { class: 'card-box' },
-        h('h2', null, '1. Dźwięk'),
-        row('Odtwórz plik MP3', 'mp3', btn('▶︎ MP3', testMp3)),
-        row('Bip / dobrze / źle', 'snd', btn('bip', () => playSound('bip')), btn('✓', () => playSound('ok')), btn('✗', () => playSound('err'))),
-        row('Głos PL (iOS)', 'pl', btn('PL', () => testVoice('pl-PL', 'Dzień dobry, Radek. Zaczynamy naukę.', 'pl'))),
-        row('Głos EN (iOS)', 'en', btn('EN', () => testVoice('en-US', 'Good morning. Let us start.', 'en'))),
-        row('Głos PT (tymczasowy lektor)', 'pt', btn('PT', () => testVoice('pt-BR', 'Oxe, tudo bom? Bora pra praia!', 'pt'))),
-        row('Lista głosów', 'voices', btn('pokaż', voicesList)),
+        h('h2', null, rm('1. Dźwięk', '1. Som')),
+        row(rm('Odtwórz plik MP3', 'Tocar um MP3'), 'mp3', btn('▶︎ MP3', testMp3)),
+        row(rm('Bip / dobrze / źle', 'Bip / certo / errado'), 'snd', btn('bip', () => playSound('bip')), btn('✓', () => playSound('ok')), btn('✗', () => playSound('err'))),
+        row(rm('Głos PL (iOS)', 'Voz PL (iOS)'), 'pl', btn('PL', () => testVoice('pl-PL', 'Dzień dobry, Radek. Zaczynamy naukę.', 'pl'))),
+        row(rm('Głos EN (iOS)', 'Voz EN (iOS)'), 'en', btn('EN', () => testVoice('en-US', 'Good morning. Let us start.', 'en'))),
+        row(rm('Głos PT (tymczasowy lektor)', 'Voz PT (iOS)'), 'pt', btn('PT', () => testVoice('pt-BR', 'Oxe, tudo bom? Bora pra praia!', 'pt'))),
+        row(rm('Lista głosów', 'Lista de vozes'), 'voices', btn(rm('pokaż', 'mostrar'), voicesList)),
       ),
       h('section', { class: 'card-box' },
-        h('h2', null, '2. Mikrofon i rozpoznawanie'),
-        row('Mikrofon (poziom 3 s)', 'mic', btn('test', testMic)),
-        row('Nasłuch pt-BR — powiedz „obrigado”', 'ptbr', btn('PT', () => testListen('pt-BR', 'ptbr', 'obrigado'))),
-        row('Nasłuch pl-PL — powiedz „dziękuję”', 'plpl', btn('PL', () => testListen('pl-PL', 'plpl', 'dziękuję'))),
-        row('Nasłuch en-US — powiedz „thank you”', 'enus', btn('EN', () => testListen('en-US', 'enus', 'thank you'))),
-        row('Ostatnie nasłuchy w apce (fiszki, lekcje, Auto) — co usłyszał i kiedy ruszył mikrofon', 'llog', btn('pokaż', showListenLog)),
+        h('h2', null, rm('2. Mikrofon i rozpoznawanie', '2. Microfone e reconhecimento')),
+        row(rm('Mikrofon (poziom 3 s)', 'Microfone (nível 3 s)'), 'mic', btn('test', testMic)),
+        row(rm('Nasłuch pt-BR — powiedz „obrigado”', 'Escuta pt-BR — diga „obrigada”'), 'ptbr', btn('PT', () => testListen('pt-BR', 'ptbr', 'obrigado'))),
+        row(rm('Nasłuch pl-PL — powiedz „dziękuję”', 'Escuta pl-PL — diga „dziękuję”'), 'plpl', btn('PL', () => testListen('pl-PL', 'plpl', 'dziękuję'))),
+        row(rm('Nasłuch en-US — powiedz „thank you”', 'Escuta en-US — diga „thank you”'), 'enus', btn('EN', () => testListen('en-US', 'enus', 'thank you'))),
+        row(rm('Ostatnie nasłuchy w apce (fiszki, lekcje, Auto) — co usłyszał i kiedy ruszył mikrofon', 'Últimas escutas no app (cartões, lições, Auto) — o que ouviu e quando o microfone ligou'), 'llog', btn(rm('pokaż', 'mostrar'), showListenLog)),
         llogEl,
       ),
       h('section', { class: 'card-box' },
-        h('h2', null, '3. Tryb Auto — próba'),
-        row('Pętla z oceną: PL → bip → powiedz „obrigado” → ocena → PT', 'loop', btn('▶︎ z mikrofonem', () => testLoop(true), 'primary')),
-        row('Plan awaryjny — tryb słuchania (bez mikrofonu)', 'loop2', btn('▶︎ słuchanie', () => testLoop(false))),
-        row('Wake Lock (ekran nie gaśnie)', 'wake', btn('włącz / wyłącz', testWake)),
+        h('h2', null, rm('3. Tryb Auto — próba', '3. Modo Auto — teste')),
+        row(rm('Pętla z oceną: PL → bip → powiedz „obrigado” → ocena → PT', 'Ciclo com avaliação: PT → bip → diga „dziękuję” → avaliação → PL'), 'loop', btn(rm('▶︎ z mikrofonem', '▶︎ com microfone'), () => testLoop(true), 'primary')),
+        row(rm('Plan awaryjny — tryb słuchania (bez mikrofonu)', 'Plano B — modo só ouvir (sem microfone)'), 'loop2', btn(rm('▶︎ słuchanie', '▶︎ só ouvir'), () => testLoop(false))),
+        row(rm('Wake Lock (ekran nie gaśnie)', 'Wake Lock (a tela não apaga)'), 'wake', btn(rm('włącz / wyłącz', 'ligar / desligar'), testWake)),
         standalone
           ? h('div', { class: 'hint' },
-              'Jeśli rozpoznawanie nie działa tutaj (ekran główny), otwórz to samo w Safari: ',
-              h('a', { href: safariUrl('#/test'), class: 'btn small' }, 'Otwórz w Safari'),
-              h('br'), 'Gdyby przycisk nie zadziałał: skopiuj adres ', h('code', null, appUrl() + '#/test'), ' i wklej w Safari.')
-          : h('p', { class: 'hint' }, 'Teraz dodaj apkę do ekranu głównego (Udostępnij → Do ekranu początk.) i powtórz testy stamtąd.'),
+              rm('Jeśli rozpoznawanie nie działa tutaj (ekran główny), otwórz to samo w Safari: ', 'Se o reconhecimento não funcionar aqui (tela inicial), abra no Safari: '),
+              h('a', { href: safariUrl('#/test'), class: 'btn small' }, rm('Otwórz w Safari', 'Abrir no Safari')),
+              h('br'), rm('Gdyby przycisk nie zadziałał: skopiuj adres ', 'Se o botão não funcionar: copie o endereço '), h('code', null, appUrl() + '#/test'), rm(' i wklej w Safari.', ' e cole no Safari.'))
+          : h('p', { class: 'hint' }, rm('Teraz dodaj apkę do ekranu głównego (Udostępnij → Do ekranu początk.) i powtórz testy stamtąd.', 'Agora adicione o app à tela inicial (Compartilhar → Adicionar à Tela de Início) e repita os testes de lá.')),
       ),
       h('section', { class: 'card-box' },
-        h('h2', null, 'Wyniki'),
-        row('Kopiuj raport do schowka', 'copy', btn('kopiuj', copyReport, 'primary')),
+        h('h2', null, rm('Wyniki', 'Resultados')),
+        row(rm('Kopiuj raport do schowka', 'Copiar o relatório'), 'copy', btn(rm('kopiuj', 'copiar'), copyReport, 'primary')),
         logEl,
-        h('p', { class: 'hint' }, `Wyniki rozpoznawania zapisują się osobno dla trybu „${modeKey()}” i Tryb Auto użyje ich do wyboru planu awaryjnego.`),
+        h('p', { class: 'hint' }, rm(`Wyniki rozpoznawania zapisują się osobno dla trybu „${modeKey()}” i Tryb Auto użyje ich do wyboru planu awaryjnego.`, `Os resultados ficam salvos separados para o modo „${modeKey()}” e o Modo Auto usa isso para escolher o plano B.`)),
       ),
     ),
   );

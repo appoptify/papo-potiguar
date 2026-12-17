@@ -1,22 +1,30 @@
+/**
+ * Słówko w języku nauki (t) z tłumaczeniem na język ucznia (n) i angielski.
+ * Kurs Radka: t = portugalski, n = polski. Kurs Mariny: t = polski, n = portugalski.
+ * Pliki kursu PT mają stare nazwy pól (pt, pl, pron_pl…) — przekłada je src/lib/data.ts.
+ */
 export interface Word {
   id: string; rank: number;
-  pt: string; pl: string; en: string; pron_pl: string;
-  kind: 'word' | 'phrase'; region: 'geral' | 'nordeste' | 'natal'; topic: string;
-  accept_pt: string[]; accept_pl: string[]; accept_en: string[];
-  ex_pt: string; ex_pl: string; ex_en: string; ex_pron_pl: string;
+  t: string; n: string; en: string; pron: string;
+  kind: 'word' | 'phrase'; region: string; topic: string;
+  accept_t: string[]; accept_n: string[]; accept_en: string[];
+  ex_t: string; ex_n: string; ex_en: string; ex_pron: string;
   note?: string; audio: string; ex_audio: string; slow_audio?: string; ex_slow_audio?: string;
 }
 
 /** Stały zwrot apki (Tryb Auto, powitania, wyzwania mówienia) z nagraniem. */
-export interface Phrase { id: string; pt: string; pl?: string; audio: string }
-export interface LessonLine { speaker: string; pt: string; pl: string; en?: string; pron_pl: string; audio: string }
-export interface DrillItem { pl: string; en?: string; pt: string; accept_pt?: string[]; audio: string }
+export interface Phrase { id: string; t: string; n?: string; audio: string }
+export interface LessonLine { speaker: string; t: string; n: string; en?: string; pron: string; audio: string }
+export interface DrillItem { n: string; en?: string; t: string; accept_t?: string[]; audio: string }
 export interface Lesson {
-  id: string; title_pl: string; situation: string; requires_rank: number;
+  id: string; title: string; situation: string; requires_rank: number;
   speakers?: Record<string, string>;
-  lines: LessonLine[]; pattern: string; pattern_pl?: string; drill: DrillItem[];
+  lines: LessonLine[]; pattern: string; pattern_n?: string; drill: DrillItem[];
 }
+/** Wyzwanie mówienia: pytanie w języku nauki, odpowiada się pełnym zdaniem. */
+export interface Challenge { id: string; requires_rank: number; t: string; n: string; pron: string; keywords: string[]; example: string }
 
+/** Kierunek karty. Nazwy historyczne (zapisane w postępach Radka): 'pl2pt' = z języka ucznia na język nauki, 'pt2pl' = odwrotnie. */
 export type Dir = 'pl2pt' | 'pt2pl';
 export type DirSetting = Dir | 'mixed';
 
@@ -58,8 +66,8 @@ export interface Settings {
   autoDir: DirSetting;
   autoReadEnglish: boolean;
   autoExamples: boolean;
-  ttsRate: number;            // tempo lektora PL/EN
-  ptRate: number;             // tempo lektora tymczasowego PT
+  ttsRate: number;            // tempo głosu języka ucznia i EN
+  ptRate: number;             // tempo głosu systemowego w języku nauki (gdy brak nagrań)
   newPerDay: number;
   threshold: number;          // 0.5–0.95
   autoListenOnly: boolean;    // wymuś tryb słuchania

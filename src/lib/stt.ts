@@ -1,5 +1,6 @@
 /** Rozpoznawanie mowy (Web Speech API, webkitSpeechRecognition). */
 import { modeKey } from './env';
+import { rm } from './course';
 
 export type SttLang = 'pt-BR' | 'pl-PL' | 'en-US';
 
@@ -208,16 +209,17 @@ export function judgeStt(r: SttResult): SttStatus {
   return 'unknown';
 }
 
-export function sttErrorPl(code?: string): string {
+/** Opis błędu rozpoznawania w języku ucznia. */
+export function sttErrorText(code?: string): string {
   switch (code) {
     case undefined: return '';
-    case 'not-allowed': return 'Brak zgody na mikrofon (lub iOS zablokował rozpoznawanie w tym trybie).';
-    case 'service-not-allowed': return 'Usługa rozpoznawania niedostępna — włącz Siri i Dyktowanie (Ustawienia → Ogólne → Klawiatura → Dyktowanie) albo otwórz w Safari.';
-    case 'no-speech': return 'Nie usłyszałem mowy.';
-    case 'audio-capture': return 'Brak dostępu do mikrofonu.';
-    case 'network': return 'Błąd sieci usługi rozpoznawania (potrzebny internet).';
-    case 'unsupported': return 'Ta przeglądarka nie obsługuje rozpoznawania mowy.';
-    case 'aborted': return 'Przerwano.';
-    default: return 'Błąd: ' + code;
+    case 'not-allowed': return rm('Brak zgody na mikrofon (lub iOS zablokował rozpoznawanie w tym trybie).', 'Sem permissão para o microfone (ou o iOS bloqueou o reconhecimento neste modo).');
+    case 'service-not-allowed': return rm('Usługa rozpoznawania niedostępna — włącz Siri i Dyktowanie (Ustawienia → Ogólne → Klawiatura → Dyktowanie) albo otwórz w Safari.', 'Reconhecimento indisponível — ative a Siri e o Ditado (Ajustes → Geral → Teclado → Ditado) ou abra no Safari.');
+    case 'no-speech': return rm('Nie usłyszałem mowy.', 'Não ouvi nada.');
+    case 'audio-capture': return rm('Brak dostępu do mikrofonu.', 'Sem acesso ao microfone.');
+    case 'network': return rm('Błąd sieci usługi rozpoznawania (potrzebny internet).', 'Erro de rede no reconhecimento (precisa de internet).');
+    case 'unsupported': return rm('Ta przeglądarka nie obsługuje rozpoznawania mowy.', 'Este navegador não reconhece fala.');
+    case 'aborted': return rm('Przerwano.', 'Interrompido.');
+    default: return rm('Błąd: ', 'Erro: ') + code;
   }
 }

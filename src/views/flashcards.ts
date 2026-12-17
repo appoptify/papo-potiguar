@@ -1,13 +1,14 @@
-/** Fiszki w stylu „Tinder”: tap = obrót, swipe → Sabia / ← Não sabia, przyciski, klawiatura, 🎤. */
+/** Fiszki w stylu „Tinder”: tap = obrót, swipe → wiem / ← nie wiem, przyciski, klawiatura, 🎤. */
 import { h, clear, sleep } from '../lib/dom';
 import { icon } from '../lib/icons';
 import { loadWords, wordById } from '../lib/data';
 import * as store from '../lib/store';
 import { Queue, type QItem } from '../lib/session';
-import { sayPt, sayPtSlow, sayPl, sayEn } from '../lib/voice';
+import { sayT, sayTSlow, sayN, sayEn } from '../lib/voice';
+import { course, rm } from '../lib/course';
 import { stopSpeaking } from '../lib/tts';
 import { stopAudio, playSound, unlockAudio } from '../lib/audio';
-import { listen, sttSupported, sttErrorPl } from '../lib/stt';
+import { listen, sttSupported, sttErrorText } from '../lib/stt';
 import { bestScore } from '../lib/grade';
 import type { Dir, DirSetting, Word } from '../lib/types';
 
@@ -41,38 +42,41 @@ export async function mountFlashcards(host: HTMLElement, opts: FlashOpts): Promi
   let alive = true;
   let learned = 0, reviewed = 0;
   const startedAt = Date.now();
+  const C = course();
 
   const counter = h('div', { class: 'fc-counter', 'aria-live': 'polite' });
   const stage = h('div', { class: 'fc-stage' });
   const heard = h('div', { class: 'fc-heard', 'aria-live': 'polite' });
-  const btnNo = h('button', { class: 'btn coral fc-btn', 'aria-label': 'Nie wiedziałem', onclick: () => answer(false) }, '✗ Não sabia');
-  const btnYes = h('button', { class: 'btn primary fc-btn', 'aria-label': 'Wiedziałem', onclick: () => answer(true) }, '✓ Sabia!');
-  const btnMic = h('button', { class: 'btn fc-mic', 'aria-label': 'Powiedz po portugalsku', onclick: () => sayIt() }, icon('mic'), ' Powiedz');
-  const btnNext = h('button', { class: 'btn primary fc-btn wide', onclick: () => introDone() }, 'Dalej →');
-  const exToggle = h('button', { class: 'chip', 'aria-pressed': String(showExamples), onclick: () => { showExamples = !showExamples; exToggle.setAttribute('aria-pressed', String(showExamples)); exToggle.textContent = showExamples ? 'Zdania: wł.' : 'Zdania: wył.'; store.saveSettings({ showExamples }); if (current) renderCard(); } }, showExamples ? 'Zdania: wł.' : 'Zdania: wył.');
+  const btnNo = h('button', { class: 'btn coral fc-btn', 'aria-label': rm('Nie wiedziałem', 'Não sabia'), onclick: () => answer(false) }, rm('✗ Não sabia', '✗ Nie wiem'));
+  const btnYes = h('button', { class: 'btn primary fc-btn', 'aria-label': rm('Wiedziałem', 'Sabia'), onclick: () => answer(true) }, rm('✓ Sabia!', '✓ Wiem!'));
+  const btnMic = h('button', { class: 'btn fc-mic', 'aria-label': rm('Powiedz po portugalsku', 'Fale em polonês'), onclick: () => sayIt() }, icon('mic'), rm(' Powiedz', ' Falar'));
+  const btnNext = h('button', { class: 'btn primary fc-btn wide', onclick: () => introDone() }, rm('Dalej →', 'Próximo →'));
+  const exToggle = h('button', { class: 'chip', 'aria-pressed': String(showExamples), onclick: () => { showExamples = !showExamples; exToggle.setAttribute('aria-pressed', String(showExamples)); exToggle.textContent = exLabel(); store.saveSettings({ showExamples }); if (current) renderCard(); } }, exLabel());
+  function exLabel() { return showExamples ? rm('Zdania: wł.', 'Frases: sim') : rm('Zdania: wył.', 'Frases: não'); }
   const controls = h('div', { class: 'fc-controls' });
 
   host.append(h('div', { class: 'fc-wrap' }, h('div', { class: 'fc-top' }, counter, exToggle), stage, heard, controls,
-    h('p', { class: 'hint fc-keys' }, 'Mac: spacja = obróć · → wiedziałem · ← nie wiedziałem · R = odtwórz · W = wolniej')));
+    h('p', { class: 'hint fc-keys' }, rm('Mac: spacja = obróć · → wiedziałem · ← nie wiedziałem · R = odtwórz · W = wolniej', 'Mac: espaço = virar · → sabia · ← não sabia · R = ouvir · W = mais devagar'))));
 
   const updateCounter = () => {
-    counter.textContent = `Powtórki: ${q.reviewRemaining} · Nowe: ${q.newRemaining}`;
+    counter.textContent = rm(`Powtórki: ${q.reviewRemaining} · Nowe: ${q.newRemaining}`, `Revisões: ${q.reviewRemaining} · Novas: ${q.newRemaining}`);
   };
 
+  const REGION: Record<string, string> = { natal: 'Natal', nordeste: 'Nordeste', wroclaw: 'Wrocław', potoczny: 'gíria' };
   const ptSide = (w: Word) => h('div', { class: 'fc-pt' },
-    h('div', { class: 'fc-pt-word', lang: 'pt-BR' }, w.pt, ' ', h('button', { class: 'icon-btn', 'aria-label': 'Odtwórz', onclick: (e: Event) => { e.stopPropagation(); sayPt(w.pt, w.audio); } }, icon('speaker')),
-      h('button', { class: 'icon-btn', 'aria-label': 'Odtwórz wolniej', title: 'Wolniej', onclick: (e: Event) => { e.stopPropagation(); sayPtSlow(w.pt, w.slow_audio); } }, icon('slow'))),
-    s.showPron ? h('div', { class: 'fc-pron' }, '„' + w.pron_pl + '”') : null,
-    w.region !== 'geral' ? h('span', { class: 'tag ' + w.region }, w.region === 'natal' ? 'Natal' : 'Nordeste') : null,
+    h('div', { class: 'fc-pt-word', lang: C.tgt }, w.t, ' ', h('button', { class: 'icon-btn', 'aria-label': rm('Odtwórz', 'Ouvir'), onclick: (e: Event) => { e.stopPropagation(); sayT(w.t, w.audio); } }, icon('speaker')),
+      h('button', { class: 'icon-btn', 'aria-label': rm('Odtwórz wolniej', 'Ouvir mais devagar'), title: rm('Wolniej', 'Mais devagar'), onclick: (e: Event) => { e.stopPropagation(); sayTSlow(w.t, w.slow_audio); } }, icon('slow'))),
+    s.showPron ? h('div', { class: 'fc-pron' }, '„' + w.pron + '”') : null,
+    w.region !== 'geral' && REGION[w.region] ? h('span', { class: 'tag ' + w.region }, REGION[w.region]) : null,
   );
-  const plSide = (w: Word) => h('div', { class: 'fc-pl' }, h('span', { class: 'fc-pl-word' }, w.pl), h('span', { class: 'fc-dot' }, ' · '), h('span', { class: 'fc-en', lang: 'en' }, w.en));
+  const plSide = (w: Word) => h('div', { class: 'fc-pl' }, h('span', { class: 'fc-pl-word', lang: C.nat }, w.n), h('span', { class: 'fc-dot' }, ' · '), h('span', { class: 'fc-en', lang: 'en' }, w.en));
   const extras = (w: Word) => h('div', { class: 'fc-extra' },
     showExamples ? h('div', { class: 'fc-ex' },
-      h('div', { class: 'fc-ex-pt', lang: 'pt-BR' }, w.ex_pt, ' ', h('button', { class: 'icon-btn small', 'aria-label': 'Odtwórz zdanie', onclick: (e: Event) => { e.stopPropagation(); sayPt(w.ex_pt, w.ex_audio); } }, icon('speaker')),
-        h('button', { class: 'icon-btn small', 'aria-label': 'Odtwórz zdanie wolniej', title: 'Wolniej', onclick: (e: Event) => { e.stopPropagation(); sayPtSlow(w.ex_pt, w.ex_slow_audio); } }, icon('slow'))),
-      s.showPron ? h('div', { class: 'fc-ex-pron' }, w.ex_pron_pl) : null,
-      h('div', { class: 'fc-ex-pl' }, w.ex_pl)) : null,
-    w.note ? h('div', { class: 'fc-note' }, 'Wskazówka: ' + w.note) : null,
+      h('div', { class: 'fc-ex-pt', lang: C.tgt }, w.ex_t, ' ', h('button', { class: 'icon-btn small', 'aria-label': rm('Odtwórz zdanie', 'Ouvir a frase'), onclick: (e: Event) => { e.stopPropagation(); sayT(w.ex_t, w.ex_audio); } }, icon('speaker')),
+        h('button', { class: 'icon-btn small', 'aria-label': rm('Odtwórz zdanie wolniej', 'Ouvir a frase mais devagar'), title: rm('Wolniej', 'Mais devagar'), onclick: (e: Event) => { e.stopPropagation(); sayTSlow(w.ex_t, w.ex_slow_audio); } }, icon('slow'))),
+      s.showPron ? h('div', { class: 'fc-ex-pron' }, w.ex_pron) : null,
+      h('div', { class: 'fc-ex-pl', lang: C.nat }, w.ex_n)) : null,
+    w.note ? h('div', { class: 'fc-note' }, rm('Wskazówka: ', 'Dica: ') + w.note) : null,
   );
 
   function renderCard() {
@@ -83,11 +87,11 @@ export async function mountFlashcards(host: HTMLElement, opts: FlashOpts): Promi
     let card: HTMLElement;
     if (item.intro) {
       card = h('div', { class: 'flashcard intro', tabindex: '0' },
-        h('div', { class: 'fc-face' }, h('div', { class: 'fc-label' }, 'Nowe słówko'), plSide(w), ptSide(w), extras(w)));
+        h('div', { class: 'fc-face' }, h('div', { class: 'fc-label' }, rm('Nowe słówko', 'Palavra nova')), plSide(w), ptSide(w), extras(w)));
     } else {
-      const front = h('div', { class: 'fc-face front' }, h('div', { class: 'fc-label' }, isPl ? 'Jak to powiedzieć po portugalsku?' : 'Co to znaczy?'), isPl ? plSide(w) : ptSide(w), h('div', { class: 'fc-tap' }, 'stuknij, żeby obrócić'));
+      const front = h('div', { class: 'fc-face front' }, h('div', { class: 'fc-label' }, isPl ? rm('Jak to powiedzieć po portugalsku?', 'Como se diz em polonês?') : rm('Co to znaczy?', 'O que significa?')), isPl ? plSide(w) : ptSide(w), h('div', { class: 'fc-tap' }, rm('stuknij, żeby obrócić', 'toque para virar')));
       const back = h('div', { class: 'fc-face back' }, isPl ? ptSide(w) : plSide(w), h('div', { class: 'fc-small' }, isPl ? plSide(w) : ptSide(w)), extras(w));
-      card = h('div', { class: 'flashcard' + (flipped ? ' flipped' : ''), tabindex: '0', role: 'button', 'aria-label': 'Karta — stuknij, aby obrócić' }, h('div', { class: 'fc-inner' }, front, back));
+      card = h('div', { class: 'flashcard' + (flipped ? ' flipped' : ''), tabindex: '0', role: 'button', 'aria-label': rm('Karta — stuknij, aby obrócić', 'Cartão — toque para virar') }, h('div', { class: 'fc-inner' }, front, back));
     }
     stage.append(card);
     attachSwipe(card);
@@ -106,13 +110,13 @@ export async function mountFlashcards(host: HTMLElement, opts: FlashOpts): Promi
     current = { item, word }; flipped = false;
     renderCard();
     if (item.intro) { await store.introduce(word.id); learned++; await playWord(word, true); }
-    else if (item.dir === 'pt2pl') sayPt(word.pt, word.audio);
+    else if (item.dir === 'pt2pl') sayT(word.t, word.audio);
   }
 
   async function playWord(w: Word, withEx: boolean) {
     stopSpeaking();
-    await sayPt(w.pt, w.audio);
-    if (withEx && showExamples && alive && current?.word === w) { await sleep(400); await sayPt(w.ex_pt, w.ex_audio); }
+    await sayT(w.t, w.audio);
+    if (withEx && showExamples && alive && current?.word === w) { await sleep(400); await sayT(w.ex_t, w.ex_audio); }
   }
 
   function flip() {
@@ -120,7 +124,7 @@ export async function mountFlashcards(host: HTMLElement, opts: FlashOpts): Promi
     flipped = true;
     stage.querySelector('.flashcard')?.classList.add('flipped');
     if (current.item.dir === 'pl2pt') playWord(current.word, true);
-    else { sayPl(current.word.pl).then(() => sayEn(current!.word.en)); }
+    else { sayN(current.word.n).then(() => sayEn(current!.word.en)); }
   }
 
   async function introDone() {
@@ -145,7 +149,7 @@ export async function mountFlashcards(host: HTMLElement, opts: FlashOpts): Promi
       busy = false;
       current = { item: { ...item, intro: false }, word };
       pendingNext = true;
-      clear(controls); controls.append(h('button', { class: 'btn primary fc-btn wide', onclick: () => next() }, 'Dalej →'));
+      clear(controls); controls.append(h('button', { class: 'btn primary fc-btn wide', onclick: () => next() }, rm('Dalej →', 'Próximo →')));
       return;
     }
     const c = await store.grade(word.id, item.dir, ok);
@@ -163,19 +167,19 @@ export async function mountFlashcards(host: HTMLElement, opts: FlashOpts): Promi
   async function sayIt() {
     if (!current || busy) return;
     const w = current.word;
-    const target = current.item.dir === 'pl2pt' ? 'pt-BR' : 'pl-PL';
-    const accepted = current.item.dir === 'pl2pt' ? w.accept_pt : [...w.accept_pl, ...w.accept_en];
-    btnMic.replaceChildren(icon('mic'), ' Chwila…'); btnMic.classList.add('listening');
+    const target = current.item.dir === 'pl2pt' ? C.tgt : C.nat;
+    const accepted = current.item.dir === 'pl2pt' ? w.accept_t : [...w.accept_n, ...w.accept_en];
+    btnMic.replaceChildren(icon('mic'), rm(' Chwila…', ' Espera…')); btnMic.classList.add('listening');
     stopSpeaking();
-    const onReady = () => btnMic.replaceChildren(icon('mic'), ' Mów teraz');
+    const onReady = () => btnMic.replaceChildren(icon('mic'), rm(' Mów teraz', ' Fale agora'));
     let r = await listen(target, { timeoutMs: s.autoAnswerSec * 1000, onReady });
     if (current.item.dir === 'pt2pl' && !r.text && !r.error) r = await listen('en-US', { timeoutMs: s.autoAnswerSec * 1000, onReady });
-    btnMic.replaceChildren(icon('mic'), ' Powiedz'); btnMic.classList.remove('listening');
-    if (!r.text) { heard.textContent = sttErrorPl(r.error) || 'Nic nie usłyszałem — spróbuj jeszcze raz.'; return; }
+    btnMic.replaceChildren(icon('mic'), rm(' Powiedz', ' Falar')); btnMic.classList.remove('listening');
+    if (!r.text) { heard.textContent = sttErrorText(r.error) || rm('Nic nie usłyszałem — spróbuj jeszcze raz.', 'Não ouvi nada — tente de novo.'); return; }
     const b = bestScore([r.text, ...r.alternatives], accepted);
     const ok = b.score >= s.threshold;
     heard.innerHTML = '';
-    heard.append(h('span', { class: ok ? 'ok' : 'bad' }, `${ok ? '✓ Dobrze!' : '✗ Usłyszałem:'} „${r.text}” (${Math.round(b.score * 100)}%)`));
+    heard.append(h('span', { class: ok ? 'ok' : 'bad' }, `${ok ? rm('✓ Dobrze!', '✓ Isso!') : rm('✗ Usłyszałem:', '✗ Ouvi:')} „${r.text}” (${Math.round(b.score * 100)}%)`));
     if (!flipped) flip();
     if (ok) { await sleep(900); if (current?.word === w) answer(true); }
   }
@@ -221,8 +225,8 @@ export async function mountFlashcards(host: HTMLElement, opts: FlashOpts): Promi
     if (e.key === ' ') { e.preventDefault(); if (current?.item.intro) introDone(); else if (pendingNext) next(); else flip(); }
     else if (e.key === 'ArrowRight') { if (pendingNext) next(); else answer(true); }
     else if (e.key === 'ArrowLeft') { if (pendingNext) next(); else answer(false); }
-    else if (e.key.toLowerCase() === 'r' && current) sayPt(current.word.pt, current.word.audio);
-    else if (e.key.toLowerCase() === 'w' && current) sayPtSlow(current.word.pt, current.word.slow_audio);
+    else if (e.key.toLowerCase() === 'r' && current) sayT(current.word.t, current.word.audio);
+    else if (e.key.toLowerCase() === 'w' && current) sayTSlow(current.word.t, current.word.slow_audio);
   }
   window.addEventListener('keydown', onKey);
 
@@ -233,9 +237,9 @@ export async function mountFlashcards(host: HTMLElement, opts: FlashOpts): Promi
     if (opts.onDone) opts.onDone({ reviewed, learned });
     if (!opts.embedded) {
       stage.append(h('div', { class: 'card-box done-box' },
-        h('h2', null, reviewed + learned ? 'Pronto! Tá massa!' : 'Nada por agora'),
-        h('p', null, reviewed + learned ? `Przećwiczone karty: ${reviewed}. Nowe słówka: ${learned}.` : 'Na teraz nie ma powtórek ani nowych słówek. Wróć później albo włącz Tryb Auto.'),
-        h('a', { class: 'btn primary big', href: '#/' }, 'Na start')));
+        h('h2', null, reviewed + learned ? rm('Pronto! Tá massa!', 'Gotowe! Super!') : rm('Nada por agora', 'Na razie nic')),
+        h('p', null, reviewed + learned ? rm(`Przećwiczone karty: ${reviewed}. Nowe słówka: ${learned}.`, `Cartões praticados: ${reviewed}. Palavras novas: ${learned}.`) : rm('Na teraz nie ma powtórek ani nowych słówek. Wróć później albo włącz Tryb Auto.', 'Agora não há revisões nem palavras novas. Volte mais tarde ou use o Modo Auto.')),
+        h('a', { class: 'btn primary big', href: '#/' }, rm('Na start', 'Início'))));
     }
   }
 

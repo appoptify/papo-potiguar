@@ -1,0 +1,50 @@
+{
+ "greetings": [
+  [
+   "Cześć, Marina! Uczymy się?",
+   "tchéchtch, ma-RI-na! u-TCHÊ-mê chié?",
+   "Oi, Marina! Bora estudar?"
+  ],
+  [
+   "Siema, Marina! Co słychać?",
+   "CHÉ-ma, ma-RI-na! tsó SUÊ-rratch?",
+   "E aí, Marina! Tudo certo?"
+  ],
+  [
+   "Dzień dobry, Marina! Lecimy?",
+   "djénh DÓ-brê, ma-RI-na! lé-TCHI-mê?",
+   "Bom dia, Marina! Vamos lá?"
+  ],
+  [
+   "Hej, Marina! Dziś nowe słówka.",
+   "rréi, ma-RI-na! djich NÓ-vé SUUF-ka.",
+   "Ei, Marina! Hoje tem palavras novas."
+  ],
+  [
+   "No to co, Marina? Po polsku?",
+   "nó tó tsó, ma-RI-na? pó PÓL-sku?",
+   "E aí, Marina? Bora pro polonês?"
+  ]
+ ],
+ "praise": [
+  "Brawo!",
+  "Super!",
+  "Świetnie!",
+  "Dokładnie tak!",
+  "Bardzo dobrze!",
+  "Ekstra!"
+ ],
+ "oops": [
+  "Prawie!",
+  "Jeszcze raz.",
+  "Prawie dobrze!"
+ ],
+ "say": {
+  "start": "No to zaczynamy!",
+  "resume": "Lecimy dalej!",
+  "micOk": "Super! Słyszę cię.",
+  "tenMin": "Jeszcze dziesięć minut. Świetnie ci idzie!",
+  "end": "Koniec! Brawo, Marina!",
+  "warmup": "Cześć, Marina! Rozgrzewka?"
+ }
+}

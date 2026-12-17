@@ -1,5 +1,9 @@
 import './styles/main.css';
 import { route, startRouter } from './router';
+import { course, rm } from './lib/course';
+
+document.documentElement.lang = course().nat.slice(0, 2);
+document.title = rm('Papo Potiguar', 'Papo Polaco');
 
 route('', () => import('./views/home').then((m) => m.default));
 route('test', () => import('./views/test').then((m) => m.default));

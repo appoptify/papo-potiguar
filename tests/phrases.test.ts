@@ -2,9 +2,8 @@ import { describe, it, expect } from 'vitest';
 import { phraseKey } from '../src/lib/voice';
 import phrases from '../public/data/phrases.json';
 import challenges from '../public/data/challenges.json';
-import autoSrc from '../src/views/auto.ts?raw';
-import planSrc from '../src/views/plan.ts?raw';
-import homeSrc from '../src/views/home.ts?raw';
+import appPt from '../src/content/app-pt.json';
+const views = import.meta.glob('../src/views/*.ts', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
 const keys = new Set(phrases.map((p) => phraseKey(p.pt)));
 
 describe('zwroty apki z nagraniami', () => {
@@ -21,15 +20,14 @@ describe('zwroty apki z nagraniami', () => {
     }
   });
 
-  it('każdy sayPt(\'…\') z kodu i zwroty Trybu Auto mają nagranie', () => {
-    const src = [autoSrc, planSrc, homeSrc].join('\n');
-    const literals = [...src.matchAll(/sayPt\('([^']+)'\)/g)].map((m) => m[1]);
-    for (const name of ['PRAISE', 'OOPS']) {
-      const m = src.match(new RegExp(`const ${name} = \\[([^\\]]*)\\]`));
-      literals.push(...[...(m?.[1] ?? '').matchAll(/'([^']+)'/g)].map((x) => x[1]));
-    }
+  it('każdy zwrot apki kursu PT (src/content/app-pt.json) ma nagranie', () => {
+    const literals = [...Object.values(appPt.say), ...appPt.praise, ...appPt.oops, ...appPt.greetings.map((g) => g[0])];
     expect(literals.length).toBeGreaterThan(10);
     for (const t of literals) expect(keys.has(phraseKey(t)), t).toBe(true);
+  });
+
+  it('ekrany nie mają zwrotów w języku nauki wpisanych na sztywno (tylko src/content/app-*.json)', () => {
+    for (const [file, src] of Object.entries(views)) expect(src.match(/sayT\('[^']+'\)/g), file).toBeNull();
   });
 
   it('ścieżki nagrań są unikalne i w audio/p/', () => {
