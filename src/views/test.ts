@@ -26,12 +26,12 @@ const test: View = (root) => {
 
   const standalone = isStandalone();
   const env = [
-    ['Tryb', standalone ? 'EKRAN GŁÓWNY (standalone)' : 'przeglądarka (Safari)'],
-    ['iOS', isIOS() ? iosVersion() || 'tak' : 'nie'],
-    ['Synteza mowy', hasSynthesis() ? 'jest' : 'BRAK'],
-    ['Rozpoznawanie mowy (API)', hasRecognition() ? 'jest' : 'BRAK'],
-    ['Wake Lock (API)', hasWakeLock() ? 'jest' : 'BRAK'],
-    ['Zapamiętany wynik rozpoznawania w tym trybie', getSttStatus()],
+    [rm('Tryb', 'Modo'), standalone ? rm('EKRAN GŁÓWNY (standalone)', 'TELA DE INÍCIO (standalone)') : rm('przeglądarka (Safari)', 'navegador (Safari)')],
+    ['iOS', isIOS() ? iosVersion() || rm('tak', 'sim') : rm('nie', 'não')],
+    [rm('Synteza mowy', 'Voz do sistema'), hasSynthesis() ? rm('jest', 'sim') : rm('BRAK', 'NÃO')],
+    [rm('Rozpoznawanie mowy (API)', 'Reconhecimento de fala (API)'), hasRecognition() ? rm('jest', 'sim') : rm('BRAK', 'NÃO')],
+    ['Wake Lock (API)', hasWakeLock() ? rm('jest', 'sim') : rm('BRAK', 'NÃO')],
+    [rm('Zapamiętany wynik rozpoznawania w tym trybie', 'Último resultado do reconhecimento neste modo'), getSttStatus()],
   ];
   for (const [k, v] of env) results[k] = v;
 
@@ -53,7 +53,7 @@ const test: View = (root) => {
     const t0 = Date.now();
     await speak(text, lang);
     const ms = Date.now() - t0;
-    setStatus(id, `${v ? v.name : 'domyślny'} · ${ms} ms`, ms > 400);
+    setStatus(id, `${v ? v.name : rm('domyślny', 'padrão')} · ${ms} ms`, ms > 400);
     note('Głos ' + lang, `${v ? v.name + ' (' + v.lang + ')' : 'brak dedykowanego'} ${ms} ms`);
   }
 
@@ -62,13 +62,13 @@ const test: View = (root) => {
     const r = await listen(lang, { timeoutMs: 5000, extendMs: 7000, onReady: () => setStatus(id, rm('mów teraz: ', 'fale agora: ') + prompt), onInterim: (t) => setStatus(id, '' + t) });
     const st = judgeStt(r);
     if (st !== 'unknown') setSttStatus(st);
-    const msg = r.text ? `„${r.text}”` + (r.alternatives.length > 1 ? ` (warianty: ${r.alternatives.slice(0, 4).join(' | ')})` : '') : sttErrorText(r.error) || rm('cisza (start: ', 'silêncio (início: ') + (r.started ? rm('tak', 'sim') : rm('nie', 'não')) + ')';
+    const msg = r.text ? `„${r.text}”` + (r.alternatives.length > 1 ? rm(' (warianty: ', ' (variantes: ') + `${r.alternatives.slice(0, 4).join(' | ')})` : '') : sttErrorText(r.error) || rm('cisza (start: ', 'silêncio (início: ') + (r.started ? rm('tak', 'sim') : rm('nie', 'não')) + ')';
     setStatus(id, msg, st === 'ok' ? true : st === 'fail' ? false : undefined);
     note('Nasłuch ' + lang, `${st} ${msg}`);
   }
 
   async function testWake() {
-    if (isAwake()) { await releaseAwake(); setStatus('wake', 'zwolniony'); note('Wake Lock', 'zwolniony'); return; }
+    if (isAwake()) { await releaseAwake(); setStatus('wake', rm('zwolniony', 'desligado')); note('Wake Lock', 'zwolniony'); return; }
     const ok = await keepAwake();
     setStatus('wake', ok ? rm('AKTYWNY — ekran nie powinien gasnąć (odczekaj dłużej niż Autoblokada)', 'ATIVO — a tela não deve apagar (espere mais que o Bloqueio Automático)') : rm('niedostępny — ustaw Autoblokadę na „Nigdy” na czas jazdy', 'indisponível — coloque o Bloqueio Automático em „Nunca” durante a viagem'), ok);
     note('Wake Lock', ok ? 'OK' : 'niedostępny');
@@ -167,7 +167,7 @@ const test: View = (root) => {
       h('section', { class: 'card-box' },
         h('h2', null, rm('Środowisko', 'Ambiente')),
         h('dl', { class: 'env' }, ...env.flatMap(([k, v]) => [h('dt', null, k), h('dd', null, v)])),
-        h('p', { class: 'hint' }, 'Rozpoznawanie mowy na iPhonie wymaga włączonego Siri i Dyktowania: Ustawienia → Ogólne → Klawiatura → „Włącz dyktowanie” oraz Ustawienia → Siri. Pierwszy nasłuch zapyta o zgodę na mikrofon i rozpoznawanie mowy — zezwól.'),
+        h('p', { class: 'hint' }, rm('Rozpoznawanie mowy na iPhonie wymaga włączonego Siri i Dyktowania: Ustawienia → Ogólne → Klawiatura → „Włącz dyktowanie” oraz Ustawienia → Siri. Pierwszy nasłuch zapyta o zgodę na mikrofon i rozpoznawanie mowy — zezwól.', 'No iPhone o reconhecimento de fala precisa da Siri e do Ditado ligados: Ajustes → Geral → Teclado → „Ativar Ditado” e Ajustes → Siri. Na primeira vez o iPhone pede permissão para o microfone e o reconhecimento de fala — permita.')),
       ),
       h('section', { class: 'card-box' },
         h('h2', null, rm('1. Dźwięk', '1. Som')),
