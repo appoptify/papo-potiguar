@@ -166,6 +166,7 @@ code { font-size: .85em; word-break: break-all; }
 .masthead { display: flex; align-items: center; gap: 14px; background: var(--surface); border: var(--b) solid var(--line); box-shadow: 5px 5px 0 var(--shadow-c); padding: 14px 16px; margin: 0 0 18px; }
 .cordel-sun { color: var(--red); display: inline-flex; }
 .cordel-sun .sun-hole { fill: var(--surface); }
+.cordel-sun .onion-line { stroke: var(--surface); }
 @media (prefers-color-scheme: dark) { .cordel-sun { color: #FF8A75; } }
 .masthead-txt { display: grid; gap: 2px; }
 .kicker { font-size: .72rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }

@@ -8,7 +8,7 @@ import { sayT } from '../lib/voice';
 import { course, rm } from '../lib/course';
 import { unlockAudio } from '../lib/audio';
 import { unlockSpeech } from '../lib/tts';
-import { cordelSun } from './art';
+import { cordelSun, cordelOnion } from './art';
 import { kvGet } from '../lib/db';
 import { ymd } from '../lib/dates';
 import { completedLessons } from '../lib/lessons';
@@ -40,10 +40,10 @@ const home: View = async (root) => {
 
   root.append(h('main', { class: 'page home', onpointerdown: () => { unlockAudio(); unlockSpeech(); } },
     h('header', { class: 'masthead' },
-      cordelSun(),
+      rm(cordelSun(), cordelOnion()),
       h('div', { class: 'masthead-txt' },
         h('span', { class: 'kicker' }, rm(`Folheto nº ${studyDay} · Natal`, `Zeszyt nr ${studyDay} · Wrocław`)),
-        h('p', { class: 'brand' }, 'Papo', h('br'), rm('Potiguar', 'Polaco')))),
+        h('p', { class: 'brand' }, rm('Papo', 'Cebula'), h('br'), rm('Potiguar', 'Talk')))),
     h('section', { class: 'greet' },
       h('h1', { lang: C.tgt }, g[0], ' ', h('button', { class: 'icon-btn', 'aria-label': rm('Odtwórz powitanie', 'Ouvir a saudação'), onclick: () => sayT(g[0]) }, icon('speaker'))),
       h('p', { class: 'greet-sub' }, g[1] + ' — ' + g[2])),

@@ -15,7 +15,7 @@ export async function exportBackup(): Promise<'shared' | 'downloaded' | 'cancell
   let result: 'shared' | 'downloaded' | 'cancelled' = 'downloaded';
   const nav = navigator as Navigator & { canShare?: (d: ShareData) => boolean };
   if (nav.share && nav.canShare?.({ files: [file] })) {
-    try { await nav.share({ files: [file], title: rm('Papo Potiguar — kopia', 'Papo Polaco — backup') }); result = 'shared'; }
+    try { await nav.share({ files: [file], title: rm('Papo Potiguar — kopia', 'Cebula Talk — backup') }); result = 'shared'; }
     catch (e) { if ((e as DOMException).name === 'AbortError') return 'cancelled'; result = download(blob, name); }
   } else result = download(blob, name);
   await setMeta({ lastBackupAt: now.getTime() });

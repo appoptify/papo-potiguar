@@ -62,14 +62,14 @@ const settings: View = async (root) => {
   });
 
   // Kurs: napisy w obu językach, żeby każdy znalazł przełącznik.
-  const COURSE_OPTS: [CourseId, string][] = [['pt', 'Radek: portugalski z Natal · português'], ['pl', 'Marina: polonês de Wrocław · polski']];
+  const COURSE_OPTS: [CourseId, string][] = [['pt', 'Radek: portugalski z Natal · português'], ['pl', 'Marina: Cebula Talk · polonês de Wrocław']];
   const courseBox = h('section', { class: 'card-box' }, h('h2', null, 'Kurs · Curso'),
     h('label', { class: 'field' }, h('span', null, rm('Czego się uczysz', 'O que você estuda')),
       h('select', { onchange: (e: Event) => {
         const id = (e.target as HTMLSelectElement).value as CourseId;
         if (id === courseId()) return;
         const ok = confirm(id === 'pl'
-          ? 'Mudar para o curso de polonês (Marina)?\nO app fica em português. O progresso de cada curso fica guardado separado.\n\nPrzełączyć na kurs polskiego (Mariny)?'
+          ? 'Mudar para o Cebula Talk (polonês, Marina)?\nO app fica em português. O progresso de cada curso fica guardado separado.\n\nPrzełączyć na kurs polskiego (Mariny)?'
           : 'Przełączyć na kurs portugalskiego (Radka)?\nApka będzie po polsku. Postępy każdego kursu są zapisane osobno.\n\nMudar para o curso de português (Radek)?');
         if (ok) switchCourse(id); else (e.target as HTMLSelectElement).value = courseId();
       } }, ...COURSE_OPTS.map(([v, t]) => h('option', { value: v, selected: courseId() === v }, t)))),
@@ -100,7 +100,7 @@ const settings: View = async (root) => {
       h('p', { class: 'hint' }, rm('Na iPhonie wybierz „Zachowaj w Plikach” → iCloud Drive. Wczytanie zastępuje postępy na tym urządzeniu.', 'No iPhone escolha „Salvar em Arquivos” → iCloud Drive. Carregar substitui o progresso neste aparelho.'))),
     h('section', { class: 'card-box' }, h('h2', null, rm('Diagnostyka', 'Diagnóstico')),
       h('a', { class: 'btn', href: '#/test' }, rm('Test dźwięku i mikrofonu', 'Teste de som e microfone'))),
-    h('p', { class: 'hint center' }, rm('Papo Potiguar · dane zostają na tym urządzeniu', 'Papo Polaco · os dados ficam neste aparelho')),
+    h('p', { class: 'hint center' }, rm('Papo Potiguar · dane zostają na tym urządzeniu', 'Cebula Talk · os dados ficam neste aparelho')),
   ));
 };
 export default settings;

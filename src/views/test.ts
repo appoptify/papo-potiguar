@@ -142,7 +142,7 @@ const test: View = (root) => {
   }
 
   function report(): string {
-    return [rm('Papo Potiguar', 'Papo Polaco') + ' — wyniki testu', `Adres: ${location.href}`, `UA: ${navigator.userAgent}`, '',
+    return [rm('Papo Potiguar', 'Cebula Talk') + ' — wyniki testu', `Adres: ${location.href}`, `UA: ${navigator.userAgent}`, '',
       ...Object.entries(results).map(([k, v]) => `${k}: ${v}`), '', 'Ostatnie nasłuchy:', ...listenLogLines()].join('\n');
   }
 

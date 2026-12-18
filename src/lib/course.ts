@@ -45,6 +45,13 @@ const COURSES: Record<CourseId, Course> = {
 
 const KEY = 'papo.course';
 
+// Link „?kurs=pl” (np. start_url ikony Cebula Talk na ekranie głównym) ustawia kurs Mariny,
+// ale tylko gdy w tym urządzeniu nie wybrano jeszcze kursu (nie nadpisuje wyboru z Ustawień).
+try {
+  const q = new URLSearchParams(location.search).get('kurs');
+  if ((q === 'pl' || q === 'pt') && localStorage.getItem('papo.course') === null) localStorage.setItem('papo.course', q);
+} catch { /* brak localStorage */ }
+
 export function courseId(): CourseId {
   try { return localStorage.getItem(KEY) === 'pl' ? 'pl' : 'pt'; } catch { return 'pt'; }
 }

@@ -20,7 +20,7 @@ export function makeBackup(cards: CardState[], kv: Record<string, unknown>, now 
 
 export function backupFileName(now = new Date()): string {
   const p = (n: number) => String(n).padStart(2, '0');
-  return `${rm('papo-potiguar-kopia', 'papo-polaco-backup')}-${now.getFullYear()}-${p(now.getMonth() + 1)}-${p(now.getDate())}.json`;
+  return `${rm('papo-potiguar-kopia', 'cebula-talk-backup')}-${now.getFullYear()}-${p(now.getMonth() + 1)}-${p(now.getDate())}.json`;
 }
 
 const NUM_FIELDS: (keyof CardState)[] = ['due', 'stability', 'difficulty', 'elapsed_days', 'scheduled_days', 'reps', 'lapses', 'state'];
