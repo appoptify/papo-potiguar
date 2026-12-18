@@ -1,406 +1,406 @@
 {
-  "used_chars": 113518,
-  "requests": 5328,
-  "failures": 0,
+  "used_chars": 158607,
+  "requests": 7454,
+  "failures": 1,
   "runs": [
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     },
     {
       "at": "2026-12-18T08:13:42.321Z",
       "mode": "all",
       "planned_chars": 127313,
-      "used_chars": 1949,
-      "ok": 112,
+      "used_chars": 47038,
+      "ok": 2237,
       "failed": 0
     }
   ]
