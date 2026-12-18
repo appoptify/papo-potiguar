@@ -1,0 +1,371 @@
+[
+ {
+  "id": "jak-masz-na-imie",
+  "t": "Jak masz na imię?",
+  "n": "Qual é o seu nome?",
+  "audio": "audio/pl/p/jak-masz-na-imie.mp3"
+ },
+ {
+  "id": "mam-na-imie-marina",
+  "t": "Mam na imię Marina.",
+  "audio": "audio/pl/p/mam-na-imie-marina.mp3"
+ },
+ {
+  "id": "skad-jestes",
+  "t": "Skąd jesteś?",
+  "n": "De onde você é?",
+  "audio": "audio/pl/p/skad-jestes.mp3"
+ },
+ {
+  "id": "jestem-z-brazylii-z-natal",
+  "t": "Jestem z Brazylii, z Natal.",
+  "audio": "audio/pl/p/jestem-z-brazylii-z-natal.mp3"
+ },
+ {
+  "id": "jak-sie-masz",
+  "t": "Jak się masz?",
+  "n": "Como você está?",
+  "audio": "audio/pl/p/jak-sie-masz.mp3"
+ },
+ {
+  "id": "dobrze-dziekuje-a-ty",
+  "t": "Dobrze, dziękuję! A ty?",
+  "audio": "audio/pl/p/dobrze-dziekuje-a-ty.mp3"
+ },
+ {
+  "id": "mowisz-po-polsku",
+  "t": "Mówisz po polsku?",
+  "n": "Você fala polonês?",
+  "audio": "audio/pl/p/mowisz-po-polsku.mp3"
+ },
+ {
+  "id": "tak-mowie-troche-po-polsku-jeszcze-sie-ucze",
+  "t": "Tak, mówię trochę po polsku. Jeszcze się uczę!",
+  "audio": "audio/pl/p/tak-mowie-troche-po-polsku-jeszcze-sie-ucze.mp3"
+ },
+ {
+  "id": "gdzie-mieszkasz",
+  "t": "Gdzie mieszkasz?",
+  "n": "Onde você mora?",
+  "audio": "audio/pl/p/gdzie-mieszkasz.mp3"
+ },
+ {
+  "id": "mieszkam-w-natal-w-brazylii-teraz-jestem-we-wroclawiu",
+  "t": "Mieszkam w Natal, w Brazylii. Teraz jestem we Wrocławiu.",
+  "audio": "audio/pl/p/mieszkam-w-natal-w-brazylii-teraz-jestem-we-wroclawiu.mp3"
+ },
+ {
+  "id": "ile-masz-lat",
+  "t": "Ile masz lat?",
+  "n": "Quantos anos você tem?",
+  "audio": "audio/pl/p/ile-masz-lat.mp3"
+ },
+ {
+  "id": "mam-dwadziescia-osiem-lat",
+  "t": "Mam dwadzieścia osiem lat.",
+  "audio": "audio/pl/p/mam-dwadziescia-osiem-lat.mp3"
+ },
+ {
+  "id": "co-lubisz-robic",
+  "t": "Co lubisz robić?",
+  "n": "O que você gosta de fazer?",
+  "audio": "audio/pl/p/co-lubisz-robic.mp3"
+ },
+ {
+  "id": "lubie-tanczyc-gotowac-i-sluchac-muzyki",
+  "t": "Lubię tańczyć, gotować i słuchać muzyki.",
+  "audio": "audio/pl/p/lubie-tanczyc-gotowac-i-sluchac-muzyki.mp3"
+ },
+ {
+  "id": "masz-rodzenstwo",
+  "t": "Masz rodzeństwo?",
+  "n": "Você tem irmãos?",
+  "audio": "audio/pl/p/masz-rodzenstwo.mp3"
+ },
+ {
+  "id": "tak-mam-brata-i-siostre-mieszkaja-z-mama-w-natal",
+  "t": "Tak, mam brata i siostrę. Mieszkają z mamą w Natal.",
+  "audio": "audio/pl/p/tak-mam-brata-i-siostre-mieszkaja-z-mama-w-natal.mp3"
+ },
+ {
+  "id": "gdzie-pracujesz",
+  "t": "Gdzie pracujesz?",
+  "n": "Onde você trabalha?",
+  "audio": "audio/pl/p/gdzie-pracujesz.mp3"
+ },
+ {
+  "id": "pracuje-w-hotelu-w-natal-lubie-moja-prace",
+  "t": "Pracuję w hotelu w Natal. Lubię moją pracę.",
+  "audio": "audio/pl/p/pracuje-w-hotelu-w-natal-lubie-moja-prace.mp3"
+ },
+ {
+  "id": "jak-poznalas-radka",
+  "t": "Jak poznałaś Radka?",
+  "n": "Como você conheceu o Radek?",
+  "audio": "audio/pl/p/jak-poznalas-radka.mp3"
+ },
+ {
+  "id": "poznalam-radka-w-natal-na-plazy-on-byl-tam-na-wakacjach",
+  "t": "Poznałam Radka w Natal, na plaży. On był tam na wakacjach.",
+  "audio": "audio/pl/p/poznalam-radka-w-natal-na-plazy-on-byl-tam-na-wakacjach.mp3"
+ },
+ {
+  "id": "co-jesz-na-sniadanie",
+  "t": "Co jesz na śniadanie?",
+  "n": "O que você come no café da manhã?",
+  "audio": "audio/pl/p/co-jesz-na-sniadanie.mp3"
+ },
+ {
+  "id": "na-sniadanie-jem-chleb-z-serem-i-pije-kawe-z-mlekiem",
+  "t": "Na śniadanie jem chleb z serem i piję kawę z mlekiem.",
+  "audio": "audio/pl/p/na-sniadanie-jem-chleb-z-serem-i-pije-kawe-z-mlekiem.mp3"
+ },
+ {
+  "id": "jaka-jest-dzisiaj-pogoda",
+  "t": "Jaka jest dzisiaj pogoda?",
+  "n": "Como está o tempo hoje?",
+  "audio": "audio/pl/p/jaka-jest-dzisiaj-pogoda.mp3"
+ },
+ {
+  "id": "dzisiaj-jest-zimno-i-pada-snieg-a-w-natal-jest-teraz-goraco",
+  "t": "Dzisiaj jest zimno i pada śnieg. A w Natal jest teraz gorąco!",
+  "audio": "audio/pl/p/dzisiaj-jest-zimno-i-pada-snieg-a-w-natal-jest-teraz-goraco.mp3"
+ },
+ {
+  "id": "jak-ci-sie-podoba-wroclaw",
+  "t": "Jak ci się podoba Wrocław?",
+  "n": "O que você tá achando de Wrocław?",
+  "audio": "audio/pl/p/jak-ci-sie-podoba-wroclaw.mp3"
+ },
+ {
+  "id": "bardzo-mi-sie-podoba-rynek-jest-piekny-i-lubie-szukac-krasna",
+  "t": "Bardzo mi się podoba! Rynek jest piękny i lubię szukać krasnali.",
+  "audio": "audio/pl/p/bardzo-mi-sie-podoba-rynek-jest-piekny-i-lubie-szukac-krasna.mp3"
+ },
+ {
+  "id": "jakie-polskie-jedzenie-lubisz",
+  "t": "Jakie polskie jedzenie lubisz?",
+  "n": "Que comida polonesa você gosta?",
+  "audio": "audio/pl/p/jakie-polskie-jedzenie-lubisz.mp3"
+ },
+ {
+  "id": "lubie-pierogi-i-zurek-bigos-tez-mi-smakuje-ale-jest-troche-c",
+  "t": "Lubię pierogi i żurek. Bigos też mi smakuje, ale jest trochę ciężki.",
+  "audio": "audio/pl/p/lubie-pierogi-i-zurek-bigos-tez-mi-smakuje-ale-jest-troche-c.mp3"
+ },
+ {
+  "id": "co-robisz-w-weekend",
+  "t": "Co robisz w weekend?",
+  "n": "O que você vai fazer no fim de semana?",
+  "audio": "audio/pl/p/co-robisz-w-weekend.mp3"
+ },
+ {
+  "id": "w-sobote-idziemy-z-radkiem-na-rynek-a-w-niedziele-jemy-obiad",
+  "t": "W sobotę idziemy z Radkiem na Rynek, a w niedzielę jemy obiad u jego rodziców.",
+  "audio": "audio/pl/p/w-sobote-idziemy-z-radkiem-na-rynek-a-w-niedziele-jemy-obiad.mp3"
+ },
+ {
+  "id": "co-robilas-wczoraj",
+  "t": "Co robiłaś wczoraj?",
+  "n": "O que você fez ontem?",
+  "audio": "audio/pl/p/co-robilas-wczoraj.mp3"
+ },
+ {
+  "id": "wczoraj-bylam-w-hali-stulecia-i-widzialam-fontanne-potem-pos",
+  "t": "Wczoraj byłam w Hali Stulecia i widziałam fontannę. Potem poszłam na pierogi.",
+  "audio": "audio/pl/p/wczoraj-bylam-w-hali-stulecia-i-widzialam-fontanne-potem-pos.mp3"
+ },
+ {
+  "id": "jak-wyglada-twoje-mieszkanie",
+  "t": "Jak wygląda twoje mieszkanie?",
+  "n": "Como é o seu apartamento?",
+  "audio": "audio/pl/p/jak-wyglada-twoje-mieszkanie.mp3"
+ },
+ {
+  "id": "mam-male-mieszkanie-jeden-pokoj-kuchnie-i-lazienke-okno-jest",
+  "t": "Mam małe mieszkanie: jeden pokój, kuchnię i łazienkę. Okno jest duże, więc jest dużo światła.",
+  "audio": "audio/pl/p/mam-male-mieszkanie-jeden-pokoj-kuchnie-i-lazienke-okno-jest.mp3"
+ },
+ {
+  "id": "za-czym-tesknisz-w-polsce",
+  "t": "Za czym tęsknisz w Polsce?",
+  "n": "Do que você sente saudade aqui na Polônia?",
+  "audio": "audio/pl/p/za-czym-tesknisz-w-polsce.mp3"
+ },
+ {
+  "id": "tesknie-za-mama-za-plaza-i-za-sloncem-tu-jest-dla-mnie-troch",
+  "t": "Tęsknię za mamą, za plażą i za słońcem. Tu jest dla mnie trochę za zimno.",
+  "audio": "audio/pl/p/tesknie-za-mama-za-plaza-i-za-sloncem-tu-jest-dla-mnie-troch.mp3"
+ },
+ {
+  "id": "jak-sie-ubierasz-kiedy-jest-zimno",
+  "t": "Jak się ubierasz, kiedy jest zimno?",
+  "n": "Como você se veste quando tá frio?",
+  "audio": "audio/pl/p/jak-sie-ubierasz-kiedy-jest-zimno.mp3"
+ },
+ {
+  "id": "zakladam-ciepla-kurtke-czapke-szalik-i-rekawiczki-bez-tego-n",
+  "t": "Zakładam ciepłą kurtkę, czapkę, szalik i rękawiczki. Bez tego nie wychodzę na dwór!",
+  "audio": "audio/pl/p/zakladam-ciepla-kurtke-czapke-szalik-i-rekawiczki-bez-tego-n.mp3"
+ },
+ {
+  "id": "co-lubisz-robic-w-wolnym-czasie",
+  "t": "Co lubisz robić w wolnym czasie?",
+  "n": "O que você gosta de fazer no tempo livre?",
+  "audio": "audio/pl/p/co-lubisz-robic-w-wolnym-czasie.mp3"
+ },
+ {
+  "id": "lubie-chodzic-na-spacer-nad-odra-czytac-ksiazki-i-chodzic-na",
+  "t": "Lubię chodzić na spacer nad Odrą, czytać książki i chodzić na basen.",
+  "audio": "audio/pl/p/lubie-chodzic-na-spacer-nad-odra-czytac-ksiazki-i-chodzic-na.mp3"
+ },
+ {
+  "id": "jak-swietujesz-boze-narodzenie-w-brazylii",
+  "t": "Jak świętujesz Boże Narodzenie w Brazylii?",
+  "n": "Como você comemora o Natal no Brasil?",
+  "audio": "audio/pl/p/jak-swietujesz-boze-narodzenie-w-brazylii.mp3"
+ },
+ {
+  "id": "w-brazylii-swieta-sa-latem-i-jest-goraco-jemy-kolacje-z-rodz",
+  "t": "W Brazylii święta są latem i jest gorąco. Jemy kolację z rodziną o północy, a potem czasem idziemy na plażę.",
+  "audio": "audio/pl/p/w-brazylii-swieta-sa-latem-i-jest-goraco-jemy-kolacje-z-rodz.mp3"
+ },
+ {
+  "id": "co-cie-zaskoczylo-w-polsce",
+  "t": "Co cię zaskoczyło w Polsce?",
+  "n": "O que te surpreendeu na Polônia?",
+  "audio": "audio/pl/p/co-cie-zaskoczylo-w-polsce.mp3"
+ },
+ {
+  "id": "zaskoczylo-mnie-ze-w-niedziele-sklepy-sa-zamkniete-i-ze-w-tr",
+  "t": "Zaskoczyło mnie, że w niedzielę sklepy są zamknięte. I że w tramwaju ludzie mówią bardzo cicho.",
+  "audio": "audio/pl/p/zaskoczylo-mnie-ze-w-niedziele-sklepy-sa-zamkniete-i-ze-w-tr.mp3"
+ },
+ {
+  "id": "czym-rozni-sie-wigilia-w-polsce-od-swiat-w-brazylii",
+  "t": "Czym różni się Wigilia w Polsce od świąt w Brazylii?",
+  "n": "Qual a diferença entre a Wigilia na Polônia e o Natal no Brasil?",
+  "audio": "audio/pl/p/czym-rozni-sie-wigilia-w-polsce-od-swiat-w-brazylii.mp3"
+ },
+ {
+  "id": "w-polsce-wigilia-jest-dwudziestego-czwartego-grudnia-jest-op",
+  "t": "W Polsce Wigilia jest dwudziestego czwartego grudnia: jest opłatek, karp i dwanaście potraw. W Brazylii jest gorąco, a na stole jest indyk.",
+  "audio": "audio/pl/p/w-polsce-wigilia-jest-dwudziestego-czwartego-grudnia-jest-op.mp3"
+ },
+ {
+  "id": "gdzie-chcialabys-mieszkac-za-piec-lat-i-dlaczego",
+  "t": "Gdzie chciałabyś mieszkać za pięć lat i dlaczego?",
+  "n": "Onde você gostaria de morar daqui a cinco anos, e por quê?",
+  "audio": "audio/pl/p/gdzie-chcialabys-mieszkac-za-piec-lat-i-dlaczego.mp3"
+ },
+ {
+  "id": "chcialabym-mieszkac-we-wroclawiu-z-radkiem-ale-zima-jezdzic-",
+  "t": "Chciałabym mieszkać we Wrocławiu z Radkiem, ale zimą jeździć do Natal, bo tęsknię za słońcem i rodziną.",
+  "audio": "audio/pl/p/chcialabym-mieszkac-we-wroclawiu-z-radkiem-ale-zima-jezdzic-.mp3"
+ },
+ {
+  "id": "no-to-zaczynamy",
+  "t": "No to zaczynamy!",
+  "audio": "audio/pl/p/no-to-zaczynamy.mp3"
+ },
+ {
+  "id": "lecimy-dalej",
+  "t": "Lecimy dalej!",
+  "audio": "audio/pl/p/lecimy-dalej.mp3"
+ },
+ {
+  "id": "super-slysze-cie",
+  "t": "Super! Słyszę cię.",
+  "audio": "audio/pl/p/super-slysze-cie.mp3"
+ },
+ {
+  "id": "jeszcze-dziesiec-minut-swietnie-ci-idzie",
+  "t": "Jeszcze dziesięć minut. Świetnie ci idzie!",
+  "audio": "audio/pl/p/jeszcze-dziesiec-minut-swietnie-ci-idzie.mp3"
+ },
+ {
+  "id": "koniec-brawo-marina",
+  "t": "Koniec! Brawo, Marina!",
+  "audio": "audio/pl/p/koniec-brawo-marina.mp3"
+ },
+ {
+  "id": "czesc-marina-rozgrzewka",
+  "t": "Cześć, Marina! Rozgrzewka?",
+  "audio": "audio/pl/p/czesc-marina-rozgrzewka.mp3"
+ },
+ {
+  "id": "brawo",
+  "t": "Brawo!",
+  "audio": "audio/pl/p/brawo.mp3"
+ },
+ {
+  "id": "super",
+  "t": "Super!",
+  "audio": "audio/pl/p/super.mp3"
+ },
+ {
+  "id": "swietnie",
+  "t": "Świetnie!",
+  "audio": "audio/pl/p/swietnie.mp3"
+ },
+ {
+  "id": "dokladnie-tak",
+  "t": "Dokładnie tak!",
+  "audio": "audio/pl/p/dokladnie-tak.mp3"
+ },
+ {
+  "id": "bardzo-dobrze",
+  "t": "Bardzo dobrze!",
+  "audio": "audio/pl/p/bardzo-dobrze.mp3"
+ },
+ {
+  "id": "ekstra",
+  "t": "Ekstra!",
+  "audio": "audio/pl/p/ekstra.mp3"
+ },
+ {
+  "id": "prawie",
+  "t": "Prawie!",
+  "audio": "audio/pl/p/prawie.mp3"
+ },
+ {
+  "id": "jeszcze-raz",
+  "t": "Jeszcze raz.",
+  "audio": "audio/pl/p/jeszcze-raz.mp3"
+ },
+ {
+  "id": "prawie-dobrze",
+  "t": "Prawie dobrze!",
+  "audio": "audio/pl/p/prawie-dobrze.mp3"
+ },
+ {
+  "id": "czesc-marina-uczymy-sie",
+  "t": "Cześć, Marina! Uczymy się?",
+  "n": "Oi, Marina! Bora estudar?",
+  "audio": "audio/pl/p/czesc-marina-uczymy-sie.mp3"
+ },
+ {
+  "id": "siema-marina-co-slychac",
+  "t": "Siema, Marina! Co słychać?",
+  "n": "E aí, Marina! Tudo certo?",
+  "audio": "audio/pl/p/siema-marina-co-slychac.mp3"
+ },
+ {
+  "id": "dzien-dobry-marina-lecimy",
+  "t": "Dzień dobry, Marina! Lecimy?",
+  "n": "Bom dia, Marina! Vamos lá?",
+  "audio": "audio/pl/p/dzien-dobry-marina-lecimy.mp3"
+ },
+ {
+  "id": "hej-marina-dzis-nowe-slowka",
+  "t": "Hej, Marina! Dziś nowe słówka.",
+  "n": "Ei, Marina! Hoje tem palavras novas.",
+  "audio": "audio/pl/p/hej-marina-dzis-nowe-slowka.mp3"
+ },
+ {
+  "id": "no-to-co-marina-po-polsku",
+  "t": "No to co, Marina? Po polsku?",
+  "n": "E aí, Marina? Bora pro polonês?",
+  "audio": "audio/pl/p/no-to-co-marina-po-polsku.mp3"
+ }
+]
