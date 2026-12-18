@@ -15,7 +15,7 @@
 //   1. Budżet znaków ELEVENLABS_BUDGET_CHARS (domyślnie 100 000) liczony
 //      w trwałym rejestrze budget/elevenlabs-ledger.json (commitowany do repo)
 //      przez WSZYSTKIE uruchomienia, także w chmurze. Po przekroczeniu — stop.
-//   2. Sprawdzenie kredytów na koncie przed startem.
+//   2. Sprawdzenie kredytów na koncie przed startem (ELEVENLABS_CREDITS_PER_CHAR: 1 domyślnie, min. 0,5).
 //   3. Pliki, które już istnieją, nigdy nie są generowane ponownie.
 //   4. Maks. 3 próby na nagranie; błędy 400/401/402/403/422 = natychmiastowy stop.
 //   5. 5 nieudanych nagrań z rzędu = stop.
@@ -87,6 +87,9 @@ const SLOW_MODEL = ENV.ELEVENLABS_SLOW_MODEL_ID || 'eleven_multilingual_v2';
 // Jak spoken() w apce: bez nawiasów, „a / b” → „a, b”, bez wielokropków.
 const spokenText = (t) => String(t).replace(/\s*\([^)]*\)/g, '').replace(/\s+\/\s+/g, ', ').replace(/[…_]+/g, ' ').replace(/\s+/g, ' ').trim();
 const BUDGET = parseInt(ENV.ELEVENLABS_BUDGET_CHARS || '100000', 10);
+// Ile kredytów konta kosztuje 1 znak (do sprawdzenia kredytów przed startem). Domyślnie 1 (najostrożniej).
+// Konto realnie liczy ok. 0,43–0,47 (DECYZJE 51/53); zgoda Radka: można podać najniżej 0,5.
+const CREDITS_PER_CHAR = Math.min(1, Math.max(0.5, parseFloat(ENV.ELEVENLABS_CREDITS_PER_CHAR || '1') || 1));
 // Chmura (Claude Code w przeglądarce): klucz dokleja proxy jako „network secret”,
 // więc w sesji go nie ma i nie wysyłamy nagłówka sami.
 const VIA_PROXY = ENV.ELEVENLABS_KEY_VIA_PROXY === '1';
@@ -224,7 +227,9 @@ async function tts(j) {
       if (s.status === 200) {
         const left = s.body.character_limit - s.body.character_count;
         console.log(`  Konto ElevenLabs:     plan ${s.body.tier}, zostało ${fmt(left)} kredytów`);
-        if (mode !== 'dry' && need > left) die(`Na koncie zostało ${fmt(left)} kredytów, a potrzeba ${fmt(need)}.`);
+        const needCredits = Math.ceil(need * CREDITS_PER_CHAR);
+        if (CREDITS_PER_CHAR < 1) console.log(`  Szacunek kredytów:    ${fmt(needCredits)} (${CREDITS_PER_CHAR} kredytu za znak)`);
+        if (mode !== 'dry' && needCredits > left) die(`Na koncie zostało ${fmt(left)} kredytów, a potrzeba ok. ${fmt(needCredits)}.`);
       } else {
         console.log(`  Konto ElevenLabs:     nie mogę odczytać (HTTP ${s.status}) — pilnuje tylko budżet projektu i limit klucza.`);
       }
