@@ -9,6 +9,7 @@
 //    node scripts/generate-audio.mjs --sample 10     # 10 próbek do odsłuchu
 //    node scripts/generate-audio.mjs --all --confirm # całość (tylko po zgodzie Radka)
 //    opcjonalnie: --only words|examples|lessons|drills|phrases|slow|slowex
+//    --course pl  → kurs Mariny (polski): public/data/pl/*, audio/pl/*, głos ELEVENLABS_VOICE_ID_PL, język pl
 //
 //  Bezpieczniki (NIE USUWAĆ, NIE OBCHODZIĆ — decyzja Radka):
 //   1. Budżet znaków ELEVENLABS_BUDGET_CHARS (domyślnie 100 000) liczony
@@ -49,6 +50,11 @@ if (has('--all')) mode = 'all';
 if (has('--dry-run')) mode = 'dry';
 const SAMPLE_N = Math.max(1, Math.min(30, parseInt(val('--sample') || '10', 10) || 10));
 const ONLY = val('--only');
+// Kurs: pt (Radek, domyślny) albo pl (Marina). Bezpieczniki i rejestr budżetu są wspólne.
+const COURSE = val('--course') === 'pl' ? 'pl' : 'pt';
+if (has('--course') && !['pt', 'pl'].includes(val('--course'))) die('--course przyjmuje tylko pt albo pl.');
+const DATA = path.join(PUBLIC, 'data', ...(COURSE === 'pl' ? ['pl'] : []));
+const AUD = COURSE === 'pl' ? 'audio/pl/' : 'audio/';
 
 if (mode === 'all' && !has('--confirm')) {
   die('Pełne generowanie wymaga flagi --confirm (dopiero po zgodzie Radka). Najpierw --dry-run i --sample 10.');
@@ -68,9 +74,12 @@ function loadEnv() {
 }
 const ENV = loadEnv();
 const KEY = ENV.ELEVENLABS_API_KEY || '';
-const VOICE = ENV.ELEVENLABS_VOICE_ID || '';
+const VOICE = (COURSE === 'pl' ? ENV.ELEVENLABS_VOICE_ID_PL : ENV.ELEVENLABS_VOICE_ID) || '';
 const MODEL = ENV.ELEVENLABS_MODEL_ID || '';
-const LANG = ENV.ELEVENLABS_LANGUAGE_CODE || '';
+const LANG = COURSE === 'pl' ? (ENV.ELEVENLABS_LANGUAGE_CODE_PL || 'pl') : (ENV.ELEVENLABS_LANGUAGE_CODE || '');
+// Tekst do nagrania: neutralne pole t (kurs pl) albo dawne pt (kurs pt).
+const T = (x) => x.t ?? x.pt;
+const EX = (w) => w.ex_t ?? w.ex_pt;
 // Wolne słówka (audio/ws) w tempie 0,8. eleven_v3 nie obsługuje tempa (speed),
 // więc te nagrania idą modelem v2 tym samym głosem (zgoda Radka, DECYZJE 51).
 const SLOW_SPEED = 0.8;
@@ -121,22 +130,22 @@ function buildJobs() {
     const out = path.join(PUBLIC, rel.replace(/^\/+/, ''));
     jobs.push({ kind, text: String(text).trim(), out, rel, region, ...opts });
   };
-  const words = readJson(path.join(PUBLIC, 'data', 'words.json'), []);
+  const words = readJson(path.join(DATA, 'words.json'), []);
   for (const w of words) {
-    add('words', w.pt, w.audio || `audio/w/${w.id}.mp3`, w.region);
-    add('examples', w.ex_pt, w.ex_audio || `audio/e/${w.id}.mp3`, w.region);
+    add('words', T(w), w.audio || `${AUD}w/${w.id}.mp3`, w.region);
+    add('examples', EX(w), w.ex_audio || `${AUD}e/${w.id}.mp3`, w.region);
   }
-  const lessons = readJson(path.join(PUBLIC, 'data', 'lessons.json'), []);
+  const lessons = readJson(path.join(DATA, 'lessons.json'), []);
   for (const l of lessons) {
-    for (const line of l.lines || []) add('lessons', line.pt, line.audio, 'lesson');
-    for (const d of l.drill || []) add('drills', d.pt, d.audio, 'drill');
+    for (const line of l.lines || []) add('lessons', T(line), line.audio, 'lesson');
+    for (const d of l.drill || []) add('drills', T(d), d.audio, 'drill');
   }
-  const phrases = readJson(path.join(PUBLIC, 'data', 'phrases.json'), []);
-  for (const p of phrases) add('phrases', p.pt, p.audio, 'phrase');
+  const phrases = readJson(path.join(DATA, 'phrases.json'), []);
+  for (const p of phrases) add('phrases', T(p), p.audio, 'phrase');
   // Wolne wersje na końcu kolejki (najmniej pilne, gdyby zadziałał limit czasu).
   const slow = { model: SLOW_MODEL, speed: SLOW_SPEED };
-  for (const w of words) add('slow', spokenText(w.pt), w.slow_audio || `audio/ws/${w.id}.mp3`, w.region, slow);
-  for (const w of words) add('slowex', spokenText(w.ex_pt || ''), w.ex_slow_audio || `audio/es/${w.id}.mp3`, w.region, slow);
+  for (const w of words) add('slow', spokenText(T(w)), w.slow_audio || `${AUD}ws/${w.id}.mp3`, w.region, slow);
+  for (const w of words) add('slowex', spokenText(EX(w) || ''), w.ex_slow_audio || `${AUD}es/${w.id}.mp3`, w.region, slow);
   // bez duplikatów ścieżek
   const seen = new Set();
   return jobs.filter((j) => (seen.has(j.out) ? false : seen.add(j.out)));
@@ -145,7 +154,7 @@ const exists = (j) => { try { return fs.statSync(j.out).size > 0; } catch { retu
 
 function pickSample(pending, n) {
   // mieszanka: słowa, zdania, slang z Natal/Nordeste
-  const reg = pending.filter((j) => j.region === 'natal' || j.region === 'nordeste');
+  const reg = pending.filter((j) => ['natal', 'nordeste', 'wroclaw', 'potoczny'].includes(j.region));
   const w = pending.filter((j) => j.kind === 'words' && !reg.includes(j));
   const e = pending.filter((j) => j.kind === 'examples');
   const out = [];
@@ -186,7 +195,7 @@ async function tts(j) {
 // ---------- główna część ----------
 (async () => {
   const all = buildJobs();
-  if (!all.length) die('Brak treści: public/data/words.json / lessons.json są puste lub nie istnieją.');
+  if (!all.length) die(`Brak treści: ${path.relative(ROOT, DATA)}/words.json / lessons.json są puste lub nie istnieją.`);
   const pending = all.filter((j) => !exists(j));
   let jobs = mode === 'sample' ? pickSample([...pending], SAMPLE_N) : pending;
 
@@ -194,7 +203,8 @@ async function tts(j) {
   const need = jobs.reduce((s, j) => s + j.text.length, 0);
   const allNeed = pending.reduce((s, j) => s + j.text.length, 0);
 
-  console.log('\n🇧🇷 Papo Potiguar — nagrania ElevenLabs');
+  console.log(COURSE === 'pl' ? '\n🇵🇱 Papo Polaco (kurs Mariny) — nagrania ElevenLabs' : '\n🇧🇷 Papo Potiguar — nagrania ElevenLabs');
+  console.log(`  Kurs / głos / język:  ${COURSE} / ${VOICE || '(brak głosu)'} / ${LANG || '-'}`);
   console.log(`  Tryb:                 ${mode === 'dry' ? 'DRY-RUN (nic nie wydaję)' : mode === 'sample' ? `próbki (${jobs.length})` : 'PEŁNE'}`);
   console.log(`  Nagrań w sumie:       ${fmt(all.length)}  (gotowe: ${fmt(all.length - pending.length)}, do zrobienia: ${fmt(pending.length)})`);
   console.log(`  Znaki do zrobienia:   ${fmt(allNeed)}  (w tym uruchomieniu: ${fmt(need)})`);
@@ -225,7 +235,7 @@ async function tts(j) {
 
   if (mode === 'dry') { console.log('\n✓ Dry-run zakończony. Nic nie zostało wydane.\n'); return; }
 
-  if ((!KEY && !VIA_PROXY) || !VOICE || !MODEL) die('Brakuje klucza (ELEVENLABS_API_KEY albo ELEVENLABS_KEY_VIA_PROXY=1), ELEVENLABS_VOICE_ID albo ELEVENLABS_MODEL_ID.');
+  if ((!KEY && !VIA_PROXY) || !VOICE || !MODEL) die(`Brakuje klucza (ELEVENLABS_API_KEY albo ELEVENLABS_KEY_VIA_PROXY=1), ${COURSE === 'pl' ? 'ELEVENLABS_VOICE_ID_PL' : 'ELEVENLABS_VOICE_ID'} albo ELEVENLABS_MODEL_ID.`);
   if (ledger.used_chars + need > BUDGET) die(`To uruchomienie przekroczyłoby budżet (${fmt(ledger.used_chars + need)} > ${fmt(BUDGET)}).`);
   if (!jobs.length) { console.log('\n✓ Wszystko już wygenerowane.\n'); return; }
 

@@ -1,0 +1,1001 @@
+# rank|pl|pt_gloss|kind|region|topic
+1|cześć|oi / tchau|word|geral|cumprimentos
+2|tak|sim|word|geral|básico
+3|nie|não|word|geral|básico
+4|dzień dobry|bom dia / boa tarde|phrase|geral|cumprimentos
+5|dziękuję|obrigada|word|geral|cumprimentos
+6|proszę|por favor / aqui está|word|geral|cumprimentos
+7|ja|eu|word|geral|básico
+8|ty|você (tu)|word|geral|básico
+9|jestem|eu sou / eu estou|word|geral|básico
+10|to|isso / isto|word|geral|básico
+11|co?|o quê?|word|geral|perguntas
+12|jak się masz?|como você está?|phrase|geral|cumprimentos
+13|dobrze|bem|word|geral|básico
+14|nie rozumiem|não entendo|phrase|geral|básico
+15|przepraszam|desculpa / com licença|word|geral|cumprimentos
+16|mam|eu tenho|word|geral|básico
+17|chcę|eu quero|word|geral|básico
+18|on|ele|word|geral|básico
+19|ona|ela|word|geral|básico
+20|my|nós / a gente|word|geral|básico
+21|wy|vocês|word|geral|básico
+22|oni|eles|word|geral|básico
+23|jest|é / está / tem (existe)|word|geral|básico
+24|i|e|word|geral|básico
+25|a|e / e aí (contraste)|word|geral|básico
+26|ale|mas|word|geral|básico
+27|gdzie?|onde?|word|geral|perguntas
+28|kiedy?|quando?|word|geral|perguntas
+29|dlaczego?|por quê?|word|geral|perguntas
+30|kto?|quem?|word|geral|perguntas
+31|ile?|quanto? / quantos?|word|geral|perguntas
+32|jak?|como?|word|geral|perguntas
+33|który?|qual?|word|geral|perguntas
+34|możesz powtórzyć?|pode repetir?|phrase|geral|básico
+35|jeden|um|word|geral|números
+36|dwa|dois|word|geral|números
+37|trzy|três|word|geral|números
+38|cztery|quatro|word|geral|números
+39|pięć|cinco|word|geral|números
+40|sześć|seis|word|geral|números
+41|siedem|sete|word|geral|números
+42|osiem|oito|word|geral|números
+43|dziewięć|nove|word|geral|números
+44|dziesięć|dez|word|geral|números
+45|dobry wieczór|boa noite (ao chegar)|phrase|geral|cumprimentos
+46|dobranoc|boa noite (ao dormir)|word|geral|cumprimentos
+47|do widzenia|até logo (formal)|phrase|geral|cumprimentos
+48|na razie|até mais / por enquanto|phrase|geral|cumprimentos
+49|hej|oi / ei|word|potoczny|cumprimentos
+50|idę|eu vou (a pé)|word|geral|básico
+51|jadę|eu vou (de carro / bonde)|word|geral|transporte
+52|lubię|eu gosto|word|geral|básico
+53|kocham cię|eu te amo|phrase|geral|sentimentos
+54|wiem|eu sei|word|geral|básico
+55|nie wiem|não sei|phrase|geral|básico
+56|mogę?|posso?|word|geral|básico
+57|muszę|eu preciso / tenho que|word|geral|básico
+58|mówię|eu falo|word|geral|básico
+59|mówisz po angielsku?|você fala inglês?|phrase|geral|básico
+60|mówię trochę po polsku|falo um pouco de polonês|phrase|geral|básico
+61|jestem z Brazylii|sou do Brasil|phrase|geral|cumprimentos
+62|mam na imię Marina|meu nome é Marina|phrase|geral|cumprimentos
+63|jak masz na imię?|qual é o seu nome?|phrase|geral|cumprimentos
+64|miło mi|prazer (em conhecer)|phrase|geral|cumprimentos
+65|woda|água|word|geral|comida
+66|też|também|word|geral|básico
+67|już|já|word|geral|básico
+68|jeszcze|ainda / mais|word|geral|básico
+69|tylko|só / apenas|word|geral|básico
+70|bardzo|muito (intensidade)|word|geral|básico
+71|dużo|muito (quantidade)|word|geral|básico
+72|mało|pouco|word|geral|básico
+73|trochę|um pouco|word|geral|básico
+74|tu|aqui|word|geral|básico
+75|tam|lá / ali|word|geral|básico
+76|teraz|agora|word|geral|tempo
+77|potem|depois|word|geral|tempo
+78|dzisiaj|hoje|word|geral|tempo
+79|jutro|amanhã|word|geral|tempo
+80|wczoraj|ontem|word|geral|tempo
+81|że|que (conjunção)|word|geral|básico
+82|bo|porque|word|geral|básico
+83|albo|ou|word|geral|básico
+84|jeśli|se (condição)|word|geral|básico
+85|z|com / de|word|geral|básico
+86|w|em / dentro de|word|geral|básico
+87|na|em / sobre / para|word|geral|básico
+88|do|para / até|word|geral|básico
+89|dla|para (alguém)|word|geral|básico
+90|bez|sem|word|geral|básico
+91|ile to kosztuje?|quanto custa?|phrase|geral|compras
+92|poproszę|eu queria / me vê, por favor|word|geral|compras
+93|gdzie jest toaleta?|onde fica o banheiro?|phrase|geral|básico
+94|pomocy!|socorro!|word|geral|saúde
+95|nie ma problemu|sem problema|phrase|geral|básico
+96|dobra|beleza / tá bom|word|potoczny|básico
+97|okej|ok|word|potoczny|básico
+98|spoko|tranquilo / de boa|word|potoczny|básico
+99|wszystko|tudo|word|geral|básico
+100|nic|nada|word|geral|básico
+101|ktoś|alguém|word|geral|básico
+102|coś|alguma coisa|word|geral|básico
+103|mój / moja|meu / minha|word|geral|básico
+104|twój / twoja|seu / sua (teu / tua)|word|geral|básico
+105|ten / ta|este / esta|word|geral|básico
+106|czas|tempo (horas)|word|geral|tempo
+107|dzień|dia|word|geral|tempo
+108|noc|noite|word|geral|tempo
+109|rano|de manhã|word|geral|tempo
+110|wieczorem|à noite|word|geral|tempo
+111|godzina|hora|word|geral|tempo
+112|która godzina?|que horas são?|phrase|geral|tempo
+113|chwila|momento|word|geral|tempo
+114|chwileczkę|só um minutinho|word|geral|tempo
+115|zaraz|já já / daqui a pouco|word|geral|tempo
+116|zawsze|sempre|word|geral|tempo
+117|nigdy|nunca|word|geral|tempo
+118|często|com frequência|word|geral|tempo
+119|czasami|às vezes|word|geral|tempo
+120|człowiek|pessoa / ser humano|word|geral|pessoas
+121|dom|casa|word|geral|casa
+122|w domu|em casa|phrase|geral|casa
+123|praca|trabalho|word|geral|trabalho
+124|jedzenie|comida|word|geral|comida
+125|jem|eu como|word|geral|comida
+126|piję|eu bebo|word|geral|comida
+127|śpię|eu durmo|word|geral|casa
+128|jestem głodna|estou com fome|phrase|geral|comida
+129|chce mi się pić|estou com sede|phrase|geral|comida
+130|jestem zmęczona|estou cansada|phrase|geral|sentimentos
+131|Polska|Polônia|word|geral|viagem
+132|po polsku|em polonês|phrase|geral|básico
+133|Wrocław|Wrocław (cidade do Radek)|word|wroclaw|cidade
+134|rozumiem|entendo|word|geral|básico
+135|słucham?|pois não? / como?|word|geral|básico
+136|mów wolniej, proszę|fala mais devagar, por favor|phrase|geral|básico
+137|co to jest?|o que é isso?|phrase|geral|perguntas
+138|co to znaczy?|o que isso significa?|phrase|geral|perguntas
+139|jak to się mówi po polsku?|como se diz isso em polonês?|phrase|geral|básico
+140|nie ma|não tem|phrase|geral|básico
+141|jasne|claro|word|potoczny|básico
+142|wszystko w porządku?|tá tudo certo?|phrase|geral|cumprimentos
+143|w porządku|tudo bem / ok|phrase|geral|básico
+144|super|ótimo / massa|word|potoczny|básico
+145|siema|e aí|word|potoczny|cumprimentos
+146|mama|mãe|word|geral|família
+147|tata|pai|word|geral|família
+148|chłopak|namorado / rapaz|word|geral|família
+149|przyjaciel / przyjaciółka|amigo / amiga (próximo)|word|geral|pessoas
+150|rodzina|família|word|geral|família
+151|nara|tchau (até mais)|word|potoczny|cumprimentos
+152|pa|tchau|word|potoczny|cumprimentos
+153|do zobaczenia|até logo / a gente se vê|phrase|geral|cumprimentos
+154|dzięki|valeu|word|potoczny|cumprimentos
+155|dziękuję bardzo|muito obrigada|phrase|geral|cumprimentos
+156|nie ma za co|de nada|phrase|geral|cumprimentos
+157|smacznego!|bom apetite!|word|geral|comida
+158|na zdrowie!|saúde! (brinde)|phrase|geral|festa
+159|jesteś|você é / você está|word|geral|básico
+160|masz|você tem|word|geral|básico
+161|chcesz?|você quer?|word|geral|básico
+162|możesz?|você pode?|word|geral|básico
+163|możemy|a gente pode|word|geral|básico
+164|idziemy?|vamos? (a pé)|word|geral|básico
+165|chodź!|vem!|word|geral|básico
+166|zobacz!|olha!|word|geral|básico
+167|daj|dá / me dá|word|geral|básico
+168|robię|eu faço|word|geral|básico
+169|co robisz?|o que você tá fazendo?|phrase|geral|perguntas
+170|co tam?|e aí, beleza?|phrase|potoczny|cumprimentos
+171|czekam|eu espero / tô esperando|word|geral|básico
+172|poczekaj!|espera!|word|geral|básico
+173|szukam|eu procuro|word|geral|básico
+174|widzę|eu vejo|word|geral|básico
+175|słyszę|eu ouço|word|geral|básico
+176|myślę|eu acho / eu penso|word|geral|básico
+177|serio?|sério?|word|potoczny|básico
+178|pamiętam|eu lembro|word|geral|básico
+179|zapomniałam|eu esqueci|word|geral|básico
+180|byłam|eu estava / eu fui|word|geral|básico
+181|było|foi / estava (isso)|word|geral|básico
+182|będę|eu vou estar / vou ser|word|geral|básico
+183|będzie|vai ser / vai ter|word|geral|básico
+184|Rynek|praça central (Rynek)|word|wroclaw|cidade
+185|mieszkam|eu moro|word|geral|casa
+186|pracuję|eu trabalho|word|geral|trabalho
+187|uczę się polskiego|estou aprendendo polonês|phrase|geral|básico
+188|chciałabym|eu gostaria|word|geral|básico
+189|chciałam|eu queria|word|geral|básico
+190|potrzebuję|eu preciso (de algo)|word|geral|básico
+191|czy|partícula de pergunta (sim ou não)|word|geral|perguntas
+192|rozumiesz?|você entende?|word|geral|básico
+193|znam|eu conheço|word|geral|básico
+194|no weź!|ah, para! / qual é!|phrase|potoczny|básico
+195|jak to?|como assim?|phrase|geral|perguntas
+196|co się stało?|o que aconteceu?|phrase|geral|perguntas
+197|nic się nie stało|não foi nada|phrase|geral|básico
+198|skąd jesteś?|de onde você é?|phrase|geral|cumprimentos
+199|ile masz lat?|quantos anos você tem?|phrase|geral|cumprimentos
+200|co słychać?|quais as novidades?|phrase|geral|cumprimentos
+201|jak leci?|como vai? / e aí?|phrase|potoczny|cumprimentos
+202|co u ciebie?|como você tá? (e as novidades?)|phrase|geral|cumprimentos
+203|wszystko dobrze|tudo bem|phrase|geral|cumprimentos
+204|krasnal|anãozinho (estátua de Wrocław)|word|wroclaw|cidade
+205|kupię|eu vou comprar|word|geral|compras
+206|kupiłam|eu comprei|word|geral|compras
+207|płacę|eu pago|word|geral|compras
+208|mogę zapłacić kartą?|posso pagar com cartão?|phrase|geral|compras
+209|gotówka|dinheiro vivo|word|geral|compras
+210|pieniądze|dinheiro|word|geral|compras
+211|kasa|grana / caixa|word|potoczny|compras
+212|fajny / fajna|legal|word|potoczny|básico
+213|fajnie|que legal|word|potoczny|básico
+214|ładny / ładna|bonito / bonita|word|geral|básico
+215|piękny / piękna|lindo / linda|word|geral|básico
+216|duży|grande|word|geral|básico
+217|mały|pequeno|word|geral|básico
+218|nowy|novo|word|geral|básico
+219|stary|velho|word|geral|básico
+220|dobry|bom|word|geral|básico
+221|zły|ruim / mau|word|geral|básico
+222|luz|de boa / tranquilo|word|potoczny|básico
+223|ważne|importante|word|geral|básico
+224|trudne|difícil|word|geral|básico
+225|łatwe|fácil|word|geral|básico
+226|zimno|frio (tá frio)|word|geral|tempo
+227|ciepło|quentinho (tá agradável)|word|geral|tempo
+228|gorąco|calor (tá quente)|word|geral|tempo
+229|pogoda|tempo (clima)|word|geral|tempo
+230|pada deszcz|tá chovendo|phrase|geral|tempo
+231|pada śnieg|tá nevando|phrase|geral|tempo
+232|słońce|sol|word|geral|natureza
+233|mega|mega / super|word|potoczny|básico
+234|ulica|rua|word|geral|cidade
+235|miasto|cidade|word|geral|cidade
+236|sklep|loja / mercadinho|word|geral|compras
+237|tramwaj|bonde|word|geral|transporte
+238|przystanek|ponto (de ônibus / bonde)|word|geral|transporte
+239|bilet|passagem / bilhete|word|geral|transporte
+240|autobus|ônibus|word|geral|transporte
+241|samochód|carro|word|geral|transporte
+242|pociąg|trem|word|geral|transporte
+243|Odra|rio Oder|word|wroclaw|cidade
+244|kawa|café|word|geral|comida
+245|herbata|chá|word|geral|comida
+246|piwo|cerveja|word|geral|comida
+247|chleb|pão|word|geral|comida
+248|bułka|pãozinho|word|geral|comida
+249|mleko|leite|word|geral|comida
+250|masakra|que horror / um caos|word|potoczny|sentimentos
+251|wiesz co?|sabe de uma coisa?|phrase|potoczny|básico
+252|no|é / pois é / então|word|potoczny|básico
+253|no właśnie|pois é / exatamente|phrase|potoczny|básico
+254|naprawdę|de verdade|word|geral|básico
+255|może|talvez|word|geral|básico
+256|chyba|acho que / provavelmente|word|geral|básico
+257|na pewno|com certeza|phrase|geral|básico
+258|oczywiście|claro / obviamente|word|geral|básico
+259|razem|juntos|word|geral|básico
+260|sama|sozinha|word|geral|básico
+261|inny|outro (diferente)|word|geral|básico
+262|jeszcze raz|mais uma vez|phrase|geral|básico
+263|raz|uma vez|word|geral|números
+264|pierwszy|primeiro|word|geral|números
+265|ostatni|último|word|geral|básico
+266|więcej|mais|word|geral|básico
+267|mniej|menos|word|geral|básico
+268|lepiej|melhor|word|geral|básico
+269|gorzej|pior|word|geral|básico
+270|szybko|rápido|word|geral|básico
+271|wolno|devagar|word|geral|básico
+272|idziemy na Rynek?|vamos pro Rynek?|phrase|wroclaw|cidade
+273|blisko|perto|word|geral|cidade
+274|daleko|longe|word|geral|cidade
+275|prosto|reto / em frente|word|geral|cidade
+276|w lewo|à esquerda|phrase|geral|cidade
+277|w prawo|à direita|phrase|geral|cidade
+278|babcia|avó|word|geral|família
+279|dziadek|avô|word|geral|família
+280|brat|irmão|word|geral|família
+281|siostra|irmã|word|geral|família
+282|rodzice|pais (pai e mãe)|word|geral|família
+283|dziecko|criança|word|geral|família
+284|kumpel|parceiro / brother|word|potoczny|pessoas
+285|syn|filho|word|geral|família
+286|córka|filha|word|geral|família
+287|mąż|marido|word|geral|família
+288|żona|esposa|word|geral|família
+289|dziewczyna|namorada / garota|word|geral|família
+290|kolega / koleżanka|colega / amigo (amiga)|word|geral|pessoas
+291|znajomi|conhecidos / turma|word|geral|pessoas
+292|ludzie|gente / pessoas|word|geral|pessoas
+293|pan|o senhor|word|geral|pessoas
+294|pani|a senhora|word|geral|pessoas
+295|państwo|os senhores (formal)|word|geral|pessoas
+296|kochanie|amor (apelido)|word|geral|sentimentos
+297|skarbie|meu bem|word|potoczny|sentimentos
+298|tęsknię za tobą|tô com saudade de você|phrase|geral|sentimentos
+299|podoba mi się|eu gosto disso / me agrada|phrase|geral|sentimentos
+300|cieszę się|fico feliz|phrase|geral|sentimentos
+301|szczęśliwa|feliz|word|geral|sentimentos
+302|smutna|triste|word|geral|sentimentos
+303|zdenerwowana|nervosa / irritada|word|geral|sentimentos
+304|spokojnie|calma|word|geral|sentimentos
+305|boję się|tô com medo|phrase|geral|sentimentos
+306|martwię się|tô preocupada|phrase|geral|sentimentos
+307|nie martw się|não se preocupa|phrase|geral|sentimentos
+308|trzymaj się!|se cuida!|phrase|potoczny|cumprimentos
+309|szukamy krasnali?|vamos procurar os anõezinhos?|phrase|wroclaw|lazer
+310|jestem chora|tô doente|phrase|geral|saúde
+311|boli mnie głowa|tô com dor de cabeça|phrase|geral|saúde
+312|lekarz|médico|word|geral|saúde
+313|apteka|farmácia|word|geral|saúde
+314|szpital|hospital|word|geral|saúde
+315|lekarstwo|remédio|word|geral|saúde
+316|źle się czuję|tô me sentindo mal|phrase|geral|saúde
+317|czuję się lepiej|tô me sentindo melhor|phrase|geral|saúde
+318|pierogi|pierogi (pastel cozido)|word|geral|comida
+319|ziemniaki|batatas|word|geral|comida
+320|zupa|sopa|word|geral|comida
+321|mięso|carne|word|geral|comida
+322|ryba|peixe|word|geral|comida
+323|kurczak|frango|word|geral|comida
+324|ser|queijo|word|geral|comida
+325|jajko|ovo|word|geral|comida
+326|śniadanie|café da manhã|word|geral|comida
+327|obiad|almoço (refeição principal)|word|geral|comida
+328|kolacja|jantar|word|geral|comida
+329|pyszne!|delicioso!|word|geral|comida
+330|poproszę rachunek|a conta, por favor|phrase|geral|comida
+331|ile się należy?|quanto deu?|phrase|potoczny|compras
+332|stawiam|é por minha conta|word|potoczny|festa
+333|nad Odrą|à beira do Oder|phrase|wroclaw|cidade
+334|witamy we Wrocławiu!|bem-vindos a Wrocław!|phrase|wroclaw|cidade
+335|jedenaście|onze|word|geral|números
+336|dwanaście|doze|word|geral|números
+337|trzynaście|treze|word|geral|números
+338|czternaście|catorze|word|geral|números
+339|piętnaście|quinze|word|geral|números
+340|szesnaście|dezesseis|word|geral|números
+341|siedemnaście|dezessete|word|geral|números
+342|osiemnaście|dezoito|word|geral|números
+343|dziewiętnaście|dezenove|word|geral|números
+344|dwadzieścia|vinte|word|geral|números
+345|zero|zero|word|geral|números
+346|sto|cem|word|geral|números
+347|tysiąc|mil|word|geral|números
+348|pół|meio / metade|word|geral|números
+349|złoty|zloty (moeda polonesa)|word|geral|compras
+350|czemu?|por quê? (informal)|word|potoczny|perguntas
+351|dawaj!|bora! / vai!|word|potoczny|básico
+352|poniedziałek|segunda-feira|word|geral|tempo
+353|wtorek|terça-feira|word|geral|tempo
+354|środa|quarta-feira|word|geral|tempo
+355|czwartek|quinta-feira|word|geral|tempo
+356|piątek|sexta-feira|word|geral|tempo
+357|sobota|sábado|word|geral|tempo
+358|niedziela|domingo|word|geral|tempo
+359|tydzień|semana|word|geral|tempo
+360|weekend|fim de semana|word|geral|tempo
+361|rok|ano|word|geral|tempo
+362|miesiąc|mês|word|geral|tempo
+363|minuta|minuto|word|geral|tempo
+364|wcześnie|cedo|word|geral|tempo
+365|późno|tarde|word|geral|tempo
+366|spóźnię się|vou me atrasar|phrase|geral|tempo
+367|o której?|a que horas?|phrase|geral|tempo
+368|do jutra!|até amanhã!|phrase|geral|cumprimentos
+369|ogarnę|eu dou um jeito / eu resolvo|word|potoczny|básico
+370|git|show / tá certo|word|potoczny|básico
+371|w sumie|pensando bem / no fim das contas|phrase|potoczny|básico
+372|co porabiasz?|o que você anda fazendo?|phrase|potoczny|cumprimentos
+373|kopę lat!|quanto tempo! (sem se ver)|phrase|potoczny|cumprimentos
+374|spotkajmy się pod Fredrą|vamos nos encontrar na estátua do Fredro|phrase|wroclaw|cidade
+375|Ratusz|antiga prefeitura (no Rynek)|word|wroclaw|cidade
+376|mówię po portugalsku|eu falo português|phrase|geral|básico
+377|nie mówię dobrze po polsku|não falo bem polonês|phrase|geral|básico
+378|zgubiłam się|eu me perdi|phrase|geral|cidade
+379|gdzie jest przystanek?|onde fica o ponto?|phrase|geral|transporte
+380|jak dojść do Rynku?|como eu chego no Rynek?|phrase|wroclaw|cidade
+381|potrzebuję pomocy|preciso de ajuda|phrase|geral|saúde
+382|napisz to, proszę|escreve isso, por favor|phrase|geral|básico
+383|jak to się pisze?|como se escreve isso?|phrase|geral|básico
+384|mam pytanie|tenho uma pergunta|phrase|geral|básico
+385|nie mam czasu|não tenho tempo|phrase|geral|tempo
+386|nie mam pojęcia|não faço ideia|phrase|geral|básico
+387|zgadzam się|eu concordo|phrase|geral|básico
+388|to prawda|é verdade|phrase|geral|básico
+389|prawda?|né? / não é?|word|geral|básico
+390|masz rację|você tem razão|phrase|geral|básico
+391|szkoda|que pena|word|geral|sentimentos
+392|niestety|infelizmente|word|geral|básico
+393|na szczęście|felizmente|phrase|geral|básico
+394|w ogóle|de jeito nenhum / no geral|phrase|geral|básico
+395|przecież|mas / afinal (é óbvio)|word|geral|básico
+396|właśnie|justamente / agora mesmo|word|geral|básico
+397|może być|pode ser|phrase|geral|básico
+398|nieważne|deixa pra lá|word|geral|básico
+399|wszystko jedno|tanto faz|phrase|geral|básico
+400|zależy|depende|word|geral|básico
+401|to znaczy|quer dizer|phrase|geral|básico
+402|na przykład|por exemplo|phrase|geral|básico
+403|zgoda|combinado|word|geral|básico
+404|MPK|transporte público de Wrocław (MPK)|word|wroclaw|transporte
+405|ziomek|mano / brother|word|potoczny|pessoas
+406|impreza|festa / balada|word|potoczny|festa
+407|no to lecimy!|então bora!|phrase|potoczny|básico
+408|na luzie|de boa / na tranquilidade|phrase|potoczny|básico
+409|czaję|saquei / entendi|word|potoczny|básico
+410|o matko!|ai, meu Deus!|phrase|potoczny|sentimentos
+411|o rany!|nossa! / caramba!|phrase|potoczny|sentimentos
+412|no nie!|ah, não!|phrase|potoczny|sentimentos
+413|czyj?|de quem?|word|geral|perguntas
+414|jaki? / jaka?|que tipo de? / como?|word|geral|perguntas
+415|skąd?|de onde?|word|geral|perguntas
+416|dokąd idziesz?|aonde você vai?|phrase|geral|perguntas
+417|po co?|pra quê?|phrase|geral|perguntas
+418|o co chodzi?|qual é o problema? / do que se trata?|phrase|geral|perguntas
+419|gotuję|eu cozinho|word|geral|casa
+420|piszę|eu escrevo|word|geral|básico
+421|czytam|eu leio|word|geral|lazer
+422|oglądam|eu assisto|word|geral|lazer
+423|słucham muzyki|escuto música|phrase|geral|lazer
+424|tańczę|eu danço|word|geral|festa
+425|pomożesz mi?|você me ajuda?|phrase|geral|básico
+426|dasz radę!|você consegue!|phrase|potoczny|sentimentos
+427|spróbuję|vou tentar|word|geral|básico
+428|wracam|tô voltando|word|geral|básico
+429|przyjdę|eu vou (aí) / eu apareço|word|geral|básico
+430|przyjechałam|eu cheguei (de viagem)|word|geral|viagem
+431|już jestem!|cheguei! / já tô aqui!|phrase|geral|básico
+432|wychodzę|tô saindo|word|geral|casa
+433|otwarte|aberto|word|geral|compras
+434|zamknięte|fechado|word|geral|compras
+435|wydaje mi się|me parece / acho que|phrase|geral|básico
+436|obiecuję|eu prometo|word|geral|sentimentos
+437|przepraszam za spóźnienie|desculpa o atraso|phrase|geral|cumprimentos
+438|gratuluję!|parabéns! (conquista)|word|geral|festa
+439|powodzenia!|boa sorte!|word|geral|cumprimentos
+440|miłego dnia!|tenha um bom dia!|phrase|geral|cumprimentos
+441|Ostrów Tumski|ilha da Catedral (Ostrów Tumski)|word|wroclaw|cidade
+442|wrocławianka / wrocławianin|moradora / morador de Wrocław|word|wroclaw|pessoas
+443|powiedziałam|eu disse|word|geral|básico
+444|zrobiłam|eu fiz|word|geral|básico
+445|poszłam|eu fui (a pé)|word|geral|básico
+446|widziałam|eu vi|word|geral|básico
+447|dostałam|eu ganhei / eu recebi|word|geral|básico
+448|powiedz|fala / diz|word|geral|básico
+449|słuchaj|escuta (olha só)|word|geral|básico
+450|uważaj!|cuidado!|word|geral|básico
+451|jedziemy!|vamos! (de carro / bonde)|word|geral|transporte
+452|siadaj!|senta!|word|geral|casa
+453|częstuj się!|pode se servir!|phrase|geral|comida
+454|mam nadzieję|eu espero (que)|phrase|geral|sentimentos
+455|smakuje mi|tô gostando (do sabor)|phrase|geral|comida
+456|nienawidzę|eu odeio|word|geral|sentimentos
+457|wolę|eu prefiro|word|geral|básico
+458|umiem|eu sei (fazer)|word|geral|básico
+459|muszę lecieć|preciso ir (vazar)|phrase|potoczny|básico
+460|spadamy|vamos vazar|word|potoczny|básico
+461|zmykam|vou nessa|word|potoczny|cumprimentos
+462|wpadnij!|dá uma passada lá!|word|potoczny|lazer
+463|ciekawy|interessante|word|geral|básico
+464|nudny|chato (sem graça)|word|geral|básico
+465|jestem zajęta|tô ocupada|phrase|geral|trabalho
+466|czy to miejsce jest wolne?|esse lugar tá livre?|phrase|geral|transporte
+467|gotowa|pronta|word|geral|básico
+468|młody|jovem|word|geral|pessoas
+469|wysoki|alto|word|geral|pessoas
+470|niski|baixo|word|geral|pessoas
+471|drogo|caro|word|geral|compras
+472|tanio|barato|word|geral|compras
+473|czysty|limpo|word|geral|casa
+474|brudny|sujo|word|geral|casa
+475|słodki|doce / fofo|word|geral|comida
+476|ostry|apimentado / afiado|word|geral|comida
+477|miły / miła|simpático / simpática|word|geral|pessoas
+478|zabawny|engraçado|word|geral|pessoas
+479|przystojny|bonitão (homem)|word|geral|pessoas
+480|polski|polonês (adjetivo)|word|geral|básico
+481|Brazylia|Brasil|word|geral|viagem
+482|Brazylijka|brasileira|word|geral|pessoas
+483|Polak / Polka|polonês / polonesa|word|geral|pessoas
+484|Hala Stulecia|Salão do Centenário|word|wroclaw|cidade
+485|Sky Tower|Sky Tower (prédio mais alto)|word|wroclaw|cidade
+486|zoo|zoológico|word|geral|lazer
+487|Afrykarium|Afrykarium (aquário do zoo)|word|wroclaw|lazer
+488|buziaki|beijos|word|potoczny|cumprimentos
+489|kolorowych snów|bons sonhos|phrase|geral|cumprimentos
+490|mieszkanie|apartamento|word|geral|casa
+491|pokój|quarto / cômodo|word|geral|casa
+492|kuchnia|cozinha|word|geral|casa
+493|łazienka|banheiro|word|geral|casa
+494|okno|janela|word|geral|casa
+495|drzwi|porta|word|geral|casa
+496|stół|mesa|word|geral|casa
+497|łóżko|cama|word|geral|casa
+498|klucze|chaves|word|geral|casa
+499|lodówka|geladeira|word|geral|casa
+500|ogrzewanie|aquecimento|word|geral|casa
+501|prysznic|chuveiro|word|geral|casa
+502|światło|luz|word|geral|casa
+503|nie chce mi się|tô com preguiça / não tô a fim|phrase|potoczny|sentimentos
+504|jaram się|tô empolgada|phrase|potoczny|sentimentos
+505|bez sensu|sem sentido / nada a ver|phrase|potoczny|básico
+506|centrum|centro|word|geral|cidade
+507|most|ponte|word|geral|cidade
+508|rzeka|rio|word|geral|natureza
+509|park|parque|word|geral|cidade
+510|kościół|igreja|word|geral|cidade
+511|plac|praça|word|geral|cidade
+512|kawiarnia|cafeteria|word|geral|cidade
+513|restauracja|restaurante|word|geral|comida
+514|bar mleczny|restaurante popular barato (bar mleczny)|phrase|geral|comida
+515|Żabka|Żabka (lojinha de conveniência)|word|geral|compras
+516|bankomat|caixa eletrônico|word|geral|compras
+517|kantor|casa de câmbio|word|geral|compras
+518|dworzec|estação (rodoviária / trem)|word|geral|transporte
+519|lotnisko|aeroporto|word|geral|transporte
+520|hotel|hotel|word|geral|viagem
+521|muzeum|museu|word|geral|lazer
+522|kino|cinema|word|geral|lazer
+523|Panorama Racławicka|Panorama Racławicka (pintura gigante)|word|wroclaw|lazer
+524|rower|bicicleta|word|geral|transporte
+525|taksówka|táxi|word|geral|transporte
+526|kierowca|motorista|word|geral|transporte
+527|wysiadam|eu desço (do bonde / ônibus)|word|geral|transporte
+528|przesiadka|baldeação|word|geral|transporte
+529|korek|engarrafamento|word|geral|transporte
+530|na piechotę|a pé|phrase|potoczny|transporte
+531|kanar|fiscal de passagem|word|potoczny|transporte
+532|na gapę|sem pagar passagem (de calote)|phrase|potoczny|transporte
+533|rower miejski|bicicleta compartilhada da cidade|phrase|wroclaw|transporte
+534|Urbancard|Urbancard (cartão de transporte de Wrocław)|word|wroclaw|transporte
+535|kasownik|validador de bilhete|word|geral|transporte
+536|biletomat|máquina de bilhetes|word|geral|transporte
+537|poczta|correio|word|geral|cidade
+538|policja|polícia|word|geral|cidade
+539|sklep spożywczy|mercadinho (de comida)|phrase|geral|compras
+540|promocja|promoção|word|geral|compras
+541|paragon|nota fiscal / recibo|word|geral|compras
+542|rozmiar|tamanho|word|geral|compras
+543|mogę przymierzyć?|posso provar?|phrase|geral|compras
+544|ubrania|roupas|word|geral|compras
+545|kurtka|jaqueta|word|geral|compras
+546|czapka|gorro / boné|word|geral|compras
+547|szalik|cachecol|word|geral|compras
+548|rękawiczki|luvas|word|geral|compras
+549|buty|sapatos|word|geral|compras
+550|spodnie|calça|word|geral|compras
+551|sukienka|vestido|word|geral|compras
+552|sweter|suéter|word|geral|compras
+553|parasol|guarda-chuva|word|geral|tempo
+554|ciuchy|roupas (gíria)|word|potoczny|compras
+555|deszcz|chuva|word|geral|tempo
+556|śnieg|neve|word|geral|tempo
+557|wiatr|vento|word|geral|tempo
+558|mróz|frio de congelar / geada|word|geral|tempo
+559|ślisko|escorregadio|word|geral|tempo
+560|pochmurno|nublado|word|geral|tempo
+561|słonecznie|ensolarado|word|geral|tempo
+562|burza|tempestade|word|geral|tempo
+563|ile jest stopni?|quantos graus tá fazendo?|phrase|geral|tempo
+564|na dworze|lá fora|phrase|geral|tempo
+565|zimno mi|tô com frio|phrase|geral|tempo
+566|ale ziąb!|que frio danado!|phrase|potoczny|tempo
+567|leje|tá caindo o mundo (chuva forte)|word|potoczny|tempo
+568|Plac Solny|Plac Solny (praça das flores)|word|wroclaw|cidade
+569|Nadodrze|Nadodrze (bairro boêmio)|word|wroclaw|cidade
+570|szef|chefe|word|geral|trabalho
+571|firma|empresa|word|geral|trabalho
+572|biuro|escritório|word|geral|trabalho
+573|spotkanie|reunião / encontro|word|geral|trabalho
+574|urlop|férias (do trabalho)|word|geral|trabalho
+575|wakacje|férias (de verão)|word|geral|lazer
+576|mam wolne|tô de folga|phrase|geral|trabalho
+577|komputer|computador|word|geral|trabalho
+578|telefon|telefone / celular|word|geral|trabalho
+579|wiadomość|mensagem|word|geral|trabalho
+580|napisz do mnie|me manda mensagem|phrase|geral|trabalho
+581|zadzwoń do mnie|me liga|phrase|geral|trabalho
+582|numer telefonu|número de telefone|phrase|geral|trabalho
+583|hasło do wi-fi|senha do wi-fi|phrase|geral|casa
+584|ładowarka|carregador|word|geral|casa
+585|padła mi bateria|acabou minha bateria|phrase|geral|trabalho
+586|komóra|celular (gíria)|word|potoczny|trabalho
+587|fota|foto (gíria)|word|potoczny|lazer
+588|apka|aplicativo|word|potoczny|trabalho
+589|zdjęcie|foto|word|geral|lazer
+590|zrobisz nam zdjęcie?|pode tirar uma foto da gente?|phrase|geral|lazer
+591|film|filme|word|geral|lazer
+592|muzyka|música|word|geral|lazer
+593|książka|livro|word|geral|lazer
+594|spacer|passeio (a pé)|word|geral|lazer
+595|basen|piscina|word|geral|lazer
+596|siłownia|academia|word|geral|lazer
+597|mecz|jogo (partida)|word|geral|lazer
+598|piłka nożna|futebol|phrase|geral|lazer
+599|Śląsk Wrocław|Śląsk Wrocław (time de futebol)|phrase|wroclaw|lazer
+600|koncert|show / concerto|word|geral|lazer
+601|wycieczka|excursão / passeio|word|geral|viagem
+602|zwiedzanie|visita turística|word|geral|viagem
+603|rejs statkiem po Odrze|passeio de barco pelo Oder|phrase|wroclaw|lazer
+604|fontanna multimedialna|fonte multimídia (shows de água)|phrase|wroclaw|lazer
+605|Pergola|Pergola (ao lado da Hala Stulecia)|word|wroclaw|lazer
+606|melanż|balada / festa (gíria)|word|potoczny|festa
+607|domówka|festa em casa|word|potoczny|festa
+608|mam kaca|tô de ressaca|phrase|potoczny|festa
+609|wstawiona|alegrinha (meio bêbada)|word|potoczny|festa
+610|ale jazda!|que loucura!|phrase|potoczny|sentimentos
+611|nie gadaj!|não acredito! / mentira!|phrase|potoczny|sentimentos
+612|zatańczysz?|quer dançar?|phrase|geral|festa
+613|dobrze się bawiłam|eu me diverti|phrase|geral|festa
+614|święta|festas (Natal / Páscoa)|word|geral|festa
+615|Boże Narodzenie|Natal|phrase|geral|festa
+616|Wigilia|ceia de Natal (24 de dezembro)|word|geral|festa
+617|opłatek|hóstia de Natal (partilhada na ceia)|word|geral|festa
+618|choinka|árvore de Natal|word|geral|festa
+619|prezent|presente|word|geral|festa
+620|Wesołych Świąt!|Boas Festas! / Feliz Natal!|phrase|geral|festa
+621|Jarmark Bożonarodzeniowy|feira de Natal (no Rynek)|phrase|wroclaw|festa
+622|grzaniec|vinho quente|word|geral|festa
+623|Wielkanoc|Páscoa|word|geral|festa
+624|święconka|cestinha de Páscoa (bênção)|word|geral|festa
+625|pisanki|ovos de Páscoa pintados|word|geral|festa
+626|śmigus-dyngus|segunda-feira molhada (Páscoa)|word|geral|festa
+627|Sylwester|réveillon|word|geral|festa
+628|Szczęśliwego Nowego Roku!|Feliz Ano-Novo!|phrase|geral|festa
+629|urodziny|aniversário|word|geral|festa
+630|imieniny|dia do santo (do nome)|word|geral|festa
+631|Sto lat!|Parabéns pra você! (cem anos)|phrase|geral|festa
+632|wszystkiego najlepszego!|felicidades! / tudo de bom!|phrase|geral|festa
+633|wesele|festa de casamento|word|geral|festa
+634|ślub|casamento (cerimônia)|word|geral|festa
+635|Tłusty Czwartek|Quinta-feira Gorda (dia do pączek)|phrase|geral|festa
+636|Wszystkich Świętych|Dia de Todos os Santos|phrase|geral|festa
+637|znicz|vela de cemitério|word|geral|festa
+638|majówka|feriadão de maio|word|potoczny|festa
+639|Wyspa Słodowa|ilha Słodowa (galera no verão)|phrase|wroclaw|lazer
+640|Hala Targowa|mercado municipal|phrase|wroclaw|compras
+641|Uniwersytet Wrocławski|Universidade de Wrocław|phrase|wroclaw|cidade
+642|styczeń|janeiro|word|geral|tempo
+643|elo|e aí (gíria jovem)|word|potoczny|cumprimentos
+644|Most Tumski|ponte Tumski (cadeados)|word|wroclaw|cidade
+645|luty|fevereiro|word|geral|tempo
+646|ogarnij się!|se liga! / se organiza!|phrase|potoczny|básico
+647|marzec|março|word|geral|tempo
+648|wiadomo|claro / óbvio|word|potoczny|básico
+649|kwiecień|abril|word|geral|tempo
+650|kłódki zakochanych|cadeados dos apaixonados|phrase|wroclaw|cidade
+651|nie ma sprawy|imagina / sem problema|phrase|potoczny|básico
+652|maj|maio|word|geral|tempo
+653|czerwiec|junho|word|geral|tempo
+654|daj spokój|deixa disso / esquece|phrase|potoczny|básico
+655|latarnik|acendedor de lampiões (Ostrów Tumski)|word|wroclaw|cidade
+656|lipiec|julho|word|geral|tempo
+657|sorki|foi mal|word|potoczny|cumprimentos
+658|sierpień|agosto|word|geral|tempo
+659|lampy gazowe|lampiões a gás|phrase|wroclaw|cidade
+660|jakby co|qualquer coisa (se precisar)|phrase|potoczny|básico
+661|wrzesień|setembro|word|geral|tempo
+662|daj znać|me avisa|phrase|potoczny|básico
+663|październik|outubro|word|geral|tempo
+664|Dworzec Główny|estação central de trem|phrase|wroclaw|transporte
+665|listopad|novembro|word|geral|tempo
+666|weź przestań|para com isso|phrase|potoczny|básico
+667|grudzień|dezembro|word|geral|tempo
+668|no to co?|e daí?|phrase|potoczny|básico
+669|wiosna|primavera|word|geral|tempo
+670|Stare Miasto|centro histórico|phrase|wroclaw|cidade
+671|nie ma opcji|sem chance / nem pensar|phrase|potoczny|básico
+672|lato|verão|word|geral|tempo
+673|jesień|outono|word|geral|tempo
+674|co ty!|imagina! / que nada!|phrase|potoczny|básico
+675|ulica Świdnicka|rua Świdnicka (centro)|phrase|wroclaw|cidade
+676|zima|inverno|word|geral|tempo
+677|co jest?|qual é? / o que foi?|phrase|potoczny|perguntas
+678|jeszcze nie|ainda não|phrase|geral|básico
+679|Papa Krasnal|o primeiro anãozinho (rua Świdnicka)|phrase|wroclaw|cidade
+680|wszystko gra|tá tudo certo|phrase|potoczny|cumprimentos
+681|znowu|de novo|word|geral|básico
+682|pogadamy|a gente conversa|word|potoczny|básico
+683|nawet|até (mesmo)|word|geral|básico
+684|mapa krasnali|mapa dos anõezinhos|phrase|wroclaw|lazer
+685|prawie|quase|word|geral|básico
+686|kurczę!|poxa! / caramba!|word|potoczny|sentimentos
+687|dopiero|só (não antes) / apenas|word|geral|tempo
+688|jejku!|nossa! / ai!|word|potoczny|sentimentos
+689|codziennie|todo dia|word|geral|tempo
+690|Most Grunwaldzki|ponte Grunwaldzki|phrase|wroclaw|cidade
+691|bez kitu|sem brincadeira / sério mesmo|phrase|potoczny|básico
+692|kiedyś|algum dia / antigamente|word|geral|tempo
+693|wyluzuj|relaxa|word|potoczny|sentimentos
+694|każdy|cada / todo|word|geral|básico
+695|Plac Grunwaldzki|praça Grunwaldzki|phrase|wroclaw|cidade
+696|wszyscy|todo mundo|word|geral|básico
+697|misiu|ursinho (apelido carinhoso)|word|potoczny|sentimentos
+698|nikt|ninguém|word|geral|básico
+699|wkurzona|brava / irritada|word|potoczny|sentimentos
+700|Galeria Dominikańska|shopping Dominikańska|phrase|wroclaw|compras
+701|więc|então / portanto|word|geral|básico
+702|ogarnięta|esperta / organizada|word|potoczny|pessoas
+703|dlatego|por isso|word|geral|básico
+704|Pasaż Grunwaldzki|shopping Pasaż Grunwaldzki|phrase|wroclaw|compras
+705|żeby|pra (que)|word|geral|básico
+706|nie ogarniam|tô perdida / não tô entendendo nada|phrase|potoczny|básico
+707|od|desde / de|word|geral|básico
+708|idziemy na piwo?|bora tomar uma cerveja?|phrase|potoczny|festa
+709|przez|por / através de|word|geral|básico
+710|Wroclavia|shopping Wroclavia (com rodoviária)|word|wroclaw|compras
+711|skoczę do sklepu|vou dar um pulo no mercado|phrase|potoczny|compras
+712|po|depois de / por|word|geral|básico
+713|knajpa|barzinho / boteco|word|potoczny|festa
+714|przed|antes de / na frente de|word|geral|básico
+715|Renoma|Renoma (loja de departamento histórica)|word|wroclaw|compras
+716|za|atrás de / daqui a|word|geral|básico
+717|żarcie|rango|word|potoczny|comida
+718|pod|embaixo de|word|geral|básico
+719|na bank|com certeza (gíria)|phrase|potoczny|básico
+720|bulwary|calçadões à beira do Oder|word|wroclaw|cidade
+721|między|entre|word|geral|básico
+722|totalnie|totalmente|word|potoczny|básico
+723|o|sobre (falar de)|word|geral|básico
+724|Wyspa Piasek|ilha Piasek|phrase|wroclaw|cidade
+725|strasznie|muito / demais|word|potoczny|básico
+726|obok|ao lado|word|geral|cidade
+727|naprzeciwko|em frente (do outro lado)|word|geral|cidade
+728|tak w ogóle|aliás / a propósito|phrase|potoczny|básico
+729|wszędzie|em todo lugar|word|geral|básico
+730|Park Szczytnicki|parque Szczytnicki|phrase|wroclaw|lazer
+731|w sensie|tipo / no sentido de|phrase|potoczny|básico
+732|nigdzie|em lugar nenhum|word|geral|básico
+733|generalnie|basicamente|word|potoczny|básico
+734|gdzieś|em algum lugar|word|geral|básico
+735|Ogród Japoński|Jardim Japonês|phrase|wroclaw|lazer
+736|co nie?|né? / não é?|phrase|potoczny|básico
+737|tak samo|do mesmo jeito|phrase|geral|básico
+738|około|cerca de|word|geral|números
+739|jakby|tipo (muleta da fala)|word|potoczny|básico
+740|Ogród Botaniczny|Jardim Botânico|phrase|wroclaw|lazer
+741|całkiem|bem / bastante|word|geral|básico
+742|jakoś to będzie|de algum jeito vai dar certo|phrase|potoczny|sentimentos
+743|biały|branco|word|geral|cores
+744|jestem padnięta|tô morta de cansada|phrase|potoczny|sentimentos
+745|czarny|preto|word|geral|cores
+746|Biskupin|Biskupin (bairro arborizado)|word|wroclaw|cidade
+747|czerwony|vermelho|word|geral|cores
+748|mam dość|tô de saco cheio|phrase|potoczny|sentimentos
+749|niebieski|azul|word|geral|cores
+750|mam doła|tô na bad|phrase|potoczny|sentimentos
+751|Krzyki|Krzyki (bairro)|word|wroclaw|cidade
+752|zielony|verde|word|geral|cores
+753|wkurza mnie|isso me irrita|phrase|potoczny|sentimentos
+754|żółty|amarelo|word|geral|cores
+755|Psie Pole|Psie Pole (bairro, campo do cão)|phrase|wroclaw|cidade
+756|nuda|que tédio|word|potoczny|sentimentos
+757|szary|cinza|word|geral|cores
+758|różowy|rosa|word|geral|cores
+759|lipa|que fria / que chato|word|potoczny|sentimentos
+760|Leśnica|Leśnica (bairro com castelo)|word|wroclaw|cidade
+761|brązowy|marrom|word|geral|cores
+762|słabo|fraco / que mancada|word|potoczny|sentimentos
+763|kolor|cor|word|geral|cores
+764|beka|que zoeira|word|potoczny|lazer
+765|drugi|segundo|word|geral|números
+766|Pasaż Niepolda|Pasaż Niepolda (rua de bares)|phrase|wroclaw|festa
+767|sztos|top / massa demais|word|potoczny|básico
+768|trzeci|terceiro|word|geral|números
+769|trzydzieści|trinta|word|geral|números
+770|ekstra|demais / excelente|word|potoczny|básico
+771|Stare Jatki|antigos açougues (estátuas de bichos)|phrase|wroclaw|cidade
+772|czterdzieści|quarenta|word|geral|números
+773|ale czad!|que massa!|phrase|potoczny|sentimentos
+774|pięćdziesiąt|cinquenta|word|geral|números
+775|pręgierz|pelourinho (no Rynek)|word|wroclaw|cidade
+776|kolo|cara / sujeito|word|potoczny|pessoas
+777|milion|milhão|word|geral|números
+778|ekipa|galera / turma|word|potoczny|pessoas
+779|żartuję!|tô brincando!|word|geral|sentimentos
+780|Jaś i Małgosia|casinhas Joãozinho e Maria|phrase|wroclaw|cidade
+781|żartujesz?|tá brincando?|word|geral|sentimentos
+782|starzy|os coroas (os pais)|word|potoczny|família
+783|w końcu!|finalmente!|phrase|geral|básico
+784|słodziak|fofinho|word|potoczny|pessoas
+785|zobaczymy|vamos ver|word|geral|básico
+786|Mostek Pokutnic|ponte das penitentes (entre torres)|phrase|wroclaw|cidade
+787|wbijaj|chega aí / cola aqui|word|potoczny|lazer
+788|trzymam kciuki|tô torcendo (dedos cruzados)|phrase|geral|sentimentos
+789|jestem w drodze|tô a caminho|phrase|geral|transporte
+790|lecimy na miasto?|bora sair pro centro?|phrase|potoczny|lazer
+791|Neon Side|galeria de neons|phrase|wroclaw|lazer
+792|będę za pięć minut|chego em cinco minutos|phrase|geral|tempo
+793|wyskoczymy gdzieś?|vamos sair pra algum lugar?|phrase|potoczny|lazer
+794|zaspałam|perdi a hora (dormi demais)|word|geral|casa
+795|czilujemy|a gente tá de boa (chill)|word|potoczny|lazer
+796|Dzielnica Czterech Wyznań|bairro das quatro religiões|phrase|wroclaw|cidade
+797|nie ma pośpiechu|sem pressa|phrase|geral|tempo
+798|lajtowo|de boa / tranquilinho|word|potoczny|básico
+799|idę spać|vou dormir|phrase|geral|casa
+800|Kino Nowe Horyzonty|cinema Nowe Horyzonty|phrase|wroclaw|lazer
+801|napijesz się czegoś?|quer beber alguma coisa?|phrase|geral|comida
+802|bez spiny|sem estresse|phrase|potoczny|sentimentos
+803|pozdrów mamę|manda um abraço pra sua mãe|phrase|geral|família
+804|to pestka!|isso é moleza!|phrase|potoczny|básico
+805|jak najbardziej|com certeza / claro que sim|phrase|geral|básico
+806|Narodowe Forum Muzyki|Fórum Nacional da Música (NFM)|phrase|wroclaw|lazer
+807|ale wtopa|que mico|phrase|potoczny|sentimentos
+808|fajnie, że jesteś|que bom que você veio|phrase|geral|sentimentos
+809|zwariowałaś?|você ficou doida?|phrase|potoczny|sentimentos
+810|bez przesady|sem exagero|phrase|geral|básico
+811|Opera Wrocławska|Ópera de Wrocław|phrase|wroclaw|lazer
+812|randka|encontro (romântico)|word|geral|sentimentos
+813|no ładnie!|que beleza, hein! (ironia)|phrase|potoczny|sentimentos
+814|przytul mnie|me abraça|phrase|geral|sentimentos
+815|chata|casa (gíria)|word|potoczny|casa
+816|Teatr Lalek|teatro de bonecos|phrase|wroclaw|lazer
+817|płaczę|tô chorando|word|geral|sentimentos
+818|syf|bagunça / sujeira (gíria)|word|potoczny|casa
+819|głowa|cabeça|word|geral|corpo
+820|Capitol|Capitol (teatro musical)|word|wroclaw|lazer
+821|ręka|mão / braço|word|geral|corpo
+822|idę w kimono|vou dormir (gíria)|phrase|potoczny|casa
+823|noga|perna / pé|word|geral|corpo
+824|śpioch|dorminhoco|word|potoczny|pessoas
+825|oczy|olhos|word|geral|corpo
+826|Muzeum Narodowe|Museu Nacional|phrase|wroclaw|lazer
+827|gaduła|tagarela|word|potoczny|pessoas
+828|ucho|orelha / ouvido|word|geral|corpo
+829|łasuch|formiga (adora doce)|word|potoczny|comida
+830|nos|nariz|word|geral|corpo
+831|Hydropolis|Hydropolis (museu da água)|word|wroclaw|lazer
+832|usta|boca|word|geral|corpo
+833|kawka|cafezinho|word|potoczny|comida
+834|ząb|dente|word|geral|corpo
+835|piwko|cervejinha|word|potoczny|festa
+836|Zajezdnia|Zajezdnia (museu de história)|word|wroclaw|lazer
+837|brzuch|barriga|word|geral|corpo
+838|coś na ząb|algo pra beliscar|phrase|potoczny|comida
+839|plecy|costas|word|geral|corpo
+840|wcinaj!|come aí! / manda ver!|word|potoczny|comida
+841|serce|coração|word|geral|corpo
+842|Ossolineum|Ossolineum (biblioteca histórica)|word|wroclaw|cidade
+843|włosy|cabelo|word|geral|corpo
+844|burczy mi w brzuchu|minha barriga tá roncando|phrase|potoczny|comida
+845|gardło|garganta|word|geral|corpo
+846|Aula Leopoldina|Aula Leopoldina (salão barroco)|phrase|wroclaw|cidade
+847|umieram z głodu|tô morrendo de fome|phrase|potoczny|comida
+848|ciocia|tia|word|geral|família
+849|ciacho|bolinho / gato (pessoa bonita)|word|potoczny|pessoas
+850|wujek|tio|word|geral|família
+851|Wieża Matematyczna|Torre Matemática|phrase|wroclaw|cidade
+852|podrywasz mnie?|você tá me paquerando?|phrase|potoczny|sentimentos
+853|kuzyn / kuzynka|primo / prima|word|geral|família
+854|sąsiad / sąsiadka|vizinho / vizinha|word|geral|pessoas
+855|chodzimy ze sobą|a gente tá namorando|phrase|potoczny|sentimentos
+856|Politechnika Wrocławska|Universidade Politécnica|phrase|wroclaw|cidade
+857|kiełbasa|linguiça|word|geral|comida
+858|spoko babka|mulher gente boa|phrase|potoczny|pessoas
+859|żurek|sopa azeda de centeio (żurek)|word|geral|comida
+860|fajny gość|cara gente boa|phrase|potoczny|pessoas
+861|bigos|ensopado de repolho e carne|word|geral|comida
+862|Polinka|Polinka (teleférico sobre o Oder)|word|wroclaw|transporte
+863|schabowy|bife de porco empanado|word|geral|comida
+864|serducho|coração (carinhoso)|word|potoczny|sentimentos
+865|zapiekanka|baguete gratinada (lanche de rua)|word|geral|comida
+866|żyjesz?|tá vivo? (sumiu!)|phrase|potoczny|cumprimentos
+867|Iglica|Iglica (agulha perto da Hala Stulecia)|word|wroclaw|cidade
+868|pączek|sonho (doce frito)|word|geral|comida
+869|pozdro|abraço (na despedida)|word|potoczny|cumprimentos
+870|sernik|torta de queijo (cheesecake)|word|geral|comida
+871|sedesowce|prédios-privada (apelido no Plac Grunwaldzki)|word|wroclaw|cidade
+872|do zo!|até! (gíria)|phrase|potoczny|cumprimentos
+873|makowiec|rocambole de papoula|word|geral|comida
+874|barszcz|sopa de beterraba|word|geral|comida
+875|cze|oi / tchau (gíria)|word|potoczny|cumprimentos
+876|katedra na Ostrowie Tumskim|catedral do Ostrów Tumski|phrase|wroclaw|cidade
+877|karp|carpa (peixe de Natal)|word|geral|comida
+878|się robi!|deixa comigo! / já vou fazer|phrase|potoczny|básico
+879|śledź|arenque|word|geral|comida
+880|no raczej!|com certeza! / claro!|phrase|potoczny|básico
+881|masło|manteiga|word|geral|comida
+882|Partynice|Partynice (hipódromo)|word|wroclaw|lazer
+883|na szybko|rapidinho / às pressas|phrase|potoczny|tempo
+884|cukier|açúcar|word|geral|comida
+885|sól|sal|word|geral|comida
+886|załatwione!|resolvido!|word|potoczny|básico
+887|Thanks Jimi|recorde de guitarras no Rynek|phrase|wroclaw|festa
+888|owoce|frutas|word|geral|comida
+889|mam to!|consegui!|phrase|potoczny|sentimentos
+890|warzywa|legumes / verduras|word|geral|comida
+891|Festiwal Dobrego Piwa|festival de cerveja artesanal|phrase|wroclaw|festa
+892|to jest to!|é isso aí!|phrase|potoczny|sentimentos
+893|jabłko|maçã|word|geral|comida
+894|spoko głowa|fica tranquila|phrase|potoczny|sentimentos
+895|sok|suco|word|geral|comida
+896|Pomarańczowa Alternatywa|Alternativa Laranja (origem dos anões)|phrase|wroclaw|cidade
+897|wino|vinho|word|geral|comida
+898|elegancko|mandou bem / elegante|word|potoczny|básico
+899|wódka|vodca|word|geral|comida
+900|masz farta|você teve sorte|phrase|potoczny|sentimentos
+901|lody|sorvete|word|geral|comida
+902|miasto spotkań|cidade dos encontros (lema)|phrase|wroclaw|cidade
+903|rozwaliło mnie to|isso me matou de rir|phrase|potoczny|sentimentos
+904|ciasto|bolo / torta|word|geral|comida
+905|słodycze|doces|word|geral|comida
+906|dramat|um drama / um desastre|word|potoczny|sentimentos
+907|miasto mostów|cidade das pontes|phrase|wroclaw|cidade
+908|kebab|kebab|word|geral|comida
+909|porażka|fiasco|word|potoczny|sentimentos
+910|kapusta|repolho|word|geral|comida
+911|dno|péssimo (o fundo do poço)|word|potoczny|sentimentos
+912|powódź tysiąclecia|enchente do milênio (1997)|phrase|wroclaw|cidade
+913|ogórek kiszony|pepino em conserva (azedo)|phrase|geral|comida
+914|petarda|uma bomba / incrível|word|potoczny|sentimentos
+915|kanapka|sanduíche|word|geral|comida
+916|Breslau|Breslau (nome alemão antigo)|word|wroclaw|cidade
+917|makaron|macarrão|word|geral|comida
+918|pogaduchy|bate-papo / conversa fiada|word|potoczny|pessoas
+919|dokładka|repeteco (mais uma porção)|word|geral|comida
+920|parapetówka|festa de casa nova|word|potoczny|festa
+921|zakąska|petisco (acompanha a bebida)|word|geral|comida
+922|Wrocek|Wrocek (apelido de Wrocław)|word|wroclaw|cidade
+923|kozak!|que fera! / corajoso!|word|potoczny|pessoas
+924|drzewo|árvore|word|geral|natureza
+925|hardkor|pesado / punk|word|potoczny|sentimentos
+926|kwiaty|flores|word|geral|natureza
+927|Piwnica Świdnicka|Piwnica Świdnicka (restaurante mais antigo)|phrase|wroclaw|comida
+928|pies|cachorro|word|geral|natureza
+929|cringe|vergonha alheia|word|potoczny|sentimentos
+930|kot|gato|word|geral|natureza
+931|normalka|normal / de sempre|word|potoczny|básico
+932|Plac Kościuszki|praça Kościuszki|phrase|wroclaw|cidade
+933|ptak|pássaro|word|geral|natureza
+934|wiocha|coisa cafona|word|potoczny|básico
+935|góry|montanhas|word|geral|natureza
+936|szpan|ostentação|word|potoczny|básico
+937|las|floresta / mata|word|geral|natureza
+938|Dolny Śląsk|Baixa Silésia (região)|phrase|wroclaw|viagem
+939|jezioro|lago|word|geral|natureza
+940|zajawka|paixão / hobby|word|potoczny|lazer
+941|morze|mar|word|geral|natureza
+942|Karkonosze|montes Karkonosze|word|wroclaw|viagem
+943|robota|trampo|word|potoczny|trabalho
+944|niebo|céu|word|geral|natureza
+945|fucha|bico (trabalho extra)|word|potoczny|trabalho
+946|znalazłam|eu achei|word|geral|básico
+947|Śnieżka|Śnieżka (pico mais alto dos Karkonosze)|word|wroclaw|viagem
+948|zostań!|fica!|word|geral|básico
+949|zrzutka|vaquinha|word|potoczny|compras
+950|odpoczywam|tô descansando|word|geral|casa
+951|tanio jak barszcz|baratíssimo|phrase|potoczny|compras
+952|Karpacz|Karpacz (cidade nas montanhas)|word|wroclaw|viagem
+953|ubieram się|tô me vestindo|phrase|geral|casa
+954|zdzierstwo|preço abusivo (um roubo)|word|potoczny|compras
+955|budzę się|eu acordo|phrase|geral|casa
+956|fura|carro (gíria)|word|potoczny|transporte
+957|wstaję|eu levanto|word|geral|casa
+958|Szklarska Poręba|Szklarska Poręba (cidade nas montanhas)|phrase|wroclaw|viagem
+959|spieszę się|tô com pressa|phrase|geral|tempo
+960|wypad za miasto|passeio fora da cidade|phrase|potoczny|viagem
+961|rozmawiam|eu converso|word|geral|básico
+962|zaszalejmy!|vamos nos jogar!|phrase|potoczny|festa
+963|Ślęża|monte Ślęża|word|wroclaw|viagem
+964|studiuję|eu estudo (faculdade)|word|geral|trabalho
+965|raz się żyje|só se vive uma vez|phrase|potoczny|sentimentos
+966|zamawiam|eu peço (no restaurante)|word|geral|comida
+967|Sobótka|Sobótka (cidadezinha ao pé da Ślęża)|word|wroclaw|viagem
+968|nie ma lekko|não tá fácil|phrase|potoczny|sentimentos
+969|biorę|eu pego / eu levo|word|geral|compras
+970|pokażę ci|vou te mostrar|phrase|geral|básico
+971|nie mój cyrk, nie moje małpy|não é problema meu|phrase|potoczny|básico
+972|Zamek Książ|Castelo Książ|phrase|wroclaw|viagem
+973|głośno|alto (barulhento)|word|geral|básico
+974|obczaj to!|dá uma olhada! / se liga nisso!|phrase|potoczny|básico
+975|cicho|silêncio / baixinho|word|geral|básico
+976|szacun|respeito! / mandou bem|word|potoczny|básico
+977|ciemno|escuro|word|geral|tempo
+978|Jelenia Góra|Jelenia Góra (cidade)|phrase|wroclaw|viagem
+979|niebezpieczne|perigoso|word|geral|básico
+980|ściema|papo furado / enrolação|word|potoczny|básico
+981|drobne|trocado|word|geral|compras
+982|miejscówka|pico / lugar (gíria)|word|potoczny|lazer
+983|Kościół Pokoju|Igreja da Paz (Świdnica)|phrase|wroclaw|viagem
+984|za darmo|de graça|phrase|geral|compras
+985|ploty|fofocas|word|potoczny|pessoas
+986|kawalerka|quitinete|word|geral|casa
+987|Góry Stołowe|montes da Mesa|phrase|wroclaw|viagem
+988|wrzuć na Insta|posta no Insta|phrase|potoczny|lazer
+989|nie odbiera|não atende (o telefone)|phrase|geral|trabalho
+990|paszport|passaporte|word|geral|viagem
+991|selfie|selfie|word|potoczny|lazer
+992|Kotlina Kłodzka|vale de Kłodzko|phrase|wroclaw|viagem
+993|walizka|mala|word|geral|viagem
+994|mejl|e-mail|word|potoczny|trabalho
+995|portfel|carteira|word|geral|compras
+996|esemes|SMS|word|potoczny|trabalho
+997|torba|bolsa / sacola|word|geral|compras
+998|ceramika z Bolesławca|cerâmica de Bolesławiec|phrase|wroclaw|compras
+999|na maxa|com tudo / no máximo|phrase|potoczny|básico
+1000|winda|elevador|word|geral|casa

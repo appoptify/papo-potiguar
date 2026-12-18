@@ -1,0 +1,3012 @@
+[
+  {
+    "id": "l21",
+    "title": "Gdzie mogę kupić bilet? Passagem de bonde",
+    "situation": "No ponto de bonde (przystanek), em Wrocław. Você quer ir pro Rynek e não sabe onde comprar a passagem.",
+    "requires_rank": 275,
+    "speakers": {
+      "A": "Zuza (estudante no ponto)",
+      "B": "Você"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "t": "Przepraszam, gdzie mogę kupić bilet?",
+        "n": "Com licença, onde eu posso comprar a passagem?",
+        "en": "Excuse me, where can I buy a ticket?",
+        "pron": "pché-PRA-cham, gdjé MÓ-gué KU-pitch BI-lét?",
+        "audio": "audio/pl/l/l21-01.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "W tramwaju. Możesz zapłacić kartą.",
+        "n": "No bonde. Você pode pagar com cartão.",
+        "en": "On the tram. You can pay by card.",
+        "pron": "f tram-VA-iu. MÓ-jéch za-PUA-tchitch KAR-tõ.",
+        "audio": "audio/pl/l/l21-02.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Super! A który tramwaj jedzie na Rynek?",
+        "n": "Ótimo! E qual bonde vai pro Rynek?",
+        "en": "Great! And which tram goes to the Rynek?",
+        "pron": "SU-pér! a KTU-rê TRAM-vai IÉ-djé na RÊ-nék?",
+        "audio": "audio/pl/l/l21-03.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Trzy albo cztery. To jest blisko, tylko dwa przystanki.",
+        "n": "O três ou o quatro. É perto, só dois pontos.",
+        "en": "Number three or four. It's close, just two stops.",
+        "pron": "tchê AL-bó TCHTÉ-rê. tó iést BLIS-kó, TÊL-kó dva pchês-TAN-ki.",
+        "audio": "audio/pl/l/l21-04.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "A ile kosztuje bilet?",
+        "n": "E quanto custa a passagem?",
+        "en": "And how much is a ticket?",
+        "pron": "a I-lé kóch-TU-ié BI-lét?",
+        "audio": "audio/pl/l/l21-05.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Cztery złote. A masz Urbancard?",
+        "n": "Quatro zlotys. Você tem Urbancard?",
+        "en": "Four zlotys. Do you have an Urbancard?",
+        "pron": "TCHTÉ-rê ZUÓ-té. a mach ur-BAN-kart?",
+        "audio": "audio/pl/l/l21-06.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Nie mam. Co to jest?",
+        "n": "Não tenho. O que é isso?",
+        "en": "No, I don't. What's that?",
+        "pron": "nhé mam. tsó tó iést?",
+        "audio": "audio/pl/l/l21-07.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Karta na tramwaj i autobus. Bardzo dobra.",
+        "n": "Um cartão pra bonde e ônibus. É muito bom.",
+        "en": "A card for trams and buses. It's very good.",
+        "pron": "KAR-ta na TRAM-vai i au-TÓ-bus. BAR-dzó DÓ-bra.",
+        "audio": "audio/pl/l/l21-08.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Super, dziękuję! O, już jedzie tramwaj!",
+        "n": "Ótimo, obrigada! Olha, o bonde já tá vindo!",
+        "en": "Great, thanks! Oh, the tram is coming!",
+        "pron": "SU-pér, djẽ-KU-ié! ó, iuch IÉ-djé TRAM-vai!",
+        "audio": "audio/pl/l/l21-09.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Szybko! Do widzenia!",
+        "n": "Rápido! Tchau!",
+        "en": "Quick! Bye!",
+        "pron": "CHÊP-kó! dó vi-DZÉ-nha!",
+        "audio": "audio/pl/l/l21-10.mp3"
+      }
+    ],
+    "pattern": "Przepraszam, gdzie mogę kupić ___?",
+    "pattern_n": "Com licença, onde eu posso comprar ___?",
+    "drill": [
+      {
+        "n": "Com licença, onde eu posso comprar a passagem?",
+        "en": "Excuse me, where can I buy a ticket?",
+        "t": "Przepraszam, gdzie mogę kupić bilet?",
+        "accept_t": [
+          "Przepraszam, gdzie kupię bilet?",
+          "Gdzie mogę kupić bilet?"
+        ],
+        "audio": "audio/pl/d/l21-1.mp3"
+      },
+      {
+        "n": "Com licença, onde eu posso comprar pão?",
+        "en": "Excuse me, where can I buy bread?",
+        "t": "Przepraszam, gdzie mogę kupić chleb?",
+        "accept_t": [
+          "Gdzie mogę kupić chleb?"
+        ],
+        "audio": "audio/pl/d/l21-2.mp3"
+      },
+      {
+        "n": "Com licença, onde eu posso comprar café?",
+        "en": "Excuse me, where can I buy coffee?",
+        "t": "Przepraszam, gdzie mogę kupić kawę?",
+        "accept_t": [
+          "Gdzie mogę kupić kawę?"
+        ],
+        "audio": "audio/pl/d/l21-3.mp3"
+      },
+      {
+        "n": "Com licença, onde eu posso comprar água?",
+        "en": "Excuse me, where can I buy water?",
+        "t": "Przepraszam, gdzie mogę kupić wodę?",
+        "accept_t": [
+          "Gdzie mogę kupić wodę?"
+        ],
+        "audio": "audio/pl/d/l21-4.mp3"
+      },
+      {
+        "n": "Com licença, onde eu posso comprar cerveja?",
+        "en": "Excuse me, where can I buy beer?",
+        "t": "Przepraszam, gdzie mogę kupić piwo?",
+        "accept_t": [
+          "Gdzie mogę kupić piwo?"
+        ],
+        "audio": "audio/pl/d/l21-5.mp3"
+      },
+      {
+        "n": "Com licença, onde eu posso comprar leite?",
+        "en": "Excuse me, where can I buy milk?",
+        "t": "Przepraszam, gdzie mogę kupić mleko?",
+        "accept_t": [
+          "Gdzie mogę kupić mleko?"
+        ],
+        "audio": "audio/pl/d/l21-6.mp3"
+      }
+    ]
+  },
+  {
+    "id": "l22",
+    "title": "To jest mój brat. Fotos da família do Radek",
+    "situation": "Na casa do Radek, a irmã dele, Ola, mostra fotos da família no celular.",
+    "requires_rank": 287,
+    "speakers": {
+      "A": "Ola (irmã do Radek)",
+      "B": "Você"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "t": "Zobacz, to jest nasza rodzina.",
+        "n": "Olha, essa é a nossa família.",
+        "en": "Look, this is our family.",
+        "pron": "ZÓ-batch, tó iést NA-cha ró-DJI-na.",
+        "audio": "audio/pl/l/l22-01.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Ale fajnie! Kto to jest?",
+        "n": "Que legal! Quem é esse?",
+        "en": "How nice! Who's this?",
+        "pron": "A-lé FAI-nhé! któ tó iést?",
+        "audio": "audio/pl/l/l22-02.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "To jest nasz dziadek, a to babcia Zosia.",
+        "n": "Esse é o nosso avô, e essa é a vó Zosia.",
+        "en": "That's our grandpa, and that's grandma Zosia.",
+        "pron": "tó iést nach DJA-dék, a tó BAP-tcha ZÓ-cha.",
+        "audio": "audio/pl/l/l22-03.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Babcia jest bardzo ładna! A to kto? Twój brat?",
+        "n": "A vó é muito bonita! E esse aí? Seu irmão?",
+        "en": "Grandma is very pretty! And who's that? Your brother?",
+        "pron": "BAP-tcha iést BAR-dzó UAD-na! a tó któ? tfui brat?",
+        "audio": "audio/pl/l/l22-04.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Tak, to Tomek, mój brat. A to ja, mój mąż i nasz syn.",
+        "n": "Sim, é o Tomek, meu irmão. E essa sou eu, meu marido e o nosso filho.",
+        "en": "Yes, that's Tomek, my brother. And that's me, my husband and our son.",
+        "pron": "tak, tó TÓ-mék, mui brat. a tó ia, mui mõch i nach sên.",
+        "audio": "audio/pl/l/l22-05.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Ale on jest mały! Ile ma lat?",
+        "n": "Nossa, como ele é pequeno! Quantos anos ele tem?",
+        "en": "He's so little! How old is he?",
+        "pron": "A-lé ón iést MA-uê! I-lé ma lat?",
+        "audio": "audio/pl/l/l22-06.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Trzy. To jeszcze małe dziecko, ale już dużo mówi.",
+        "n": "Três. Ainda é uma criança pequena, mas já fala muito.",
+        "en": "Three. He's still a little kid, but he already talks a lot.",
+        "pron": "tchê. tó IÉCH-tché MA-ué DJÉTS-kó, A-lé iuch DU-jó MU-vi.",
+        "audio": "audio/pl/l/l22-07.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "A gdzie są wasi rodzice?",
+        "n": "E cadê os pais de vocês?",
+        "en": "And where are your parents?",
+        "pron": "a gdjé sõ VA-chi ró-DJI-tsé?",
+        "audio": "audio/pl/l/l22-08.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Tutaj! Mama i tata. Bardzo chcą cię zobaczyć!",
+        "n": "Aqui! A mãe e o pai. Eles querem muito te ver!",
+        "en": "Here! Mom and dad. They really want to see you!",
+        "pron": "TU-tai! MA-ma i TA-ta. BAR-dzó rrtsõ tchié zó-BA-tchêtch!",
+        "audio": "audio/pl/l/l22-09.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Ja też! Super.",
+        "n": "Eu também! Que ótimo.",
+        "en": "Me too! Great.",
+        "pron": "ia tech! SU-pér.",
+        "audio": "audio/pl/l/l22-10.mp3"
+      }
+    ],
+    "pattern": "A to kto? Twój ___?",
+    "pattern_n": "E esse aí? Seu ___?",
+    "drill": [
+      {
+        "n": "E esse aí? Seu irmão?",
+        "en": "And who's that? Your brother?",
+        "t": "A to kto? Twój brat?",
+        "accept_t": [
+          "Kto to jest? Twój brat?",
+          "Kto to? Twój brat?"
+        ],
+        "audio": "audio/pl/d/l22-1.mp3"
+      },
+      {
+        "n": "E esse aí? Seu avô?",
+        "en": "And who's that? Your grandpa?",
+        "t": "A to kto? Twój dziadek?",
+        "accept_t": [
+          "Kto to jest? Twój dziadek?",
+          "Kto to? Twój dziadek?"
+        ],
+        "audio": "audio/pl/d/l22-2.mp3"
+      },
+      {
+        "n": "E esse aí? Seu pai?",
+        "en": "And who's that? Your dad?",
+        "t": "A to kto? Twój tata?",
+        "accept_t": [
+          "Kto to jest? Twój tata?",
+          "Kto to? Twój tata?"
+        ],
+        "audio": "audio/pl/d/l22-3.mp3"
+      },
+      {
+        "n": "E esse aí? Seu filho?",
+        "en": "And who's that? Your son?",
+        "t": "A to kto? Twój syn?",
+        "accept_t": [
+          "Kto to jest? Twój syn?",
+          "Kto to? Twój syn?"
+        ],
+        "audio": "audio/pl/d/l22-4.mp3"
+      },
+      {
+        "n": "E esse aí? Seu marido?",
+        "en": "And who's that? Your husband?",
+        "t": "A to kto? Twój mąż?",
+        "accept_t": [
+          "Kto to jest? Twój mąż?",
+          "Kto to? Twój mąż?"
+        ],
+        "audio": "audio/pl/d/l22-5.mp3"
+      },
+      {
+        "n": "E esse aí? Seu parceiro?",
+        "en": "And who's that? Your buddy?",
+        "t": "A to kto? Twój kumpel?",
+        "accept_t": [
+          "Kto to jest? Twój kumpel?",
+          "Kto to? Twój kolega?"
+        ],
+        "audio": "audio/pl/d/l22-6.mp3"
+      }
+    ]
+  },
+  {
+    "id": "l23",
+    "title": "Podoba mi się! No Jardim Japonês",
+    "situation": "Passeio no Jardim Japonês (Ogród Japoński), no parque Szczytnicki, com a Kasia, amiga do Radek.",
+    "requires_rank": 300,
+    "speakers": {
+      "A": "Kasia (amiga do Radek)",
+      "B": "Você"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "t": "I jak? Podoba ci się tutaj?",
+        "n": "E aí? Tá gostando daqui?",
+        "en": "So? Do you like it here?",
+        "pron": "i iak? pó-DÓ-ba tchi chié TU-tai?",
+        "audio": "audio/pl/l/l23-01.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Bardzo! Jest tu tak pięknie i spokojnie.",
+        "n": "Muito! Aqui é tão lindo e tranquilo.",
+        "en": "A lot! It's so beautiful and calm here.",
+        "pron": "BAR-dzó! iést tu tak PIẼK-nhé i spó-KÓI-nhé.",
+        "audio": "audio/pl/l/l23-02.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Cieszę się! Ja też lubię tu być.",
+        "n": "Fico feliz! Eu também gosto de vir aqui.",
+        "en": "I'm glad! I like being here too.",
+        "pron": "TCHIÉ-ché chié! ia tech LU-bié tu bêtch.",
+        "audio": "audio/pl/l/l23-03.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Radek jest w pracy. Już za nim tęsknię!",
+        "n": "O Radek tá no trabalho. Já tô com saudade dele!",
+        "en": "Radek is at work. I miss him already!",
+        "pron": "RA-dék iést f PRA-tsê. iuch za nhim TẼSK-nhé!",
+        "audio": "audio/pl/l/l23-04.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Spokojnie, wieczorem będzie z tobą.",
+        "n": "Calma, à noite ele vai estar com você.",
+        "en": "Relax, he'll be with you tonight.",
+        "pron": "spó-KÓI-nhé, vié-TCHÓ-rém BẼN-djé z TÓ-bõ.",
+        "audio": "audio/pl/l/l23-05.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Wiesz co? Ludzie tutaj są naprawdę fajni.",
+        "n": "Sabe de uma coisa? O pessoal aqui é muito legal mesmo.",
+        "en": "You know what? People here are really nice.",
+        "pron": "viéch tsó? LU-djé TU-tai sõ na-PRAV-dé FAI-nhi.",
+        "audio": "audio/pl/l/l23-06.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Ty też! Chodź, zobacz, tam jest jeszcze piękniej.",
+        "n": "Você também! Vem, olha, lá é ainda mais lindo.",
+        "en": "You too! Come, look, it's even prettier over there.",
+        "pron": "tê tech! rrótch, ZÓ-batch, tam iést IÉCH-tché PIẼK-nhéi.",
+        "audio": "audio/pl/l/l23-07.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Idziemy! Podoba mi się ten ogród.",
+        "n": "Vamos! Eu gosto desse jardim.",
+        "en": "Let's go! I like this garden.",
+        "pron": "i-DJÉ-mê! pó-DÓ-ba mi chié tén Ó-grut.",
+        "audio": "audio/pl/l/l23-08.mp3"
+      }
+    ],
+    "pattern": "Podoba mi się ___.",
+    "pattern_n": "Eu gosto ___ (me agrada).",
+    "drill": [
+      {
+        "n": "Eu gosto desse jardim.",
+        "en": "I like this garden.",
+        "t": "Podoba mi się ten ogród.",
+        "accept_t": [
+          "Ten ogród mi się podoba."
+        ],
+        "audio": "audio/pl/d/l23-1.mp3"
+      },
+      {
+        "n": "Eu gosto de Wrocław.",
+        "en": "I like Wrocław.",
+        "t": "Podoba mi się Wrocław.",
+        "accept_t": [
+          "Wrocław mi się podoba."
+        ],
+        "audio": "audio/pl/d/l23-2.mp3"
+      },
+      {
+        "n": "Eu gosto do Rynek.",
+        "en": "I like the Rynek.",
+        "t": "Podoba mi się Rynek.",
+        "accept_t": [
+          "Rynek mi się podoba."
+        ],
+        "audio": "audio/pl/d/l23-3.mp3"
+      },
+      {
+        "n": "Eu gosto dessa cidade.",
+        "en": "I like this city.",
+        "t": "Podoba mi się to miasto.",
+        "accept_t": [
+          "To miasto mi się podoba."
+        ],
+        "audio": "audio/pl/d/l23-4.mp3"
+      },
+      {
+        "n": "Eu gosto dessa rua.",
+        "en": "I like this street.",
+        "t": "Podoba mi się ta ulica.",
+        "accept_t": [
+          "Ta ulica mi się podoba."
+        ],
+        "audio": "audio/pl/d/l23-5.mp3"
+      },
+      {
+        "n": "Eu gosto da sua casa.",
+        "en": "I like your house.",
+        "t": "Podoba mi się twój dom.",
+        "accept_t": [
+          "Twój dom mi się podoba."
+        ],
+        "audio": "audio/pl/d/l23-6.mp3"
+      }
+    ]
+  },
+  {
+    "id": "l24",
+    "title": "Jestem chora. Doente, no telefone com o Radek",
+    "situation": "De manhã você acorda doente e liga pro Radek, que já tá no trabalho.",
+    "requires_rank": 312,
+    "speakers": {
+      "A": "Radek (namorado)",
+      "B": "Você"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "t": "Cześć, kochanie! Co słychać?",
+        "n": "Oi, amor! Quais as novidades?",
+        "en": "Hi, love! What's up?",
+        "pron": "tchéchtch, kó-RRA-nhé! tsó SUÊ-rratch?",
+        "audio": "audio/pl/l/l24-01.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Nie za dobrze... Chyba jestem chora.",
+        "n": "Não muito bem... Acho que tô doente.",
+        "en": "Not so good... I think I'm sick.",
+        "pron": "nhé za DÓ-bjé... RRÊ-ba IÉS-tém RRÓ-ra.",
+        "audio": "audio/pl/l/l24-02.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "O nie! Co się stało?",
+        "n": "Ah, não! O que aconteceu?",
+        "en": "Oh no! What happened?",
+        "pron": "ó nhé! tsó chié STA-uó?",
+        "audio": "audio/pl/l/l24-03.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Boli mnie głowa i jest mi zimno.",
+        "n": "Tô com dor de cabeça e com frio.",
+        "en": "I have a headache and I'm cold.",
+        "pron": "BÓ-li mnhé GUÓ-va i iést mi JIM-nó.",
+        "audio": "audio/pl/l/l24-04.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Spokojnie. Dzisiaj nie pracujesz, tylko śpisz, dobrze?",
+        "n": "Calma. Hoje você não trabalha, só dorme, tá bom?",
+        "en": "Easy. Today you don't work, you just sleep, okay?",
+        "pron": "spó-KÓI-nhé. DJI-chai nhé pra-TSU-iéch, TÊL-kó chpich, DÓ-bjé?",
+        "audio": "audio/pl/l/l24-05.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Dobrze. Ale trochę się boję.",
+        "n": "Tá bom. Mas tô com um pouco de medo.",
+        "en": "Okay. But I'm a bit scared.",
+        "pron": "DÓ-bjé. A-lé TRÓ-rré chié BÓ-ié.",
+        "audio": "audio/pl/l/l24-06.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Nie martw się. Jeśli jutro będzie gorzej, idziemy do lekarza.",
+        "n": "Não se preocupa. Se amanhã estiver pior, a gente vai no médico.",
+        "en": "Don't worry. If it's worse tomorrow, we'll go to the doctor.",
+        "pron": "nhé martf chié. IÉCH-li IU-tró BẼN-djé GÓ-jéi, i-DJÉ-mê dó lé-KA-ja.",
+        "audio": "audio/pl/l/l24-07.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Dziękuję, skarbie. Tęsknię za tobą.",
+        "n": "Obrigada, meu bem. Tô com saudade de você.",
+        "en": "Thanks, honey. I miss you.",
+        "pron": "djẽ-KU-ié, SKAR-bié. TẼSK-nhé za TÓ-bõ.",
+        "audio": "audio/pl/l/l24-08.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Ja też. Wieczorem jestem u ciebie. Trzymaj się!",
+        "n": "Eu também. À noite eu tô aí com você. Se cuida!",
+        "en": "Me too. I'll be at your place tonight. Take care!",
+        "pron": "ia tech. vié-TCHÓ-rém IÉS-tém u TCHIÉ-bié. TCHÊ-mai chié!",
+        "audio": "audio/pl/l/l24-09.mp3"
+      }
+    ],
+    "pattern": "Chyba jestem ___.",
+    "pattern_n": "Acho que tô ___.",
+    "drill": [
+      {
+        "n": "Acho que tô doente.",
+        "en": "I think I'm sick.",
+        "t": "Chyba jestem chora.",
+        "accept_t": [
+          "Jestem chyba chora.",
+          "Chyba jestem chory."
+        ],
+        "audio": "audio/pl/d/l24-1.mp3"
+      },
+      {
+        "n": "Acho que tô cansada.",
+        "en": "I think I'm tired.",
+        "t": "Chyba jestem zmęczona.",
+        "accept_t": [
+          "Jestem chyba zmęczona.",
+          "Chyba jestem zmęczony."
+        ],
+        "audio": "audio/pl/d/l24-2.mp3"
+      },
+      {
+        "n": "Acho que tô com fome.",
+        "en": "I think I'm hungry.",
+        "t": "Chyba jestem głodna.",
+        "accept_t": [
+          "Jestem chyba głodna.",
+          "Chyba jestem głodny."
+        ],
+        "audio": "audio/pl/d/l24-3.mp3"
+      },
+      {
+        "n": "Acho que tô triste.",
+        "en": "I think I'm sad.",
+        "t": "Chyba jestem smutna.",
+        "accept_t": [
+          "Jestem chyba smutna.",
+          "Chyba jestem smutny."
+        ],
+        "audio": "audio/pl/d/l24-4.mp3"
+      },
+      {
+        "n": "Acho que tô feliz.",
+        "en": "I think I'm happy.",
+        "t": "Chyba jestem szczęśliwa.",
+        "accept_t": [
+          "Jestem chyba szczęśliwa.",
+          "Chyba jestem szczęśliwy."
+        ],
+        "audio": "audio/pl/d/l24-5.mp3"
+      },
+      {
+        "n": "Acho que tô nervosa.",
+        "en": "I think I'm nervous.",
+        "t": "Chyba jestem zdenerwowana.",
+        "accept_t": [
+          "Jestem chyba zdenerwowana.",
+          "Chyba jestem zdenerwowany."
+        ],
+        "audio": "audio/pl/d/l24-6.mp3"
+      }
+    ]
+  },
+  {
+    "id": "l25",
+    "title": "Źle się czuję. Na farmácia",
+    "situation": "Na farmácia (apteka) perto de casa. Você tá resfriada e precisa de um remédio.",
+    "requires_rank": 325,
+    "speakers": {
+      "A": "Pani Magda (farmacêutica)",
+      "B": "Você"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "t": "Dzień dobry! W czym mogę pomóc?",
+        "n": "Bom dia! Em que posso ajudar?",
+        "en": "Good morning! How can I help?",
+        "pron": "djénh DÓ-brê! f tchêm MÓ-gué PÓ-muts?",
+        "audio": "audio/pl/l/l25-01.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Dzień dobry. Źle się czuję. Boli mnie głowa.",
+        "n": "Bom dia. Tô me sentindo mal. Tô com dor de cabeça.",
+        "en": "Hello. I feel bad. I have a headache.",
+        "pron": "djénh DÓ-brê. jlé chié TCHU-ié. BÓ-li mnhé GUÓ-va.",
+        "audio": "audio/pl/l/l25-02.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Od kiedy pani się źle czuje?",
+        "n": "Desde quando a senhora tá se sentindo mal?",
+        "en": "Since when have you been feeling bad?",
+        "pron": "ót KIÉ-dê PA-nhi chié jlé TCHU-ié?",
+        "audio": "audio/pl/l/l25-03.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Od wczoraj. I jest mi bardzo zimno.",
+        "n": "Desde ontem. E tô com muito frio.",
+        "en": "Since yesterday. And I'm very cold.",
+        "pron": "ót FTCHÓ-rai. i iést mi BAR-dzó JIM-nó.",
+        "audio": "audio/pl/l/l25-04.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Mam dla pani dobre lekarstwo. Rano i wieczorem, po jednej.",
+        "n": "Tenho um remédio bom pra senhora. Um de manhã e um à noite.",
+        "en": "I have a good medicine for you. One in the morning and one in the evening.",
+        "pron": "mam dla PA-nhi DÓ-bré lé-KARS-tfó. RA-nó i vié-TCHÓ-rém, pó IÉD-néi.",
+        "audio": "audio/pl/l/l25-05.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Dobrze. Ile to kosztuje?",
+        "n": "Tá bom. Quanto custa?",
+        "en": "Okay. How much is it?",
+        "pron": "DÓ-bjé. I-lé tó kóch-TU-ié?",
+        "audio": "audio/pl/l/l25-06.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Piętnaście złotych. I proszę dużo pić i spać.",
+        "n": "Quinze zlotys. E beba bastante líquido e durma bem.",
+        "en": "Fifteen zlotys. And please drink a lot and sleep.",
+        "pron": "piẽt-NACH-tchié ZUÓ-têrr. i PRÓ-ché DU-jó pitch i spatch.",
+        "audio": "audio/pl/l/l25-07.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Mogę zapłacić kartą?",
+        "n": "Posso pagar com cartão?",
+        "en": "Can I pay by card?",
+        "pron": "MÓ-gué za-PUA-tchitch KAR-tõ?",
+        "audio": "audio/pl/l/l25-08.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Oczywiście. Proszę bardzo i dużo zdrowia!",
+        "n": "Claro. Aqui está, e melhoras!",
+        "en": "Of course. Here you go, get well soon!",
+        "pron": "ó-tchê-VICH-tchié. PRÓ-ché BAR-dzó i DU-jó ZDRÓ-via!",
+        "audio": "audio/pl/l/l25-09.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Dziękuję! Do widzenia!",
+        "n": "Obrigada! Tchau!",
+        "en": "Thank you! Goodbye!",
+        "pron": "djẽ-KU-ié! dó vi-DZÉ-nha!",
+        "audio": "audio/pl/l/l25-10.mp3"
+      }
+    ],
+    "pattern": "Jest mi ___.",
+    "pattern_n": "Tô com ___ / Me sinto ___.",
+    "drill": [
+      {
+        "n": "Tô com frio.",
+        "en": "I'm cold.",
+        "t": "Jest mi zimno.",
+        "accept_t": [
+          "Zimno mi."
+        ],
+        "audio": "audio/pl/d/l25-1.mp3"
+      },
+      {
+        "n": "Tô com calor.",
+        "en": "I'm hot.",
+        "t": "Jest mi gorąco.",
+        "accept_t": [
+          "Gorąco mi."
+        ],
+        "audio": "audio/pl/d/l25-2.mp3"
+      },
+      {
+        "n": "Tô melhor.",
+        "en": "I feel better.",
+        "t": "Jest mi lepiej.",
+        "accept_t": [
+          "Lepiej mi."
+        ],
+        "audio": "audio/pl/d/l25-3.mp3"
+      },
+      {
+        "n": "Tô pior.",
+        "en": "I feel worse.",
+        "t": "Jest mi gorzej.",
+        "accept_t": [
+          "Gorzej mi."
+        ],
+        "audio": "audio/pl/d/l25-4.mp3"
+      },
+      {
+        "n": "Tô quentinha.",
+        "en": "I'm warm.",
+        "t": "Jest mi ciepło.",
+        "accept_t": [
+          "Ciepło mi."
+        ],
+        "audio": "audio/pl/d/l25-5.mp3"
+      },
+      {
+        "n": "Me sinto mal.",
+        "en": "I feel bad.",
+        "t": "Jest mi źle.",
+        "accept_t": [
+          "Źle mi."
+        ],
+        "audio": "audio/pl/d/l25-6.mp3"
+      }
+    ]
+  },
+  {
+    "id": "l26",
+    "title": "Poproszę ser. Na Hala Targowa",
+    "situation": "Na Hala Targowa, o mercado municipal de Wrocław. Você compra comida numa banca.",
+    "requires_rank": 337,
+    "speakers": {
+      "A": "Pan Zbyszek (vendedor)",
+      "B": "Você"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "t": "Dzień dobry! Co dla pani?",
+        "n": "Bom dia! O que vai ser pra senhora?",
+        "en": "Good morning! What can I get you?",
+        "pron": "djénh DÓ-brê! tsó dla PA-nhi?",
+        "audio": "audio/pl/l/l26-01.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Dzień dobry. Poproszę dziesięć jajek.",
+        "n": "Bom dia. Me vê dez ovos, por favor.",
+        "en": "Hello. Ten eggs, please.",
+        "pron": "djénh DÓ-brê. pó-PRÓ-ché DJÉ-chẽtch IA-iék.",
+        "audio": "audio/pl/l/l26-02.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Proszę bardzo. Coś jeszcze?",
+        "n": "Aqui está. Mais alguma coisa?",
+        "en": "Here you go. Anything else?",
+        "pron": "PRÓ-ché BAR-dzó. tsóch IÉCH-tché?",
+        "audio": "audio/pl/l/l26-03.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Tak. Ten ser jest dobry?",
+        "n": "Sim. Esse queijo é bom?",
+        "en": "Yes. Is this cheese good?",
+        "pron": "tak. tén sér iést DÓ-brê?",
+        "audio": "audio/pl/l/l26-04.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Pyszny! Ja go jem na śniadanie.",
+        "n": "Delicioso! Eu como no café da manhã.",
+        "en": "Delicious! I eat it for breakfast.",
+        "pron": "PÊCH-nê! ia gó iém na chnha-DA-nhé.",
+        "audio": "audio/pl/l/l26-05.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "To poproszę ten ser. I jeszcze kurczaka.",
+        "n": "Então me vê esse queijo. E um frango também.",
+        "en": "Then I'll take this cheese. And a chicken too.",
+        "pron": "tó pó-PRÓ-ché tén sér. i IÉCH-tché kur-TCHA-ka.",
+        "audio": "audio/pl/l/l26-06.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Nie mam kurczaka, przepraszam. Mam dobrą rybę.",
+        "n": "Não tenho frango, desculpa. Tenho um peixe bom.",
+        "en": "I don't have chicken, sorry. I have good fish.",
+        "pron": "nhé mam kur-TCHA-ka, pché-PRA-cham. mam DÓ-brõ RÊ-bé.",
+        "audio": "audio/pl/l/l26-07.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Nie, dziękuję. Ile się należy?",
+        "n": "Não, obrigada. Quanto deu?",
+        "en": "No, thanks. How much is it?",
+        "pron": "nhé, djẽ-KU-ié. I-lé chié na-LÉ-jê?",
+        "audio": "audio/pl/l/l26-08.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Trzynaście złotych.",
+        "n": "Treze zlotys.",
+        "en": "Thirteen zlotys.",
+        "pron": "tchê-NACH-tchié ZUÓ-têrr.",
+        "audio": "audio/pl/l/l26-09.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Proszę bardzo. Do widzenia!",
+        "n": "Aqui está. Tchau!",
+        "en": "Here you go. Goodbye!",
+        "pron": "PRÓ-ché BAR-dzó. dó vi-DZÉ-nha!",
+        "audio": "audio/pl/l/l26-10.mp3"
+      }
+    ],
+    "pattern": "Poproszę ___.",
+    "pattern_n": "Me vê ___, por favor.",
+    "drill": [
+      {
+        "n": "Me vê esse queijo, por favor.",
+        "en": "This cheese, please.",
+        "t": "Poproszę ten ser.",
+        "accept_t": [
+          "Ten ser, proszę."
+        ],
+        "audio": "audio/pl/d/l26-1.mp3"
+      },
+      {
+        "n": "Me vê um frango, por favor.",
+        "en": "A chicken, please.",
+        "t": "Poproszę kurczaka.",
+        "accept_t": [
+          "Kurczaka, proszę."
+        ],
+        "audio": "audio/pl/d/l26-2.mp3"
+      },
+      {
+        "n": "Me vê um peixe, por favor.",
+        "en": "A fish, please.",
+        "t": "Poproszę rybę.",
+        "accept_t": [
+          "Rybę, proszę."
+        ],
+        "audio": "audio/pl/d/l26-3.mp3"
+      },
+      {
+        "n": "Me vê batatas, por favor.",
+        "en": "Potatoes, please.",
+        "t": "Poproszę ziemniaki.",
+        "accept_t": [
+          "Ziemniaki, proszę."
+        ],
+        "audio": "audio/pl/d/l26-4.mp3"
+      },
+      {
+        "n": "Me vê dez ovos, por favor.",
+        "en": "Ten eggs, please.",
+        "t": "Poproszę dziesięć jajek.",
+        "accept_t": [
+          "Dziesięć jajek, proszę."
+        ],
+        "audio": "audio/pl/d/l26-5.mp3"
+      },
+      {
+        "n": "Me vê um pão, por favor.",
+        "en": "A loaf of bread, please.",
+        "t": "Poproszę chleb.",
+        "accept_t": [
+          "Chleb, proszę."
+        ],
+        "audio": "audio/pl/d/l26-6.mp3"
+      }
+    ]
+  },
+  {
+    "id": "l27",
+    "title": "Smacznego! Almoço na casa dos pais do Radek",
+    "situation": "Domingo, almoço (obiad) na casa dos pais do Radek. A mãe dele cozinhou tudo.",
+    "requires_rank": 350,
+    "speakers": {
+      "A": "Pani Ewa (mãe do Radek)",
+      "B": "Você"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "t": "Proszę bardzo, to zupa. Smacznego!",
+        "n": "Aqui está, é sopa. Bom apetite!",
+        "en": "Here you go, it's soup. Enjoy!",
+        "pron": "PRÓ-ché BAR-dzó, tó ZU-pa. smatch-NÉ-gó!",
+        "audio": "audio/pl/l/l27-01.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Dziękuję! Smacznego!",
+        "n": "Obrigada! Bom apetite!",
+        "en": "Thank you! Enjoy!",
+        "pron": "djẽ-KU-ié! smatch-NÉ-gó!",
+        "audio": "audio/pl/l/l27-02.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "I jak? Dobra?",
+        "n": "E aí? Tá boa?",
+        "en": "So? Is it good?",
+        "pron": "i iak? DÓ-bra?",
+        "audio": "audio/pl/l/l27-03.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Pyszna! Sama pani robiła?",
+        "n": "Deliciosa! Foi a senhora mesma que fez?",
+        "en": "Delicious! Did you make it yourself?",
+        "pron": "PÊCH-na! SA-ma PA-nhi ró-BI-ua?",
+        "audio": "audio/pl/l/l27-04.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Tak, i pierogi też. Z mięsem i z ziemniakami.",
+        "n": "Sim, e os pierogi também. De carne e de batata.",
+        "en": "Yes, and the pierogi too. With meat and with potatoes.",
+        "pron": "tak, i pié-RÓ-gui tech. z MIẼ-ssém i z jém-nha-KA-mi.",
+        "audio": "audio/pl/l/l27-05.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Mega! Ja bardzo lubię pierogi.",
+        "n": "Demais! Eu gosto muito de pierogi.",
+        "en": "Awesome! I really like pierogi.",
+        "pron": "MÉ-ga! ia BAR-dzó LU-bié pié-RÓ-gui.",
+        "audio": "audio/pl/l/l27-06.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "To jedz, jedz! Czemu tak mało?",
+        "n": "Então come, come! Por que tão pouquinho?",
+        "en": "Then eat, eat! Why so little?",
+        "pron": "tó iéts, iéts! TCHÉ-mu tak MA-uó?",
+        "audio": "audio/pl/l/l27-07.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Już dużo jem! Ale jeszcze trochę, poproszę.",
+        "n": "Já tô comendo muito! Mas mais um pouquinho, por favor.",
+        "en": "I'm already eating a lot! But a little more, please.",
+        "pron": "iuch DU-jó iém! A-lé IÉCH-tché TRÓ-rré, pó-PRÓ-ché.",
+        "audio": "audio/pl/l/l27-08.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Radek, widzisz? Ona lubi polskie jedzenie!",
+        "n": "Radek, tá vendo? Ela gosta de comida polonesa!",
+        "en": "Radek, see? She likes Polish food!",
+        "pron": "RA-dék, VI-djich? Ó-na LU-bi PÓL-skié ié-DZÉ-nhé!",
+        "audio": "audio/pl/l/l27-09.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Bardzo! Dziękuję za obiad, wszystko było pyszne.",
+        "n": "Muito! Obrigada pelo almoço, tava tudo delicioso.",
+        "en": "Very much! Thanks for lunch, everything was delicious.",
+        "pron": "BAR-dzó! djẽ-KU-ié za Ó-biat, FCHÊST-kó BÊ-uó PÊCH-né.",
+        "audio": "audio/pl/l/l27-10.mp3"
+      }
+    ],
+    "pattern": "Dziękuję za ___.",
+    "pattern_n": "Obrigada pelo/pela ___.",
+    "drill": [
+      {
+        "n": "Obrigada pelo almoço.",
+        "en": "Thanks for lunch.",
+        "t": "Dziękuję za obiad.",
+        "accept_t": [
+          "Dzięki za obiad."
+        ],
+        "audio": "audio/pl/d/l27-1.mp3"
+      },
+      {
+        "n": "Obrigada pelo jantar.",
+        "en": "Thanks for dinner.",
+        "t": "Dziękuję za kolację.",
+        "accept_t": [
+          "Dzięki za kolację."
+        ],
+        "audio": "audio/pl/d/l27-2.mp3"
+      },
+      {
+        "n": "Obrigada pelo café da manhã.",
+        "en": "Thanks for breakfast.",
+        "t": "Dziękuję za śniadanie.",
+        "accept_t": [
+          "Dzięki za śniadanie."
+        ],
+        "audio": "audio/pl/d/l27-3.mp3"
+      },
+      {
+        "n": "Obrigada pela sopa.",
+        "en": "Thanks for the soup.",
+        "t": "Dziękuję za zupę.",
+        "accept_t": [
+          "Dzięki za zupę."
+        ],
+        "audio": "audio/pl/d/l27-4.mp3"
+      },
+      {
+        "n": "Obrigada pelo café.",
+        "en": "Thanks for the coffee.",
+        "t": "Dziękuję za kawę.",
+        "accept_t": [
+          "Dzięki za kawę."
+        ],
+        "audio": "audio/pl/d/l27-5.mp3"
+      },
+      {
+        "n": "Obrigada pelo chá.",
+        "en": "Thanks for the tea.",
+        "t": "Dziękuję za herbatę.",
+        "accept_t": [
+          "Dzięki za herbatę."
+        ],
+        "audio": "audio/pl/d/l27-6.mp3"
+      }
+    ]
+  },
+  {
+    "id": "l28",
+    "title": "W poniedziałek i w środę. Aula de polonês",
+    "situation": "Na escola de idiomas, você combina com a professora os dias e o horário das aulas de polonês.",
+    "requires_rank": 362,
+    "speakers": {
+      "A": "Pani Anna (professora de polonês)",
+      "B": "Você"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "t": "Dzień dobry! Chce pani uczyć się polskiego?",
+        "n": "Bom dia! A senhora quer aprender polonês?",
+        "en": "Hello! Do you want to learn Polish?",
+        "pron": "djénh DÓ-brê! rrtsé PA-nhi U-tchêtch chié pól-SKIÉ-gó?",
+        "audio": "audio/pl/l/l28-01.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Tak! Już trochę mówię, ale to jest trudne.",
+        "n": "Sim! Já falo um pouco, mas é difícil.",
+        "en": "Yes! I already speak a little, but it's hard.",
+        "pron": "tak! iuch TRÓ-rré MU-vié, A-lé tó iést TRUD-né.",
+        "audio": "audio/pl/l/l28-02.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Spokojnie, będzie dobrze! Kiedy ma pani czas?",
+        "n": "Calma, vai dar tudo certo! Quando a senhora tem tempo?",
+        "en": "Don't worry, it'll be fine! When do you have time?",
+        "pron": "spó-KÓI-nhé, BẼN-djé DÓ-bjé! KIÉ-dê ma PA-nhi tchas?",
+        "audio": "audio/pl/l/l28-03.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "W poniedziałek i w środę. Rano pracuję.",
+        "n": "Na segunda e na quarta. De manhã eu trabalho.",
+        "en": "On Monday and Wednesday. I work in the mornings.",
+        "pron": "f pó-nhé-DJA-uék i f CHRÓ-dé. RA-nó pra-TSU-ié.",
+        "audio": "audio/pl/l/l28-04.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Dobrze. To może wieczorem, o osiemnastej?",
+        "n": "Tá bom. Então que tal à noite, às seis da tarde?",
+        "en": "Okay. Then maybe in the evening, at six?",
+        "pron": "DÓ-bjé. tó MÓ-jé vié-TCHÓ-rém, ó ó-chém-NAS-téi?",
+        "audio": "audio/pl/l/l28-05.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Super. A ile to kosztuje na miesiąc?",
+        "n": "Ótimo. E quanto custa por mês?",
+        "en": "Great. And how much is it per month?",
+        "pron": "SU-pér. a I-lé tó kóch-TU-ié na MIÉ-chõts?",
+        "audio": "audio/pl/l/l28-06.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Trzysta złotych. To dwa razy w tygodniu.",
+        "n": "Trezentos zlotys. São duas vezes por semana.",
+        "en": "Three hundred zlotys. That's twice a week.",
+        "pron": "TCHÊS-ta ZUÓ-têrr. tó dva RA-zê f tê-GÓD-nhu.",
+        "audio": "audio/pl/l/l28-07.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Dobrze. To do zobaczenia w poniedziałek!",
+        "n": "Tá bom. Então até segunda!",
+        "en": "Okay. See you on Monday then!",
+        "pron": "DÓ-bjé. tó dó zó-ba-TCHÉ-nha f pó-nhé-DJA-uék!",
+        "audio": "audio/pl/l/l28-08.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Do zobaczenia! Tylko proszę się nie spóźnić!",
+        "n": "Até lá! Só não vai se atrasar, hein!",
+        "en": "See you! Just please don't be late!",
+        "pron": "dó zó-ba-TCHÉ-nha! TÊL-kó PRÓ-ché chié nhé SPUJ-nhitch!",
+        "audio": "audio/pl/l/l28-09.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Na pewno nie!",
+        "n": "Com certeza não!",
+        "en": "Definitely not!",
+        "pron": "na PÉV-nó nhé!",
+        "audio": "audio/pl/l/l28-10.mp3"
+      }
+    ],
+    "pattern": "Mam czas w ___.",
+    "pattern_n": "Tenho tempo na/no ___.",
+    "drill": [
+      {
+        "n": "Tenho tempo na segunda.",
+        "en": "I have time on Monday.",
+        "t": "Mam czas w poniedziałek.",
+        "accept_t": [
+          "W poniedziałek mam czas."
+        ],
+        "audio": "audio/pl/d/l28-1.mp3"
+      },
+      {
+        "n": "Tenho tempo na terça.",
+        "en": "I have time on Tuesday.",
+        "t": "Mam czas we wtorek.",
+        "accept_t": [
+          "We wtorek mam czas."
+        ],
+        "audio": "audio/pl/d/l28-2.mp3"
+      },
+      {
+        "n": "Tenho tempo na quarta.",
+        "en": "I have time on Wednesday.",
+        "t": "Mam czas w środę.",
+        "accept_t": [
+          "W środę mam czas."
+        ],
+        "audio": "audio/pl/d/l28-3.mp3"
+      },
+      {
+        "n": "Tenho tempo na quinta.",
+        "en": "I have time on Thursday.",
+        "t": "Mam czas w czwartek.",
+        "accept_t": [
+          "W czwartek mam czas."
+        ],
+        "audio": "audio/pl/d/l28-4.mp3"
+      },
+      {
+        "n": "Tenho tempo na sexta.",
+        "en": "I have time on Friday.",
+        "t": "Mam czas w piątek.",
+        "accept_t": [
+          "W piątek mam czas."
+        ],
+        "audio": "audio/pl/d/l28-5.mp3"
+      },
+      {
+        "n": "Tenho tempo no sábado.",
+        "en": "I have time on Saturday.",
+        "t": "Mam czas w sobotę.",
+        "accept_t": [
+          "W sobotę mam czas."
+        ],
+        "audio": "audio/pl/d/l28-6.mp3"
+      }
+    ]
+  },
+  {
+    "id": "l29",
+    "title": "Spotkajmy się pod Fredrą! Encontro no Rynek",
+    "situation": "Você troca mensagens de voz com o Tomek, um velho amigo do Radek, pra marcar um café no Rynek.",
+    "requires_rank": 375,
+    "speakers": {
+      "A": "Tomek (amigo do Radek)",
+      "B": "Você"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "t": "Siema, Marina! Kopę lat! Co porabiasz?",
+        "n": "E aí, Marina! Quanto tempo! O que você anda fazendo?",
+        "en": "Hey, Marina! Long time no see! What are you up to?",
+        "pron": "CHIÉ-ma, ma-RI-na! KÓ-pé lat! tsó pó-RA-biach?",
+        "audio": "audio/pl/l/l29-01.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Cześć, Tomek! Jestem we Wrocławiu, na tydzień. Może kawa?",
+        "n": "Oi, Tomek! Tô em Wrocław por uma semana. Bora tomar um café?",
+        "en": "Hi, Tomek! I'm in Wrocław for a week. Coffee maybe?",
+        "pron": "tchéchtch, TÓ-mék! IÉS-tém vé vró-TSUA-viu, na TÊ-djénh. MÓ-jé KA-va?",
+        "audio": "audio/pl/l/l29-02.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Jasne! Dzisiaj o szesnastej? Spotkajmy się pod Fredrą.",
+        "n": "Claro! Hoje às quatro da tarde? Vamos nos encontrar na estátua do Fredro.",
+        "en": "Sure! Today at four? Let's meet at the Fredro statue.",
+        "pron": "IAS-né! DJI-chai ó chés-NAS-téi? spót-KAI-mê chié pót FRÉ-drõ.",
+        "audio": "audio/pl/l/l29-03.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Git! A gdzie to jest? Przy Ratuszu?",
+        "n": "Show! E onde fica? Perto do Ratusz?",
+        "en": "Cool! And where is it? By the Town Hall?",
+        "pron": "guit! a gdjé tó iést? pchê ra-TU-chu?",
+        "audio": "audio/pl/l/l29-04.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Tak, na Rynku, przy Ratuszu. To łatwe.",
+        "n": "Isso, no Rynek, do lado do Ratusz. É fácil.",
+        "en": "Yes, on the Rynek, by the Town Hall. It's easy.",
+        "pron": "tak, na RÊN-ku, pchê ra-TU-chu. tó UAT-fé.",
+        "audio": "audio/pl/l/l29-05.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Dobra. Ale może spóźnię się trochę...",
+        "n": "Beleza. Mas talvez eu me atrase um pouquinho...",
+        "en": "Okay. But I might be a bit late...",
+        "pron": "DÓ-bra. A-lé MÓ-jé SPUJ-nhé chié TRÓ-rré...",
+        "audio": "audio/pl/l/l29-06.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Spoko, luz. Czekam. O której będziesz?",
+        "n": "De boa, tranquilo. Eu espero. A que horas você chega?",
+        "en": "No worries. I'll wait. What time will you be there?",
+        "pron": "SPÓ-kó, lus. TCHÉ-kam. ó KTU-réi BẼN-djéch?",
+        "audio": "audio/pl/l/l29-07.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Chyba piętnaście minut później.",
+        "n": "Acho que uns quinze minutos depois.",
+        "en": "Probably fifteen minutes later.",
+        "pron": "RRÊ-ba piẽt-NACH-tchié MI-nut PUJ-nhéi.",
+        "audio": "audio/pl/l/l29-08.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "No to ogarnę kawę dla nas. Do zobaczenia!",
+        "n": "Então eu já pego o café pra gente. Até já!",
+        "en": "Then I'll sort out coffee for us. See you!",
+        "pron": "nó tó ó-GAR-né KA-vé dla nas. dó zó-ba-TCHÉ-nha!",
+        "audio": "audio/pl/l/l29-09.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Super, dzięki! Do zobaczenia!",
+        "n": "Massa, valeu! Até já!",
+        "en": "Great, thanks! See you!",
+        "pron": "SU-pér, DJẼ-ki! dó zó-ba-TCHÉ-nha!",
+        "audio": "audio/pl/l/l29-10.mp3"
+      }
+    ],
+    "pattern": "Spotkajmy się ___.",
+    "pattern_n": "Vamos nos encontrar ___.",
+    "drill": [
+      {
+        "n": "Vamos nos encontrar na estátua do Fredro.",
+        "en": "Let's meet at the Fredro statue.",
+        "t": "Spotkajmy się pod Fredrą.",
+        "accept_t": [
+          "Spotkamy się pod Fredrą?"
+        ],
+        "audio": "audio/pl/d/l29-1.mp3"
+      },
+      {
+        "n": "Vamos nos encontrar no Rynek.",
+        "en": "Let's meet on the Rynek.",
+        "t": "Spotkajmy się na Rynku.",
+        "accept_t": [
+          "Spotkamy się na Rynku?"
+        ],
+        "audio": "audio/pl/d/l29-2.mp3"
+      },
+      {
+        "n": "Vamos nos encontrar do lado do Ratusz.",
+        "en": "Let's meet by the Town Hall.",
+        "t": "Spotkajmy się przy Ratuszu.",
+        "accept_t": [
+          "Spotkamy się przy Ratuszu?"
+        ],
+        "audio": "audio/pl/d/l29-3.mp3"
+      },
+      {
+        "n": "Vamos nos encontrar no ponto.",
+        "en": "Let's meet at the stop.",
+        "t": "Spotkajmy się na przystanku.",
+        "accept_t": [
+          "Spotkamy się na przystanku?"
+        ],
+        "audio": "audio/pl/d/l29-4.mp3"
+      },
+      {
+        "n": "Vamos nos encontrar à beira do Oder.",
+        "en": "Let's meet by the Oder.",
+        "t": "Spotkajmy się nad Odrą.",
+        "accept_t": [
+          "Spotkamy się nad Odrą?"
+        ],
+        "audio": "audio/pl/d/l29-5.mp3"
+      },
+      {
+        "n": "Vamos nos encontrar amanhã.",
+        "en": "Let's meet tomorrow.",
+        "t": "Spotkajmy się jutro.",
+        "accept_t": [
+          "Jutro się spotkajmy.",
+          "Spotkamy się jutro?"
+        ],
+        "audio": "audio/pl/d/l29-6.mp3"
+      }
+    ]
+  },
+  {
+    "id": "l30",
+    "title": "Zgubiłam się! Perdida em Nadodrze",
+    "situation": "Você se perdeu no bairro Nadodrze e pede ajuda a um rapaz na rua.",
+    "requires_rank": 387,
+    "speakers": {
+      "A": "Kuba (rapaz na rua)",
+      "B": "Você"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "t": "Przepraszam, mam pytanie. Zgubiłam się.",
+        "n": "Com licença, tenho uma pergunta. Eu me perdi.",
+        "en": "Excuse me, I have a question. I'm lost.",
+        "pron": "pché-PRA-cham, mam pê-TA-nhé. zgu-BI-uam chié.",
+        "audio": "audio/pl/l/l30-01.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Spokojnie, pomogę. Gdzie pani chce iść?",
+        "n": "Calma, eu ajudo. Aonde a senhora quer ir?",
+        "en": "Don't worry, I'll help. Where do you want to go?",
+        "pron": "spó-KÓI-nhé, pó-MÓ-gué. gdjé PA-nhi rrtsé ichtch?",
+        "audio": "audio/pl/l/l30-02.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Jak dojść do Rynku? Jestem tu pierwszy raz.",
+        "n": "Como eu chego no Rynek? É a minha primeira vez aqui.",
+        "en": "How do I get to the Rynek? It's my first time here.",
+        "pron": "iak dóichtch dó RÊN-ku? IÉS-tém tu PIÉR-fchê ras.",
+        "audio": "audio/pl/l/l30-03.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "To niedaleko. Proszę iść prosto, a potem w lewo.",
+        "n": "Não é longe. Vai reto e depois vira à esquerda.",
+        "en": "It's not far. Go straight, then left.",
+        "pron": "tó nhé-da-LÉ-kó. PRÓ-ché ichtch PRÓS-tó, a PÓ-tém v LÉ-vó.",
+        "audio": "audio/pl/l/l30-04.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Przepraszam, nie rozumiem. Może pan mówić wolniej?",
+        "n": "Desculpa, não entendi. O senhor pode falar mais devagar?",
+        "en": "Sorry, I don't understand. Could you speak more slowly?",
+        "pron": "pché-PRA-cham, nhé ró-ZU-miém. MÓ-jé pan MU-vitch VÓL-nhéi?",
+        "audio": "audio/pl/l/l30-05.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Jasne. Prosto... potem... w lewo. Napiszę to pani.",
+        "n": "Claro. Reto... depois... à esquerda. Vou escrever pra senhora.",
+        "en": "Sure. Straight... then... left. I'll write it down for you.",
+        "pron": "IAS-né. PRÓS-tó... PÓ-tém... v LÉ-vó. na-PI-ché tó PA-nhi.",
+        "audio": "audio/pl/l/l30-06.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Dziękuję! A gdzie jest przystanek? Jestem zmęczona.",
+        "n": "Obrigada! E onde fica o ponto? Tô cansada.",
+        "en": "Thanks! And where's the stop? I'm tired.",
+        "pron": "djẽ-KU-ié! a gdjé iést pchês-TA-nék? IÉS-tém zmẽ-TCHÓ-na.",
+        "audio": "audio/pl/l/l30-07.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Tam, w prawo. Wszystkie tramwaje jadą na Rynek.",
+        "n": "Ali, à direita. Todos os bondes vão pro Rynek.",
+        "en": "Over there, on the right. All the trams go to the Rynek.",
+        "pron": "tam, f PRA-vó. FCHÊST-kié tram-VA-ié IA-dõ na RÊ-nék.",
+        "audio": "audio/pl/l/l30-08.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Super! Bardzo panu dziękuję!",
+        "n": "Ótimo! Muito obrigada!",
+        "en": "Great! Thank you so much!",
+        "pron": "SU-pér! BAR-dzó PA-nu djẽ-KU-ié!",
+        "audio": "audio/pl/l/l30-09.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Nie ma za co! Do widzenia!",
+        "n": "De nada! Tchau!",
+        "en": "You're welcome! Goodbye!",
+        "pron": "nhé ma za tsó! dó vi-DZÉ-nha!",
+        "audio": "audio/pl/l/l30-10.mp3"
+      }
+    ],
+    "pattern": "Jak dojść do ___?",
+    "pattern_n": "Como eu chego no/na ___?",
+    "drill": [
+      {
+        "n": "Como eu chego no Rynek?",
+        "en": "How do I get to the Rynek?",
+        "t": "Jak dojść do Rynku?",
+        "accept_t": [
+          "Jak dojdę do Rynku?",
+          "Przepraszam, jak dojść do Rynku?"
+        ],
+        "audio": "audio/pl/d/l30-1.mp3"
+      },
+      {
+        "n": "Como eu chego no Ratusz?",
+        "en": "How do I get to the Town Hall?",
+        "t": "Jak dojść do Ratusza?",
+        "accept_t": [
+          "Jak dojdę do Ratusza?",
+          "Przepraszam, jak dojść do Ratusza?"
+        ],
+        "audio": "audio/pl/d/l30-2.mp3"
+      },
+      {
+        "n": "Como eu chego no ponto?",
+        "en": "How do I get to the stop?",
+        "t": "Jak dojść do przystanku?",
+        "accept_t": [
+          "Jak dojdę do przystanku?",
+          "Przepraszam, jak dojść do przystanku?"
+        ],
+        "audio": "audio/pl/d/l30-3.mp3"
+      },
+      {
+        "n": "Como eu chego na farmácia?",
+        "en": "How do I get to the pharmacy?",
+        "t": "Jak dojść do apteki?",
+        "accept_t": [
+          "Jak dojdę do apteki?",
+          "Przepraszam, jak dojść do apteki?"
+        ],
+        "audio": "audio/pl/d/l30-4.mp3"
+      },
+      {
+        "n": "Como eu chego no hospital?",
+        "en": "How do I get to the hospital?",
+        "t": "Jak dojść do szpitala?",
+        "accept_t": [
+          "Jak dojdę do szpitala?",
+          "Przepraszam, jak dojść do szpitala?"
+        ],
+        "audio": "audio/pl/d/l30-5.mp3"
+      },
+      {
+        "n": "Como eu chego na loja?",
+        "en": "How do I get to the shop?",
+        "t": "Jak dojść do sklepu?",
+        "accept_t": [
+          "Jak dojdę do sklepu?",
+          "Przepraszam, jak dojść do sklepu?"
+        ],
+        "audio": "audio/pl/d/l30-6.mp3"
+      }
+    ]
+  },
+  {
+    "id": "l31",
+    "title": "Dzisiaj pada śnieg! O tempo, com o pai do Radek",
+    "situation": "Inverno em Wrocław. Na cozinha, você conversa com o pai do Radek sobre o tempo aqui e em Natal.",
+    "requires_rank": 400,
+    "speakers": {
+      "A": "Pan Jurek (pai do Radek)",
+      "B": "Você"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "t": "Marina, zimno ci? Dzisiaj pada śnieg.",
+        "n": "Marina, tá com frio? Hoje tá nevando.",
+        "en": "Marina, are you cold? It's snowing today.",
+        "pron": "ma-RI-na, JIM-nó tchi? DJI-chai PA-da chnhék.",
+        "audio": "audio/pl/l/l31-01.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Bardzo! W Natal nigdy nie pada śnieg.",
+        "n": "Muito! Em Natal nunca neva.",
+        "en": "Very! It never snows in Natal.",
+        "pron": "BAR-dzó! v na-TAL NHIG-dê nhé PA-da chnhék.",
+        "audio": "audio/pl/l/l31-02.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Naprawdę? A jak tam jest teraz?",
+        "n": "Sério? E como tá lá agora?",
+        "en": "Really? And what's it like there now?",
+        "pron": "na-PRAV-dé? a iak tam iést TÉ-ras?",
+        "audio": "audio/pl/l/l31-03.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Gorąco! Dużo słońca, zawsze ciepło.",
+        "n": "Calor! Muito sol, sempre quentinho.",
+        "en": "Hot! Lots of sun, always warm.",
+        "pron": "gó-RON-tsó! DU-jó SUÓNH-tsa, ZAF-ché TCHIÉP-uó.",
+        "audio": "audio/pl/l/l31-04.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "No właśnie. U nas jest gorzej, prawda?",
+        "n": "Pois é. Aqui é pior, né?",
+        "en": "Exactly. It's worse here, right?",
+        "pron": "nó VUACH-nhé. u nas iést GÓ-jéi, PRAV-da?",
+        "audio": "audio/pl/l/l31-05.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "W sumie... nie! Śnieg jest piękny. Ale jest mi zimno.",
+        "n": "Pensando bem... não! A neve é linda. Mas tô com frio.",
+        "en": "Actually... no! Snow is beautiful. But I'm cold.",
+        "pron": "f SU-mié... nhé! chnhék iést PIẼK-nê. A-lé iést mi JIM-nó.",
+        "audio": "audio/pl/l/l31-06.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Masz rację. Na szczęście w domu jest ciepło.",
+        "n": "Você tem razão. Ainda bem que em casa tá quentinho.",
+        "en": "You're right. Luckily it's warm at home.",
+        "pron": "mach RA-tsié. na CHTCHẼCH-tchié v DÓ-mu iést TCHIÉP-uó.",
+        "audio": "audio/pl/l/l31-07.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Niestety jutro muszę iść do miasta.",
+        "n": "Infelizmente amanhã eu tenho que ir pro centro.",
+        "en": "Unfortunately I have to go into town tomorrow.",
+        "pron": "nhé-STÉ-tê IU-tró MU-ché ichtch dó MIAS-ta.",
+        "audio": "audio/pl/l/l31-08.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Spokojnie, dam ci moją kurtkę. Jest bardzo ciepła.",
+        "n": "Calma, eu te empresto a minha jaqueta. Ela é bem quentinha.",
+        "en": "Don't worry, I'll give you my jacket. It's very warm.",
+        "pron": "spó-KÓI-nhé, dam tchi MÓ-iõ KURT-ké. iést BAR-dzó TCHIÉP-ua.",
+        "audio": "audio/pl/l/l31-09.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Dziękuję! Jest pan super!",
+        "n": "Obrigada! O senhor é demais!",
+        "en": "Thank you! You're the best!",
+        "pron": "djẽ-KU-ié! iést pan SU-pér!",
+        "audio": "audio/pl/l/l31-10.mp3"
+      }
+    ],
+    "pattern": "Dzisiaj ___.",
+    "pattern_n": "Hoje ___.",
+    "drill": [
+      {
+        "n": "Hoje tá nevando.",
+        "en": "It's snowing today.",
+        "t": "Dzisiaj pada śnieg.",
+        "accept_t": [
+          "Dziś pada śnieg.",
+          "Pada dzisiaj śnieg."
+        ],
+        "audio": "audio/pl/d/l31-1.mp3"
+      },
+      {
+        "n": "Hoje tá chovendo.",
+        "en": "It's raining today.",
+        "t": "Dzisiaj pada deszcz.",
+        "accept_t": [
+          "Dziś pada deszcz.",
+          "Pada dzisiaj deszcz."
+        ],
+        "audio": "audio/pl/d/l31-2.mp3"
+      },
+      {
+        "n": "Hoje tá frio.",
+        "en": "It's cold today.",
+        "t": "Dzisiaj jest zimno.",
+        "accept_t": [
+          "Dziś jest zimno.",
+          "Dzisiaj zimno."
+        ],
+        "audio": "audio/pl/d/l31-3.mp3"
+      },
+      {
+        "n": "Hoje tá calor.",
+        "en": "It's hot today.",
+        "t": "Dzisiaj jest gorąco.",
+        "accept_t": [
+          "Dziś jest gorąco.",
+          "Dzisiaj gorąco."
+        ],
+        "audio": "audio/pl/d/l31-4.mp3"
+      },
+      {
+        "n": "Hoje tá quentinho.",
+        "en": "It's warm today.",
+        "t": "Dzisiaj jest ciepło.",
+        "accept_t": [
+          "Dziś jest ciepło.",
+          "Dzisiaj ciepło."
+        ],
+        "audio": "audio/pl/d/l31-5.mp3"
+      },
+      {
+        "n": "Hoje tem sol.",
+        "en": "It's sunny today.",
+        "t": "Dzisiaj jest słońce.",
+        "accept_t": [
+          "Dziś jest słońce."
+        ],
+        "audio": "audio/pl/d/l31-6.mp3"
+      }
+    ]
+  },
+  {
+    "id": "l32",
+    "title": "Impreza w sobotę! Convite pra festa de aniversário",
+    "situation": "A Kasia te liga pra convidar pra festa de aniversário dela no sábado, em Nadodrze.",
+    "requires_rank": 412,
+    "speakers": {
+      "A": "Kasia (amiga do Radek)",
+      "B": "Você"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "t": "Hej, Marina! W sobotę robię imprezę. Mam urodziny!",
+        "n": "Oi, Marina! No sábado vou dar uma festa. É meu aniversário!",
+        "en": "Hey, Marina! I'm throwing a party on Saturday. It's my birthday!",
+        "pron": "rréi, ma-RI-na! f só-BÓ-té RÓ-bié im-PRÉ-zé. mam u-ró-DJI-nê!",
+        "audio": "audio/pl/l/l32-01.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "O rany! Super! Gdzie?",
+        "n": "Nossa! Que massa! Onde?",
+        "en": "Wow! Great! Where?",
+        "pron": "ó RA-nê! SU-pér! gdjé?",
+        "audio": "audio/pl/l/l32-02.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "U mnie, na Nadodrzu. Będą znajomi, będzie na luzie.",
+        "n": "Lá em casa, em Nadodrze. Vai ter a turma, tudo de boa.",
+        "en": "At my place, in Nadodrze. Friends will be there, very chill.",
+        "pron": "u mnhé, na na-DÓ-dju. BẼN-dõ zna-IÓ-mi, BẼN-djé na LU-jé.",
+        "audio": "audio/pl/l/l32-03.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "A o której?",
+        "n": "E a que horas?",
+        "en": "And what time?",
+        "pron": "a ó KTU-réi?",
+        "audio": "audio/pl/l/l32-04.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "O ósmej wieczorem. Przyjdziecie razem z Radkiem?",
+        "n": "Às oito da noite. Você e o Radek vêm juntos?",
+        "en": "At eight in the evening. Are you coming together with Radek?",
+        "pron": "ó US-méi vié-TCHÓ-rém. pchêi-DJÉ-tchié RA-zém z RAT-kiém?",
+        "audio": "audio/pl/l/l32-05.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Na pewno! A co ci kupić? Co lubisz?",
+        "n": "Com certeza! E o que eu compro pra você? Do que você gosta?",
+        "en": "Sure! And what should I get you? What do you like?",
+        "pron": "na PÉV-nó! a tsó tchi KU-pitch? tsó LU-bich?",
+        "audio": "audio/pl/l/l32-06.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "No weź! Nic nie musisz. Tylko przyjdź.",
+        "n": "Ah, para! Não precisa de nada. É só vir.",
+        "en": "Come on! You don't need to bring anything. Just come.",
+        "pron": "nó véch! nhits nhé MU-ssich. TÊL-kó pchêitch.",
+        "audio": "audio/pl/l/l32-07.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Czaję. To zrobię brigadeiro z Brazylii!",
+        "n": "Saquei. Então vou fazer brigadeiro, lá do Brasil!",
+        "en": "Got it. Then I'll make brigadeiro, from Brazil!",
+        "pron": "TCHA-ié. tó ZRÓ-bié bri-ga-DÉI-ró z bra-ZÊ-li!",
+        "audio": "audio/pl/l/l32-08.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "O matko, serio? Mega! No to lecimy!",
+        "n": "Ai, meu Deus, sério? Demais! Então bora!",
+        "en": "Oh my God, really? Awesome! Let's do it!",
+        "pron": "ó MAT-kó, SÉ-rió? MÉ-ga! nó tó lé-TCHI-mê!",
+        "audio": "audio/pl/l/l32-09.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Do soboty! Pa!",
+        "n": "Até sábado! Tchau!",
+        "en": "See you Saturday! Bye!",
+        "pron": "dó só-BÓ-tê! pa!",
+        "audio": "audio/pl/l/l32-10.mp3"
+      }
+    ],
+    "pattern": "Przyjdę z ___.",
+    "pattern_n": "Eu vou (aí) com ___.",
+    "drill": [
+      {
+        "n": "Eu vou com o Radek.",
+        "en": "I'll come with Radek.",
+        "t": "Przyjdę z Radkiem.",
+        "accept_t": [
+          "Przyjdę razem z Radkiem."
+        ],
+        "audio": "audio/pl/d/l32-1.mp3"
+      },
+      {
+        "n": "Eu vou com a minha irmã.",
+        "en": "I'll come with my sister.",
+        "t": "Przyjdę z siostrą.",
+        "accept_t": [
+          "Przyjdę z moją siostrą."
+        ],
+        "audio": "audio/pl/d/l32-2.mp3"
+      },
+      {
+        "n": "Eu vou com o meu irmão.",
+        "en": "I'll come with my brother.",
+        "t": "Przyjdę z bratem.",
+        "accept_t": [
+          "Przyjdę z moim bratem."
+        ],
+        "audio": "audio/pl/d/l32-3.mp3"
+      },
+      {
+        "n": "Eu vou com uma amiga.",
+        "en": "I'll come with a friend.",
+        "t": "Przyjdę z koleżanką.",
+        "accept_t": [
+          "Przyjdę z przyjaciółką."
+        ],
+        "audio": "audio/pl/d/l32-4.mp3"
+      },
+      {
+        "n": "Eu vou com um parceiro.",
+        "en": "I'll come with a buddy.",
+        "t": "Przyjdę z kumplem.",
+        "accept_t": [
+          "Przyjdę z kolegą."
+        ],
+        "audio": "audio/pl/d/l32-5.mp3"
+      },
+      {
+        "n": "Eu vou com os meus pais.",
+        "en": "I'll come with my parents.",
+        "t": "Przyjdę z rodzicami.",
+        "accept_t": [
+          "Przyjdę z moimi rodzicami."
+        ],
+        "audio": "audio/pl/d/l32-6.mp3"
+      }
+    ]
+  },
+  {
+    "id": "l33",
+    "title": "Pomożesz mi? Cozinhando comida brasileira",
+    "situation": "Na cozinha do Radek. Você prepara um jantar brasileiro e a irmã dele, Ola, ajuda.",
+    "requires_rank": 425,
+    "speakers": {
+      "A": "Ola (irmã do Radek)",
+      "B": "Você"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "t": "Ola, pomożesz mi? Gotuję kolację z Brazylii.",
+        "n": "Ola, você me ajuda? Tô fazendo um jantar brasileiro.",
+        "en": "Ola, will you help me? I'm cooking a Brazilian dinner.",
+        "pron": "Ó-la, pó-MÓ-jéch mi? gó-TU-ié kó-LA-tsié z bra-ZÊ-li.",
+        "audio": "audio/pl/l/l33-01.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Jasne! Co gotujesz?",
+        "n": "Claro! O que você tá cozinhando?",
+        "en": "Sure! What are you cooking?",
+        "pron": "IAS-né! tsó gó-TU-iéch?",
+        "audio": "audio/pl/l/l33-02.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Fasolę z mięsem. To feijoada!",
+        "n": "Feijão com carne. É feijoada!",
+        "en": "Beans with meat. It's feijoada!",
+        "pron": "fa-SSÓ-lé z MIẼ-ssém. tó féi-jó-A-da!",
+        "audio": "audio/pl/l/l33-03.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "O rany, nie znam! Ja gotuję tylko pierogi.",
+        "n": "Nossa, não conheço! Eu só sei fazer pierogi.",
+        "en": "Wow, I don't know it! I only cook pierogi.",
+        "pron": "ó RA-nê, nhé znam! ia gó-TU-ié TÊL-kó pié-RÓ-gui.",
+        "audio": "audio/pl/l/l33-04.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Spokojnie, to łatwe. Robisz ryż, dobrze?",
+        "n": "Calma, é fácil. Você faz o arroz, tá bom?",
+        "en": "Relax, it's easy. You make the rice, okay?",
+        "pron": "spó-KÓI-nhé, tó UAT-fé. RÓ-bich rêch, DÓ-bjé?",
+        "audio": "audio/pl/l/l33-05.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Dobra. A słuchasz muzyki, jak gotujesz?",
+        "n": "Beleza. E você escuta música enquanto cozinha?",
+        "en": "Okay. And do you listen to music while you cook?",
+        "pron": "DÓ-bra. a SU-rrach mu-ZÊ-ki, iak gó-TU-iéch?",
+        "audio": "audio/pl/l/l33-06.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Zawsze! I tańczę, jak gotuję.",
+        "n": "Sempre! E danço enquanto cozinho.",
+        "en": "Always! And I dance while I cook.",
+        "pron": "ZAF-ché! i TANH-tché, iak gó-TU-ié.",
+        "audio": "audio/pl/l/l33-07.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Ha ha! To dawaj samba!",
+        "n": "Haha! Então bora um samba!",
+        "en": "Ha ha! Then let's have some samba!",
+        "pron": "rra rra! tó DA-vai SAM-ba!",
+        "audio": "audio/pl/l/l33-08.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Dawaj! A potem jemy razem z Radkiem.",
+        "n": "Bora! E depois a gente come junto com o Radek.",
+        "en": "Let's go! And then we'll eat together with Radek.",
+        "pron": "DA-vai! a PÓ-tém IÉ-mê RA-zém z RAT-kiém.",
+        "audio": "audio/pl/l/l33-09.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Super. Już jestem głodna!",
+        "n": "Massa. Já tô com fome!",
+        "en": "Great. I'm already hungry!",
+        "pron": "SU-pér. iuch IÉS-tém GUÓD-na!",
+        "audio": "audio/pl/l/l33-10.mp3"
+      }
+    ],
+    "pattern": "Wieczorem ___.",
+    "pattern_n": "À noite eu ___.",
+    "drill": [
+      {
+        "n": "À noite eu cozinho.",
+        "en": "In the evening I cook.",
+        "t": "Wieczorem gotuję.",
+        "accept_t": [
+          "Gotuję wieczorem."
+        ],
+        "audio": "audio/pl/d/l33-1.mp3"
+      },
+      {
+        "n": "À noite eu leio.",
+        "en": "In the evening I read.",
+        "t": "Wieczorem czytam.",
+        "accept_t": [
+          "Czytam wieczorem."
+        ],
+        "audio": "audio/pl/d/l33-2.mp3"
+      },
+      {
+        "n": "À noite eu escrevo.",
+        "en": "In the evening I write.",
+        "t": "Wieczorem piszę.",
+        "accept_t": [
+          "Piszę wieczorem."
+        ],
+        "audio": "audio/pl/d/l33-3.mp3"
+      },
+      {
+        "n": "À noite eu escuto música.",
+        "en": "In the evening I listen to music.",
+        "t": "Wieczorem słucham muzyki.",
+        "accept_t": [
+          "Słucham muzyki wieczorem."
+        ],
+        "audio": "audio/pl/d/l33-4.mp3"
+      },
+      {
+        "n": "À noite eu danço.",
+        "en": "In the evening I dance.",
+        "t": "Wieczorem tańczę.",
+        "accept_t": [
+          "Tańczę wieczorem."
+        ],
+        "audio": "audio/pl/d/l33-5.mp3"
+      },
+      {
+        "n": "À noite eu estudo polonês.",
+        "en": "In the evening I learn Polish.",
+        "t": "Wieczorem uczę się polskiego.",
+        "accept_t": [
+          "Uczę się polskiego wieczorem."
+        ],
+        "audio": "audio/pl/d/l33-6.mp3"
+      }
+    ]
+  },
+  {
+    "id": "l34",
+    "title": "Jeszcze otwarte? Nos correios",
+    "situation": "Você chega correndo nos correios (poczta), pouco antes de fechar, pra mandar um pacote pro Brasil.",
+    "requires_rank": 437,
+    "speakers": {
+      "A": "Pan Rysiek (funcionário dos correios)",
+      "B": "Você"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "t": "Dzień dobry! Jeszcze otwarte?",
+        "n": "Boa tarde! Ainda tá aberto?",
+        "en": "Hello! Still open?",
+        "pron": "djénh DÓ-brê! IÉCH-tché ót-FAR-té?",
+        "audio": "audio/pl/l/l34-01.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Tak, ale za dziesięć minut zamknięte.",
+        "n": "Sim, mas daqui a dez minutos fecha.",
+        "en": "Yes, but we close in ten minutes.",
+        "pron": "tak, A-lé za DJÉ-chẽtch MI-nut zam-KNHẼN-té.",
+        "audio": "audio/pl/l/l34-02.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Uff, już jestem! Chcę wysłać paczkę do Brazylii.",
+        "n": "Ufa, cheguei! Quero mandar um pacote pro Brasil.",
+        "en": "Phew, I made it! I want to send a package to Brazil.",
+        "pron": "uf, iuch IÉS-tém! rrtsé VÊ-suatch PATCH-ké dó bra-ZÊ-li.",
+        "audio": "audio/pl/l/l34-03.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Do Brazylii? Daleko! A co tam jest?",
+        "n": "Pro Brasil? Longe! E o que tem aí dentro?",
+        "en": "To Brazil? That's far! And what's inside?",
+        "pron": "dó bra-ZÊ-li? da-LÉ-kó! a tsó tam iést?",
+        "audio": "audio/pl/l/l34-04.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "To dla mamy. Polska herbata i mały krasnal!",
+        "n": "É pra minha mãe. Chá polonês e um anãozinho!",
+        "en": "It's for my mom. Polish tea and a little gnome!",
+        "pron": "tó dla MA-mê. PÓL-ska rrér-BA-ta i MA-uê KRAS-nal!",
+        "audio": "audio/pl/l/l34-05.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Fajnie! To będzie dwa tygodnie, może trzy.",
+        "n": "Que legal! Vai levar duas semanas, talvez três.",
+        "en": "Nice! It'll take two weeks, maybe three.",
+        "pron": "FAI-nhé! tó BẼN-djé dva tê-GÓD-nhé, MÓ-jé tchê.",
+        "audio": "audio/pl/l/l34-06.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Wiem, wiem. Ile to kosztuje?",
+        "n": "Eu sei, eu sei. Quanto custa?",
+        "en": "I know, I know. How much is it?",
+        "pron": "viém, viém. I-lé tó kóch-TU-ié?",
+        "audio": "audio/pl/l/l34-07.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Sto dwadzieścia złotych.",
+        "n": "Cento e vinte zlotys.",
+        "en": "A hundred and twenty zlotys.",
+        "pron": "stó dva-DJÉCH-tcha ZUÓ-têrr.",
+        "audio": "audio/pl/l/l34-08.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "O matko! Ale dobra, dla mamy wszystko.",
+        "n": "Ai, meu Deus! Mas tudo bem, pela minha mãe vale tudo.",
+        "en": "Oh my God! But okay, anything for mom.",
+        "pron": "ó MAT-kó! A-lé DÓ-bra, dla MA-mê FCHÊST-kó.",
+        "audio": "audio/pl/l/l34-09.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Gotowe. Proszę bardzo i miłego wieczoru!",
+        "n": "Pronto. Aqui está, e boa noite!",
+        "en": "Done. Here you go, have a nice evening!",
+        "pron": "gó-TÓ-vé. PRÓ-ché BAR-dzó i mi-UÉ-gó vié-TCHÓ-ru!",
+        "audio": "audio/pl/l/l34-10.mp3"
+      }
+    ],
+    "pattern": "To jest dla ___.",
+    "pattern_n": "Isso é pra ___.",
+    "drill": [
+      {
+        "n": "Isso é pra minha mãe.",
+        "en": "This is for my mom.",
+        "t": "To jest dla mamy.",
+        "accept_t": [
+          "To dla mamy.",
+          "To jest dla mojej mamy."
+        ],
+        "audio": "audio/pl/d/l34-1.mp3"
+      },
+      {
+        "n": "Isso é pro meu pai.",
+        "en": "This is for my dad.",
+        "t": "To jest dla taty.",
+        "accept_t": [
+          "To dla taty.",
+          "To jest dla mojego taty."
+        ],
+        "audio": "audio/pl/d/l34-2.mp3"
+      },
+      {
+        "n": "Isso é pra minha avó.",
+        "en": "This is for my grandma.",
+        "t": "To jest dla babci.",
+        "accept_t": [
+          "To dla babci.",
+          "To jest dla mojej babci."
+        ],
+        "audio": "audio/pl/d/l34-3.mp3"
+      },
+      {
+        "n": "Isso é pro Radek.",
+        "en": "This is for Radek.",
+        "t": "To jest dla Radka.",
+        "accept_t": [
+          "To dla Radka."
+        ],
+        "audio": "audio/pl/d/l34-4.mp3"
+      },
+      {
+        "n": "Isso é pra minha irmã.",
+        "en": "This is for my sister.",
+        "t": "To jest dla siostry.",
+        "accept_t": [
+          "To dla siostry.",
+          "To jest dla mojej siostry."
+        ],
+        "audio": "audio/pl/d/l34-5.mp3"
+      },
+      {
+        "n": "Isso é pro meu irmão.",
+        "en": "This is for my brother.",
+        "t": "To jest dla brata.",
+        "accept_t": [
+          "To dla brata.",
+          "To jest dla mojego brata."
+        ],
+        "audio": "audio/pl/d/l34-6.mp3"
+      }
+    ]
+  },
+  {
+    "id": "l35",
+    "title": "Dostałam pracę! Procurando emprego",
+    "situation": "Num café, você conta pra Kasia como foi a entrevista de emprego de ontem.",
+    "requires_rank": 450,
+    "speakers": {
+      "A": "Kasia (amiga do Radek)",
+      "B": "Você"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "t": "No i co? Jak było wczoraj?",
+        "n": "E aí? Como foi ontem?",
+        "en": "So? How did it go yesterday?",
+        "pron": "nó i tsó? iak BÊ-uó FTCHÓ-rai?",
+        "audio": "audio/pl/l/l35-01.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Słuchaj... Dostałam pracę!",
+        "n": "Escuta só... Consegui o emprego!",
+        "en": "Listen... I got the job!",
+        "pron": "SU-rrai... dós-TA-uam PRA-tsé!",
+        "audio": "audio/pl/l/l35-02.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Serio?! Gratuluję! Gdzie?",
+        "n": "Sério?! Parabéns! Onde?",
+        "en": "Seriously?! Congratulations! Where?",
+        "pron": "SÉ-rió?! gra-tu-LU-ié! gdjé?",
+        "audio": "audio/pl/l/l35-03.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "W hotelu na Rynku. Szukali kogoś, kto mówi po portugalsku!",
+        "n": "Num hotel no Rynek. Eles procuravam alguém que falasse português!",
+        "en": "At a hotel on the Rynek. They were looking for someone who speaks Portuguese!",
+        "pron": "f rró-TÉ-lu na RÊN-ku. chu-KA-li KÓ-góch, któ MU-vi pó pór-tu-GAL-sku!",
+        "audio": "audio/pl/l/l35-04.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Mega! I co powiedziałaś?",
+        "n": "Demais! E o que você disse?",
+        "en": "Awesome! And what did you say?",
+        "pron": "MÉ-ga! i tsó pó-vié-DJA-uach?",
+        "audio": "audio/pl/l/l35-05.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Powiedziałam, że mówię też trochę po polsku. Byłam zdenerwowana!",
+        "n": "Eu disse que também falo um pouco de polonês. Tava nervosa!",
+        "en": "I said I also speak a little Polish. I was nervous!",
+        "pron": "pó-vié-DJA-uam, jé MU-vié tech TRÓ-rré pó PÓL-sku. BÊ-uam zdé-nér-vó-VA-na!",
+        "audio": "audio/pl/l/l35-06.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Widzisz? Dałaś radę! A kiedy pierwszy dzień?",
+        "n": "Tá vendo? Você conseguiu! E quando é o primeiro dia?",
+        "en": "See? You did it! And when's the first day?",
+        "pron": "VI-djich? DA-uach RA-dé! a KIÉ-dê PIÉR-fchê djénh?",
+        "audio": "audio/pl/l/l35-07.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "W poniedziałek. Mam nadzieję, że będzie dobrze.",
+        "n": "Na segunda. Espero que dê tudo certo.",
+        "en": "On Monday. I hope it goes well.",
+        "pron": "f pó-nhé-DJA-uék. mam na-DJÉ-ié, jé BẼN-djé DÓ-bjé.",
+        "audio": "audio/pl/l/l35-08.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Na pewno! Powodzenia! To stawiam kawę.",
+        "n": "Com certeza! Boa sorte! Então o café é por minha conta.",
+        "en": "For sure! Good luck! Coffee's on me, then.",
+        "pron": "na PÉV-nó! pó-vó-DZÉ-nha! tó STA-viam KA-vé.",
+        "audio": "audio/pl/l/l35-09.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Dzięki, Kasia! Jesteś super.",
+        "n": "Valeu, Kasia! Você é demais.",
+        "en": "Thanks, Kasia! You're the best.",
+        "pron": "DJẼ-ki, KA-cha! IÉS-téch SU-pér.",
+        "audio": "audio/pl/l/l35-10.mp3"
+      }
+    ],
+    "pattern": "Wczoraj ___.",
+    "pattern_n": "Ontem eu ___.",
+    "drill": [
+      {
+        "n": "Ontem eu consegui um emprego.",
+        "en": "Yesterday I got a job.",
+        "t": "Wczoraj dostałam pracę.",
+        "accept_t": [
+          "Dostałam wczoraj pracę.",
+          "Wczoraj dostałem pracę."
+        ],
+        "audio": "audio/pl/d/l35-1.mp3"
+      },
+      {
+        "n": "Ontem eu fui pro Rynek.",
+        "en": "Yesterday I went to the Rynek.",
+        "t": "Wczoraj poszłam na Rynek.",
+        "accept_t": [
+          "Poszłam wczoraj na Rynek.",
+          "Wczoraj poszedłem na Rynek."
+        ],
+        "audio": "audio/pl/d/l35-2.mp3"
+      },
+      {
+        "n": "Ontem eu vi um anãozinho.",
+        "en": "Yesterday I saw a gnome.",
+        "t": "Wczoraj widziałam krasnala.",
+        "accept_t": [
+          "Widziałam wczoraj krasnala.",
+          "Wczoraj widziałem krasnala."
+        ],
+        "audio": "audio/pl/d/l35-3.mp3"
+      },
+      {
+        "n": "Ontem eu fiz o almoço.",
+        "en": "Yesterday I made lunch.",
+        "t": "Wczoraj zrobiłam obiad.",
+        "accept_t": [
+          "Zrobiłam wczoraj obiad.",
+          "Wczoraj zrobiłem obiad."
+        ],
+        "audio": "audio/pl/d/l35-4.mp3"
+      },
+      {
+        "n": "Ontem eu comprei pão.",
+        "en": "Yesterday I bought bread.",
+        "t": "Wczoraj kupiłam chleb.",
+        "accept_t": [
+          "Kupiłam wczoraj chleb.",
+          "Wczoraj kupiłem chleb."
+        ],
+        "audio": "audio/pl/d/l35-5.mp3"
+      },
+      {
+        "n": "Ontem eu tava cansada.",
+        "en": "Yesterday I was tired.",
+        "t": "Wczoraj byłam zmęczona.",
+        "accept_t": [
+          "Byłam wczoraj zmęczona.",
+          "Wczoraj byłem zmęczony."
+        ],
+        "audio": "audio/pl/d/l35-6.mp3"
+      }
+    ]
+  },
+  {
+    "id": "l36",
+    "title": "Wszystkiego najlepszego! Imieniny da avó",
+    "situation": "Imieniny (dia do santo do nome) da avó do Radek, Zosia. A família toda tá na casa dela, com bolo e café.",
+    "requires_rank": 462,
+    "speakers": {
+      "A": "Babcia Zosia (avó do Radek)",
+      "B": "Você"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "t": "Wszystkiego najlepszego, babciu! To dla babci.",
+        "n": "Felicidades, vó! Isso é pra senhora.",
+        "en": "All the best, grandma! This is for you.",
+        "pron": "fchêst-KIÉ-gó nai-lép-CHÉ-gó, BAP-tchu! tó dla BAP-tchi.",
+        "audio": "audio/pl/l/l36-01.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "O, jakie piękne! Dziękuję, kochanie. Siadaj, częstuj się!",
+        "n": "Ai, que lindo! Obrigada, querida. Senta, pode se servir!",
+        "en": "Oh, how beautiful! Thank you, dear. Sit down, help yourself!",
+        "pron": "ó, IA-kié PIẼK-né! djẽ-KU-ié, kó-RRA-nhé. CHA-dai, TCHẼS-tui chié!",
+        "audio": "audio/pl/l/l36-02.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Dziękuję. Mmm, co to jest?",
+        "n": "Obrigada. Hum, o que é isso?",
+        "en": "Thank you. Mmm, what's this?",
+        "pron": "djẽ-KU-ié. mmm, tsó tó iést?",
+        "audio": "audio/pl/l/l36-03.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Sernik. Sama robiłam. Smakuje ci?",
+        "n": "É sernik, torta de queijo. Eu mesma que fiz. Tá gostando?",
+        "en": "Cheesecake. I made it myself. Do you like it?",
+        "pron": "SÉR-nhik. SA-ma ró-BI-uam. sma-KU-ié tchi?",
+        "audio": "audio/pl/l/l36-04.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Bardzo mi smakuje! Słodki, ale nie za bardzo.",
+        "n": "Tô amando! É doce, mas não demais.",
+        "en": "I love it! Sweet, but not too sweet.",
+        "pron": "BAR-dzó mi sma-KU-ié! SUÓT-ki, A-lé nhé za BAR-dzó.",
+        "audio": "audio/pl/l/l36-05.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Wolisz kawę czy herbatę?",
+        "n": "Você prefere café ou chá?",
+        "en": "Do you prefer coffee or tea?",
+        "pron": "VÓ-lich KA-vé tchê rrér-BA-té?",
+        "audio": "audio/pl/l/l36-06.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Wolę kawę, dziękuję. W Brazylii pijemy dużo kawy.",
+        "n": "Prefiro café, obrigada. No Brasil a gente bebe muito café.",
+        "en": "I prefer coffee, thanks. In Brazil we drink a lot of coffee.",
+        "pron": "VÓ-lé KA-vé, djẽ-KU-ié. v bra-ZÊ-li pi-IÉ-mê DU-jó KA-vê.",
+        "audio": "audio/pl/l/l36-07.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Wiem, Radek mówił. Ładnie mówisz po polsku!",
+        "n": "Eu sei, o Radek contou. Você fala polonês bonitinho!",
+        "en": "I know, Radek told me. You speak Polish nicely!",
+        "pron": "viém, RA-dék MU-viu. UAD-nhé MU-vich pó PÓL-sku!",
+        "audio": "audio/pl/l/l36-08.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Dziękuję! Mam nadzieję, że będzie lepiej.",
+        "n": "Obrigada! Espero que fique cada vez melhor.",
+        "en": "Thank you! I hope it'll get better.",
+        "pron": "djẽ-KU-ié! mam na-DJÉ-ié, jé BẼN-djé LÉ-piéi.",
+        "audio": "audio/pl/l/l36-09.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Na pewno! A teraz jedz. Jeszcze trochę sernika?",
+        "n": "Com certeza! Agora come. Mais um pouco de sernik?",
+        "en": "Of course! Now eat. A bit more cheesecake?",
+        "pron": "na PÉV-nó! a TÉ-ras iéts. IÉCH-tché TRÓ-rré sér-NHI-ka?",
+        "audio": "audio/pl/l/l36-10.mp3"
+      }
+    ],
+    "pattern": "Wolę ___.",
+    "pattern_n": "Eu prefiro ___.",
+    "drill": [
+      {
+        "n": "Eu prefiro café.",
+        "en": "I prefer coffee.",
+        "t": "Wolę kawę.",
+        "accept_t": [
+          "Wolę kawę, dziękuję."
+        ],
+        "audio": "audio/pl/d/l36-1.mp3"
+      },
+      {
+        "n": "Eu prefiro chá.",
+        "en": "I prefer tea.",
+        "t": "Wolę herbatę.",
+        "accept_t": [
+          "Wolę herbatę, dziękuję."
+        ],
+        "audio": "audio/pl/d/l36-2.mp3"
+      },
+      {
+        "n": "Eu prefiro cerveja.",
+        "en": "I prefer beer.",
+        "t": "Wolę piwo.",
+        "accept_t": [
+          "Wolę piwo, dziękuję."
+        ],
+        "audio": "audio/pl/d/l36-3.mp3"
+      },
+      {
+        "n": "Eu prefiro água.",
+        "en": "I prefer water.",
+        "t": "Wolę wodę.",
+        "accept_t": [
+          "Wolę wodę, dziękuję."
+        ],
+        "audio": "audio/pl/d/l36-4.mp3"
+      },
+      {
+        "n": "Eu prefiro pierogi.",
+        "en": "I prefer pierogi.",
+        "t": "Wolę pierogi.",
+        "accept_t": [
+          "Wolę pierogi, dziękuję."
+        ],
+        "audio": "audio/pl/d/l36-5.mp3"
+      },
+      {
+        "n": "Eu prefiro sopa.",
+        "en": "I prefer soup.",
+        "t": "Wolę zupę.",
+        "accept_t": [
+          "Wolę zupę, dziękuję."
+        ],
+        "audio": "audio/pl/d/l36-6.mp3"
+      }
+    ]
+  },
+  {
+    "id": "l37",
+    "title": "Czy to miejsce jest wolne? No cinema",
+    "situation": "No cinema Nowe Horyzonty, sozinha, antes do filme começar. Você conversa com o rapaz sentado do lado.",
+    "requires_rank": 475,
+    "speakers": {
+      "A": "Bartek (rapaz no cinema)",
+      "B": "Você"
+    },
+    "lines": [
+      {
+        "speaker": "B",
+        "t": "Przepraszam, czy to miejsce jest wolne?",
+        "n": "Com licença, esse lugar tá livre?",
+        "en": "Excuse me, is this seat free?",
+        "pron": "pché-PRA-cham, tchê tó MIÉIS-tsé iést VÓL-né?",
+        "audio": "audio/pl/l/l37-01.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Tak, proszę. Pani jest sama?",
+        "n": "Tá, pode sentar. Você tá sozinha?",
+        "en": "Yes, go ahead. Are you on your own?",
+        "pron": "tak, PRÓ-ché. PA-nhi iést SA-ma?",
+        "audio": "audio/pl/l/l37-02.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Tak, mój chłopak jest zajęty. Jestem z Brazylii, uczę się polskiego.",
+        "n": "Sim, meu namorado tá ocupado. Sou do Brasil, tô aprendendo polonês.",
+        "en": "Yes, my boyfriend is busy. I'm from Brazil, I'm learning Polish.",
+        "pron": "tak, mui RRUÓ-pak iést za-IẼN-tê. IÉS-tém z bra-ZÊ-li, U-tché chié pól-SKIÉ-gó.",
+        "audio": "audio/pl/l/l37-03.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "O, super! To trudny film, ale bardzo ciekawy.",
+        "n": "Ah, legal! É um filme difícil, mas muito interessante.",
+        "en": "Oh, great! It's a difficult film, but very interesting.",
+        "pron": "ó, SU-pér! tó TRUD-nê film, A-lé BAR-dzó tchié-KA-vê.",
+        "audio": "audio/pl/l/l37-04.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Mam nadzieję, że nie jest nudny!",
+        "n": "Espero que não seja chato!",
+        "en": "I hope it's not boring!",
+        "pron": "mam na-DJÉ-ié, jé nhé iést NUD-nê!",
+        "audio": "audio/pl/l/l37-05.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Nie, na pewno nie. Jest też zabawny. Lubi pani polskie filmy?",
+        "n": "Não, com certeza não. E é engraçado também. Você gosta de filmes poloneses?",
+        "en": "No, definitely not. It's funny too. Do you like Polish films?",
+        "pron": "nhé, na PÉV-nó nhé. iést tech za-BAV-nê. LU-bi PA-nhi PÓL-skié FIL-mê?",
+        "audio": "audio/pl/l/l37-06.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Nie wiem, to mój pierwszy! Ale bilety są tu tanie.",
+        "n": "Não sei, é o meu primeiro! Mas os ingressos aqui são baratos.",
+        "en": "I don't know, it's my first! But the tickets here are cheap.",
+        "pron": "nhé viém, tó mui PIÉR-fchê! A-lé bi-LÉ-tê sõ tu TA-nhé.",
+        "audio": "audio/pl/l/l37-07.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "No właśnie. A w Brazylii jest drogo?",
+        "n": "Pois é. E no Brasil é caro?",
+        "en": "Exactly. And is it expensive in Brazil?",
+        "pron": "nó VUACH-nhé. a v bra-ZÊ-li iést DRÓ-gó?",
+        "audio": "audio/pl/l/l37-08.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Trochę. O, już się zaczyna!",
+        "n": "Um pouco. Ah, já vai começar!",
+        "en": "A bit. Oh, it's starting!",
+        "pron": "TRÓ-rré. ó, iuch chié za-TCHÊ-na!",
+        "audio": "audio/pl/l/l37-09.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Miłego oglądania!",
+        "n": "Bom filme!",
+        "en": "Enjoy the film!",
+        "pron": "mi-UÉ-gó ó-glon-DA-nha!",
+        "audio": "audio/pl/l/l37-10.mp3"
+      }
+    ],
+    "pattern": "Ten film jest ___.",
+    "pattern_n": "Esse filme é ___.",
+    "drill": [
+      {
+        "n": "Esse filme é interessante.",
+        "en": "This film is interesting.",
+        "t": "Ten film jest ciekawy.",
+        "accept_t": [
+          "Film jest ciekawy."
+        ],
+        "audio": "audio/pl/d/l37-1.mp3"
+      },
+      {
+        "n": "Esse filme é chato.",
+        "en": "This film is boring.",
+        "t": "Ten film jest nudny.",
+        "accept_t": [
+          "Film jest nudny."
+        ],
+        "audio": "audio/pl/d/l37-2.mp3"
+      },
+      {
+        "n": "Esse filme é engraçado.",
+        "en": "This film is funny.",
+        "t": "Ten film jest zabawny.",
+        "accept_t": [
+          "Film jest zabawny."
+        ],
+        "audio": "audio/pl/d/l37-3.mp3"
+      },
+      {
+        "n": "Esse filme é difícil.",
+        "en": "This film is difficult.",
+        "t": "Ten film jest trudny.",
+        "accept_t": [
+          "Film jest trudny."
+        ],
+        "audio": "audio/pl/d/l37-4.mp3"
+      },
+      {
+        "n": "Esse filme é novo.",
+        "en": "This film is new.",
+        "t": "Ten film jest nowy.",
+        "accept_t": [
+          "Film jest nowy."
+        ],
+        "audio": "audio/pl/d/l37-5.mp3"
+      },
+      {
+        "n": "Esse filme é velho.",
+        "en": "This film is old.",
+        "t": "Ten film jest stary.",
+        "accept_t": [
+          "Film jest stary."
+        ],
+        "audio": "audio/pl/d/l37-6.mp3"
+      }
+    ]
+  },
+  {
+    "id": "l38",
+    "title": "Idziemy do Afrykarium! No Zoo",
+    "situation": "Sábado no Zoo de Wrocław, pertinho da Hala Stulecia, com o Radek. Vocês vão ao Afrykarium.",
+    "requires_rank": 487,
+    "speakers": {
+      "A": "Radek (namorado)",
+      "B": "Você"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "t": "Uważaj, dzisiaj jest tu dużo ludzi!",
+        "n": "Cuidado, hoje tem muita gente aqui!",
+        "en": "Careful, there are lots of people here today!",
+        "pron": "u-VA-jai, DJI-chai iést tu DU-jó LU-dji!",
+        "audio": "audio/pl/l/l38-01.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "No, sobota... Gdzie jest Afrykarium?",
+        "n": "Pois é, sábado... Onde fica o Afrykarium?",
+        "en": "Well, it's Saturday... Where's the Afrykarium?",
+        "pron": "nó, só-BÓ-ta... gdjé iést a-frê-KA-rium?",
+        "audio": "audio/pl/l/l38-02.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Tam, blisko. Chodź, idziemy!",
+        "n": "Ali, pertinho. Vem, vamos!",
+        "en": "Over there, close by. Come on, let's go!",
+        "pron": "tam, BLIS-kó. rrótch, i-DJÉ-mê!",
+        "audio": "audio/pl/l/l38-03.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "O rany! Ile tu jest ryb! Ale piękne!",
+        "n": "Nossa! Quanto peixe aqui! Que lindos!",
+        "en": "Wow! So many fish here! So beautiful!",
+        "pron": "ó RA-nê! I-lé tu iést rêp! A-lé PIẼK-né!",
+        "audio": "audio/pl/l/l38-04.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Zobacz, tam! Ta duża ryba to rekin.",
+        "n": "Olha ali! Esse peixe grande é um tubarão.",
+        "en": "Look, over there! That big fish is a shark.",
+        "pron": "ZÓ-batch, tam! ta DU-ja RÊ-ba tó RÉ-kin.",
+        "audio": "audio/pl/l/l38-05.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "O nie, ja się boję rekinów!",
+        "n": "Ah, não, eu tenho medo de tubarão!",
+        "en": "Oh no, I'm scared of sharks!",
+        "pron": "ó nhé, ia chié BÓ-ié ré-KI-nuf!",
+        "audio": "audio/pl/l/l38-06.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Spokojnie, kochanie! A tu są pingwiny. Słodkie, prawda?",
+        "n": "Calma, amor! E aqui tem pinguins. Fofos, né?",
+        "en": "Relax, love! And here are the penguins. Cute, right?",
+        "pron": "spó-KÓI-nhé, kó-RRA-nhé! a tu sõ ping-VI-nê. SUÓT-kié, PRAV-da?",
+        "audio": "audio/pl/l/l38-07.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Mega słodkie i takie zabawne!",
+        "n": "Muito fofos e tão engraçados!",
+        "en": "Super cute and so funny!",
+        "pron": "MÉ-ga SUÓT-kié i TA-kié za-BAV-né!",
+        "audio": "audio/pl/l/l38-08.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "A potem idziemy na obiad przy Hali Stulecia?",
+        "n": "E depois a gente vai almoçar perto da Hala Stulecia?",
+        "en": "And then shall we have lunch by the Centennial Hall?",
+        "pron": "a PÓ-tém i-DJÉ-mê na Ó-biat pchê RRA-li stu-LÉ-tcha?",
+        "audio": "audio/pl/l/l38-09.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Dobra, ale jeszcze chwila! Tu jest super.",
+        "n": "Beleza, mas só mais um pouquinho! Aqui é demais.",
+        "en": "Okay, but just a moment more! It's great here.",
+        "pron": "DÓ-bra, A-lé IÉCH-tché RRFI-la! tu iést SU-pér.",
+        "audio": "audio/pl/l/l38-10.mp3"
+      }
+    ],
+    "pattern": "To jest takie ___!",
+    "pattern_n": "Isso é tão ___!",
+    "drill": [
+      {
+        "n": "Isso é tão fofo!",
+        "en": "This is so cute!",
+        "t": "To jest takie słodkie!",
+        "accept_t": [
+          "To takie słodkie!",
+          "Takie słodkie!"
+        ],
+        "audio": "audio/pl/d/l38-1.mp3"
+      },
+      {
+        "n": "Isso é tão engraçado!",
+        "en": "This is so funny!",
+        "t": "To jest takie zabawne!",
+        "accept_t": [
+          "To takie zabawne!",
+          "Takie zabawne!"
+        ],
+        "audio": "audio/pl/d/l38-2.mp3"
+      },
+      {
+        "n": "Isso é tão lindo!",
+        "en": "This is so beautiful!",
+        "t": "To jest takie piękne!",
+        "accept_t": [
+          "To takie piękne!",
+          "Takie piękne!"
+        ],
+        "audio": "audio/pl/d/l38-3.mp3"
+      },
+      {
+        "n": "Isso é tão interessante!",
+        "en": "This is so interesting!",
+        "t": "To jest takie ciekawe!",
+        "accept_t": [
+          "To takie ciekawe!",
+          "Takie ciekawe!"
+        ],
+        "audio": "audio/pl/d/l38-4.mp3"
+      },
+      {
+        "n": "Isso é tão grande!",
+        "en": "This is so big!",
+        "t": "To jest takie duże!",
+        "accept_t": [
+          "To takie duże!",
+          "Takie duże!"
+        ],
+        "audio": "audio/pl/d/l38-5.mp3"
+      },
+      {
+        "n": "Isso é tão pequeno!",
+        "en": "This is so small!",
+        "t": "To jest takie małe!",
+        "accept_t": [
+          "To takie małe!",
+          "Takie małe!"
+        ],
+        "audio": "audio/pl/d/l38-6.mp3"
+      }
+    ]
+  },
+  {
+    "id": "l39",
+    "title": "Ogrzewanie nie działa! Problema no apartamento",
+    "situation": "O aquecimento do apartamento alugado parou de funcionar. Você liga pro dono, o Pan Marek.",
+    "requires_rank": 500,
+    "speakers": {
+      "A": "Pan Marek (dono do apartamento)",
+      "B": "Você"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "t": "Halo, słucham?",
+        "n": "Alô, pois não?",
+        "en": "Hello?",
+        "pron": "RRA-ló, SU-rram?",
+        "audio": "audio/pl/l/l39-01.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Dzień dobry, tu Marina, z mieszkania w centrum.",
+        "n": "Bom dia, aqui é a Marina, do apartamento no centro.",
+        "en": "Hello, this is Marina, from the apartment downtown.",
+        "pron": "djénh DÓ-brê, tu ma-RI-na, z miéch-KA-nha f TSÉN-trum.",
+        "audio": "audio/pl/l/l39-02.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "A, dzień dobry! Co się stało?",
+        "n": "Ah, bom dia! O que aconteceu?",
+        "en": "Ah, hello! What happened?",
+        "pron": "a, djénh DÓ-brê! tsó chié STA-uó?",
+        "audio": "audio/pl/l/l39-03.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Ogrzewanie nie działa. W pokoju jest bardzo zimno.",
+        "n": "O aquecimento não funciona. No quarto tá muito frio.",
+        "en": "The heating doesn't work. It's very cold in the room.",
+        "pron": "ó-gjé-VA-nhé nhé DJA-ua. f pó-KÓ-iu iést BAR-dzó JIM-nó.",
+        "audio": "audio/pl/l/l39-04.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "O nie! A w łazience? Jest ciepła woda pod prysznicem?",
+        "n": "Ah, não! E no banheiro? Tem água quente no chuveiro?",
+        "en": "Oh no! And in the bathroom? Is there hot water in the shower?",
+        "pron": "ó nhé! a v ua-JIÉN-tsé? iést TCHIÉP-ua VÓ-da pót prêch-NHI-tsém?",
+        "audio": "audio/pl/l/l39-05.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Nie, woda też jest zimna. I w kuchni nie ma światła.",
+        "n": "Não, a água também tá fria. E na cozinha não tem luz.",
+        "en": "No, the water is cold too. And there's no light in the kitchen.",
+        "pron": "nhé, VÓ-da tech iést JIM-na. i f KURR-nhi nhé ma CHFIAT-ua.",
+        "audio": "audio/pl/l/l39-06.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Masakra. Przepraszam! Jutro rano przyjdę z kolegą.",
+        "n": "Que caos. Desculpa! Amanhã de manhã eu passo aí com um colega.",
+        "en": "What a mess. Sorry! Tomorrow morning I'll come with a colleague.",
+        "pron": "ma-SA-kra. pché-PRA-cham! IU-tró RA-nó PCHÊI-dé z kó-LÉ-gõ.",
+        "audio": "audio/pl/l/l39-07.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Jutro? Ale dzisiaj jest mi bardzo zimno...",
+        "n": "Amanhã? Mas hoje tô com muito frio...",
+        "en": "Tomorrow? But I'm really cold today...",
+        "pron": "IU-tró? A-lé DJI-chai iést mi BAR-dzó JIM-nó...",
+        "audio": "audio/pl/l/l39-08.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Rozumiem. Dobrze, będę za godzinę. Ma pani klucze?",
+        "n": "Entendo. Tá bom, chego daqui a uma hora. A senhora tá com as chaves?",
+        "en": "I understand. Okay, I'll be there in an hour. Do you have the keys?",
+        "pron": "ró-ZU-miém. DÓ-bjé, BẼN-dé za gó-DJI-né. ma PA-nhi KLU-tché?",
+        "audio": "audio/pl/l/l39-09.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Tak, jestem w domu. Dziękuję bardzo!",
+        "n": "Sim, tô em casa. Muito obrigada!",
+        "en": "Yes, I'm at home. Thank you very much!",
+        "pron": "tak, IÉS-tém v DÓ-mu. djẽ-KU-ié BAR-dzó!",
+        "audio": "audio/pl/l/l39-10.mp3"
+      }
+    ],
+    "pattern": "___ nie działa.",
+    "pattern_n": "___ não funciona.",
+    "drill": [
+      {
+        "n": "O aquecimento não funciona.",
+        "en": "The heating doesn't work.",
+        "t": "Ogrzewanie nie działa.",
+        "accept_t": [],
+        "audio": "audio/pl/d/l39-1.mp3"
+      },
+      {
+        "n": "O chuveiro não funciona.",
+        "en": "The shower doesn't work.",
+        "t": "Prysznic nie działa.",
+        "accept_t": [],
+        "audio": "audio/pl/d/l39-2.mp3"
+      },
+      {
+        "n": "A geladeira não funciona.",
+        "en": "The fridge doesn't work.",
+        "t": "Lodówka nie działa.",
+        "accept_t": [],
+        "audio": "audio/pl/d/l39-3.mp3"
+      },
+      {
+        "n": "A luz não funciona.",
+        "en": "The light doesn't work.",
+        "t": "Światło nie działa.",
+        "accept_t": [
+          "Nie ma światła."
+        ],
+        "audio": "audio/pl/d/l39-4.mp3"
+      },
+      {
+        "n": "A privada não funciona.",
+        "en": "The toilet doesn't work.",
+        "t": "Toaleta nie działa.",
+        "accept_t": [],
+        "audio": "audio/pl/d/l39-5.mp3"
+      },
+      {
+        "n": "O aquecimento do banheiro não funciona.",
+        "en": "The heating in the bathroom doesn't work.",
+        "t": "Ogrzewanie w łazience nie działa.",
+        "accept_t": [
+          "W łazience nie działa ogrzewanie."
+        ],
+        "audio": "audio/pl/d/l39-6.mp3"
+      }
+    ]
+  },
+  {
+    "id": "l40",
+    "title": "Zobacz, tam jest Odra! No alto da Sky Tower",
+    "situation": "No mirante da Sky Tower, o prédio mais alto de Wrocław, com o Radek. Vocês olham a cidade lá de cima.",
+    "requires_rank": 512,
+    "speakers": {
+      "A": "Radek (namorado)",
+      "B": "Você"
+    },
+    "lines": [
+      {
+        "speaker": "A",
+        "t": "I jak? Wysoko, co?",
+        "n": "E aí? Alto, né?",
+        "en": "So? High up, huh?",
+        "pron": "i iak? vê-SSÓ-kó, tsó?",
+        "audio": "audio/pl/l/l40-01.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "O rany! Widzę całe miasto!",
+        "n": "Nossa! Dá pra ver a cidade inteira!",
+        "en": "Wow! I can see the whole city!",
+        "pron": "ó RA-nê! VI-dzé TSA-ué MIAS-tó!",
+        "audio": "audio/pl/l/l40-02.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Zobacz, tam jest Rynek i Ratusz. A tam, ta rzeka to Odra.",
+        "n": "Olha, ali é o Rynek e o Ratusz. E ali, esse rio é o Oder.",
+        "en": "Look, there's the Rynek and the Town Hall. And over there, that river is the Oder.",
+        "pron": "ZÓ-batch, tam iést RÊ-nék i RA-tuch. a tam, ta JÉ-ka tó Ó-dra.",
+        "audio": "audio/pl/l/l40-03.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "A ten duży kościół, tam, przy rzece?",
+        "n": "E aquela igreja grande, ali, perto do rio?",
+        "en": "And that big church over there, by the river?",
+        "pron": "a tén DU-jê KÓCH-tchuu, tam, pchê JÉ-tsé?",
+        "audio": "audio/pl/l/l40-04.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "To Ostrów Tumski. Wieczorem jest tam bardzo ładnie.",
+        "n": "É o Ostrów Tumski. À noite lá fica muito bonito.",
+        "en": "That's Ostrów Tumski. It's very pretty there in the evening.",
+        "pron": "tó ÓS-truf TUM-ski. vié-TCHÓ-rém iést tam BAR-dzó UAD-nhé.",
+        "audio": "audio/pl/l/l40-05.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Pamiętam! Byliśmy tam razem. A gdzie jest nasze mieszkanie?",
+        "n": "Eu lembro! A gente foi lá junto. E onde fica o nosso apartamento?",
+        "en": "I remember! We went there together. And where's our apartment?",
+        "pron": "pa-MIẼN-tam! bê-LICH-mê tam RA-zém. a gdjé iést NA-ché miéch-KA-nhé?",
+        "audio": "audio/pl/l/l40-06.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "Tam, za parkiem. Widzisz ten mały plac i kawiarnię?",
+        "n": "Ali, depois do parque. Tá vendo aquela pracinha e a cafeteria?",
+        "en": "There, behind the park. See that little square and the café?",
+        "pron": "tam, za PAR-kiém. VI-djich tén MA-uê plats i ka-VIAR-nhé?",
+        "audio": "audio/pl/l/l40-07.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Tak! Nasza kawiarnia! A ten most?",
+        "n": "Sim! A nossa cafeteria! E aquela ponte?",
+        "en": "Yes! Our café! And that bridge?",
+        "pron": "tak! NA-cha ka-VIAR-nha! a tén móst?",
+        "audio": "audio/pl/l/l40-08.mp3"
+      },
+      {
+        "speaker": "A",
+        "t": "To Most Grunwaldzki. Jutro idziemy tam razem, dobra?",
+        "n": "É a ponte Grunwaldzki. Amanhã a gente vai lá junto, beleza?",
+        "en": "That's the Grunwaldzki Bridge. Tomorrow we'll go there together, okay?",
+        "pron": "tó móst grun-VALTS-ki. IU-tró i-DJÉ-mê tam RA-zém, DÓ-bra?",
+        "audio": "audio/pl/l/l40-09.mp3"
+      },
+      {
+        "speaker": "B",
+        "t": "Dobra! Kocham to miasto. I ciebie też!",
+        "n": "Beleza! Eu amo essa cidade. E você também!",
+        "en": "Deal! I love this city. And you too!",
+        "pron": "DÓ-bra! KÓ-rram tó MIAS-tó. i TCHIÉ-bié tech!",
+        "audio": "audio/pl/l/l40-10.mp3"
+      }
+    ],
+    "pattern": "Zobacz, tam jest ___!",
+    "pattern_n": "Olha, ali tem/é ___!",
+    "drill": [
+      {
+        "n": "Olha, ali é o Oder!",
+        "en": "Look, there's the Oder!",
+        "t": "Zobacz, tam jest Odra!",
+        "accept_t": [
+          "Patrz, tam jest Odra!"
+        ],
+        "audio": "audio/pl/d/l40-1.mp3"
+      },
+      {
+        "n": "Olha, ali tem uma ponte!",
+        "en": "Look, there's a bridge!",
+        "t": "Zobacz, tam jest most!",
+        "accept_t": [
+          "Patrz, tam jest most!"
+        ],
+        "audio": "audio/pl/d/l40-2.mp3"
+      },
+      {
+        "n": "Olha, ali tem um parque!",
+        "en": "Look, there's a park!",
+        "t": "Zobacz, tam jest park!",
+        "accept_t": [
+          "Patrz, tam jest park!"
+        ],
+        "audio": "audio/pl/d/l40-3.mp3"
+      },
+      {
+        "n": "Olha, ali tem uma igreja!",
+        "en": "Look, there's a church!",
+        "t": "Zobacz, tam jest kościół!",
+        "accept_t": [
+          "Patrz, tam jest kościół!"
+        ],
+        "audio": "audio/pl/d/l40-4.mp3"
+      },
+      {
+        "n": "Olha, ali tem uma cafeteria!",
+        "en": "Look, there's a café!",
+        "t": "Zobacz, tam jest kawiarnia!",
+        "accept_t": [
+          "Patrz, tam jest kawiarnia!"
+        ],
+        "audio": "audio/pl/d/l40-5.mp3"
+      },
+      {
+        "n": "Olha, ali tem uma praça!",
+        "en": "Look, there's a square!",
+        "t": "Zobacz, tam jest plac!",
+        "accept_t": [
+          "Patrz, tam jest plac!"
+        ],
+        "audio": "audio/pl/d/l40-6.mp3"
+      }
+    ]
+  }
+]

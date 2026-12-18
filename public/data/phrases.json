@@ -264,14 +264,14 @@
   "audio": "audio/p/gosto-do-povo-e-da-comida.mp3"
  },
  {
-  "id": "bora",
-  "pt": "Bora!",
-  "audio": "audio/p/bora.mp3"
- },
- {
   "id": "bora-comecamos",
   "pt": "Bora! Começamos.",
   "audio": "audio/p/bora-comecamos.mp3"
+ },
+ {
+  "id": "bora",
+  "pt": "Bora!",
+  "audio": "audio/p/bora.mp3"
  },
  {
   "id": "massa-te-ouvi",
@@ -287,6 +287,11 @@
   "id": "fim-ta-massa-visse",
   "pt": "Fim! Tá massa, visse?",
   "audio": "audio/p/fim-ta-massa-visse.mp3"
+ },
+ {
+  "id": "oi-radek-bora-esquentar",
+  "pt": "Oi, Radek! Bora esquentar?",
+  "audio": "audio/p/oi-radek-bora-esquentar.mp3"
  },
  {
   "id": "isso",
@@ -362,10 +367,5 @@
   "pt": "Eita, Radek! Hoje tem papo novo.",
   "pl": "O, Radek! Dziś nowa pogadanka.",
   "audio": "audio/p/eita-radek-hoje-tem-papo-novo.mp3"
- },
- {
-  "id": "oi-radek-bora-esquentar",
-  "pt": "Oi, Radek! Bora esquentar?",
-  "audio": "audio/p/oi-radek-bora-esquentar.mp3"
  }
 ]
