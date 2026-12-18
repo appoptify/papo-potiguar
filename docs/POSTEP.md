@@ -54,4 +54,4 @@ Do zrobienia przez Radka: odsłuch na iPhonie (checklista w podsumowaniu Fazy 5b
 
 ## KURS MARINY — polski z Wrocławia (gałąź claude/eloquent-bardeen-ru7nu0, DECYZJE 53)
 - GOTOWE: przełącznik kursu w Ustawieniach, interfejs PT-BR, 1000 słówek, 80 lekcji, 24 wyzwania, 68 zwrotów, walidacja, test dymny wszystkich ekranów (`node scripts/smoke.mjs … --course pl`).
-- CZEKA na zgodę Radka: głos ElevenLabs PL, podniesienie budżetu (rejestr 111 448 + 127 434 ≈ 239 000 znaków), potem `--sample 10` i `--all --confirm` z `--course pl` i `ELEVENLABS_VOICE_ID_PL=<id>`; po nagraniu `trim-silence` na `public/audio/pl/*`.
+- GOTOWE: nagrania ElevenLabs (głos Asia), 5327 plików, przycięta cisza, wypchnięte na main. Rejestr 238 882 / 240 000; konto 25 627 kredytów.
