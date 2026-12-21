@@ -2,6 +2,7 @@
 import { getAll, putMany, kvGet, kvSet } from './db';
 import { newCardState, isMastered, rate, gradeFor } from './srs';
 import { ymd, DAY } from './dates';
+import { dayLoad, newAllowance, reviewCap } from './load';
 import { DEFAULT_SETTINGS, type CardState, type DayLog, type Dir, type DirSetting, type Settings, type Word } from './types';
 
 export interface Meta { firstUseAt: number; lastBackupAt: number | null; lastBackupPromptAt?: number | null }
@@ -54,6 +55,8 @@ export function today(): DayLog {
   const d = need(days);
   const k = ymd();
   if (!d[k]) d[k] = { date: k, seconds: 0, newCount: 0, reviewCount: 0, autoNew: 0, lessons: [] };
+  // Zdjęcie z początku dnia: zrobienie powtórek nie ma w ciągu dnia dokładać nowych słówek.
+  if (d[k].load === undefined) { d[k].load = dayLoad(allCards()); saveDays().catch(() => { /* zapisze się przy najbliższej ocenie */ }); }
   return d[k];
 }
 export const allDays = (): DayLog[] => Object.values(need(days)).sort((a, b) => a.date.localeCompare(b.date));
@@ -127,8 +130,14 @@ export function unpracticedCards(dir: DirSetting = 'mixed'): CardState[] {
 /** Ile nowych wolno jeszcze wprowadzić dziś. */
 export function newLeftToday(): number {
   if (isReviewDay()) return 0;
-  return Math.max(0, getSettings().newPerDay - today().newCount);
+  return Math.max(0, newCapToday() - today().newCount);
 }
+/** Limit nowych na dziś, zmniejszony gdy czeka dużo powtórek. */
+export const newCapToday = (): number => newAllowance(getSettings().newPerDay, today().load ?? 0, getSettings().maxReviews);
+/** Czy dziś jest mniej nowych słówek z powodu powtórek. */
+export const newReduced = (): boolean => !isReviewDay() && newCapToday() < getSettings().newPerDay;
+/** Najwięcej powtórek w jednej sesji. */
+export const maxReviews = (): number => reviewCap(getSettings().maxReviews);
 
 /** Kolejne niewprowadzone słówka wg rank. */
 export function nextNewWords(words: Word[], n: number): Word[] {

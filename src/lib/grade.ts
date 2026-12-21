@@ -12,7 +12,7 @@ export function normalize(s: string): string {
     .trim();
 }
 
-const stripArticle = (s: string) => s.replace(ARTICLES, '');
+export const stripArticle = (s: string) => s.replace(ARTICLES, '');
 
 export function levenshtein(a: string, b: string): number {
   if (a === b) return 0;

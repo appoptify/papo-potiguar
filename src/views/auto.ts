@@ -57,6 +57,7 @@ const auto: View = async (root, params) => {
   root.append(h('main', { class: 'page auto-start' },
     h('header', { class: 'topbar' }, h('a', { href: '#/', class: 'back', 'aria-label': rm('Wróć', 'Voltar') }, '←'), h('h1', null, rm('Tryb Auto', 'Modo Auto'))),
     h('p', { class: 'auto-summary' }, rm(`Dziś: ${due} powtórek · ${newCount} nowych słówek${store.isReviewDay() ? ' (dzień powtórki)' : ''}`, `Hoje: ${due} revisões · ${newCount} palavras novas${store.isReviewDay() ? ' (dia de revisão)' : ''}`)),
+    store.newReduced() ? h('p', { class: 'hint center' }, rm('Mniej nowych słówek, bo czeka dużo powtórek.', 'Menos palavras novas, porque há muitas revisões.')) : null,
     warnSafari ? h('div', { class: 'banner warn' },
       h('div', null, h('strong', null, sttStatus === 'fail' ? rm('Rozpoznawanie mowy nie działa w trybie ekranu głównego.', 'O reconhecimento de fala não funciona no app da tela inicial.') : rm('Na iPhonie rozpoznawanie mowy może nie działać z ekranu głównego.', 'No iPhone o reconhecimento de fala pode não funcionar pela tela inicial.')),
         h('p', null, rm('Na iPhonie otwórz tryb Auto w Safari — albo jedź w trybie słuchania.', 'No iPhone abra o Modo Auto no Safari — ou use o modo só ouvir.'))),
@@ -95,7 +96,7 @@ const auto: View = async (root, params) => {
     const mic = (on: boolean) => micEl.classList.toggle('on', on);
 
     // plan
-    const reviews = store.dueCards(s.autoDir).slice(0, 80).map((c) => ({ wordId: c.wordId, dir: c.dir }));
+    const reviews = store.dueCards(s.autoDir).slice(0, Math.min(80, store.maxReviews())).map((c) => ({ wordId: c.wordId, dir: c.dir }));
     const unpr = store.unpracticedCards(s.autoDir).slice(0, 20).map((c) => ({ wordId: c.wordId, dir: c.dir }));
     const newIds = store.nextNewWords(words, store.newLeftToday()).map((w) => w.id);
     const maxRank = Math.max(store.maxIntroducedRank(words), newIds.length ? (words.find((w) => w.id === newIds[newIds.length - 1])?.rank ?? 0) : 0);

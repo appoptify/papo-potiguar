@@ -20,6 +20,7 @@ route('fiszki', () => import('./views/cards').then((m) => m.default));
 route('ustawienia', () => import('./views/settings').then((m) => m.default));
 route('plan', () => import('./views/plan').then((m) => m.default));
 route('auto', () => import('./views/auto').then((m) => m.default));
+route('slowka', () => import('./views/words').then((m) => m.default));
 route('gry', () => import('./views/games').then((m) => m.gameList));
 route('gra', () => import('./views/games').then((m) => m.gameRun));
 route('lekcje', () => import('./views/lessons').then((m) => m.lessonList));

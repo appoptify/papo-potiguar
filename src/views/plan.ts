@@ -26,7 +26,8 @@ const plan: View = async (root) => {
   const [words, lessons] = await Promise.all([loadWords(), loadLessons()]);
   const key = 'plan:' + ymd();
   const done = new Set<string>((await kvGet<string[]>(key)) || []);
-  const markDone = async (id: string) => { done.add(id); await kvSet(key, [...done]); };
+  const saved = new Set(done);
+  const markDone = async (id: string) => { done.add(id); saved.add(id); await kvSet(key, [...saved]); };
   const reviewDay = store.isReviewDay();
   const today = store.today();
   const rank = progressRank(words);
@@ -39,18 +40,22 @@ const plan: View = async (root) => {
     mountFlashcards(host, { ...opts, embedded: true, onDone: () => finish() });
 
   const warmupItems = () => store.allCards().filter((c) => c.reps > 0 && c.dir === 'pl2pt').sort((a, b) => b.stability - a.stability).slice(0, 5).map((c) => ({ wordId: c.wordId, dir: c.dir }));
-  const reviewItems = () => { const d = [...store.dueCards('mixed'), ...store.unpracticedCards('mixed')]; return [...d.filter((c) => c.dir === 'pl2pt'), ...d.filter((c) => c.dir === 'pt2pl')].map((c) => ({ wordId: c.wordId, dir: c.dir })); };
+  const reviewItems = () => { const d = [...store.dueCards('mixed'), ...store.unpracticedCards('mixed')].slice(0, store.maxReviews()); return [...d.filter((c) => c.dir === 'pl2pt'), ...d.filter((c) => c.dir === 'pt2pl')].map((c) => ({ wordId: c.wordId, dir: c.dir })); };
 
   const steps: Step[] = [];
   const C = course();
   steps.push({ id: 'warmup', title: rm('Rozgrzewka', 'Aquecimento'), min: 3, desc: rm('5 łatwych powtórek i powitanie', '5 revisões fáceis e um oi'),
     auto: () => warmupItems().length === 0,
     run: async (host, finish) => { sayT(C.content.say.warmup); return flash({ mode: 'review', items: warmupItems() })(host, finish); } });
-  steps.push({ id: 'review', title: rm('Powtórki należne', 'Revisões do dia'), min: 12, desc: rm('Fiszki SRS — najpierw PL/EN → PT', 'Cartões SRS — primeiro PT/EN → PL'), auto: () => reviewItems().length === 0,
+  const waiting = store.dueCards('mixed').length + store.unpracticedCards('mixed').length;
+  const reviewDesc = waiting > store.maxReviews()
+    ? rm(`${store.maxReviews()} z ${waiting} czekających — reszta w następne dni`, `${store.maxReviews()} de ${waiting} — o resto nos próximos dias`)
+    : rm('Fiszki SRS — najpierw PL/EN → PT', 'Cartões SRS — primeiro PT/EN → PL');
+  steps.push({ id: 'review', title: rm('Powtórki należne', 'Revisões do dia'), min: 12, desc: reviewDesc, auto: () => reviewItems().length === 0,
     run: (host, finish) => flash({ mode: 'review', items: reviewItems() })(host, finish) });
   if (!reviewDay) {
     steps.push({ id: 'new', title: rm('Nowe słówka', 'Palavras novas'), min: 18,
-      desc: store.newLeftToday() === 0 ? rm('Zrobione na dziś ✓', 'Feito por hoje ✓') : rm(`${store.newLeftToday()} nowych w porcjach po 10: poznaj → rozpoznaj → powiedz`, `${store.newLeftToday()} novas em partes de 10: conheça → reconheça → fale`),
+      desc: store.newCapToday() === 0 ? rm('Dziś bez nowych — najpierw nadrabiamy powtórki', 'Hoje sem novas — primeiro as revisões') : store.newLeftToday() === 0 ? rm('Zrobione na dziś ✓', 'Feito por hoje ✓') : rm(`${store.newLeftToday()} nowych w porcjach po 10: poznaj → rozpoznaj → powiedz${store.newReduced() ? ' (mniej, bo dużo powtórek)' : ''}`, `${store.newLeftToday()} novas em partes de 10: conheça → reconheça → fale${store.newReduced() ? ' (menos, porque há muitas revisões)' : ''}`),
       auto: () => store.newLeftToday() === 0,
       run: (host, finish) => {
         let portion = 0;
@@ -89,7 +94,8 @@ const plan: View = async (root) => {
   steps.push({ id: 'end', title: rm('Zwroty dnia', 'Frases do dia'), min: 2, desc: rm('3–5 zwrotów do zapamiętania', '3–5 frases para guardar'), run: (host, finish) => runEnd(host, words, finish) });
 
   // Etapy bez treści (np. brak powtórek) i ukończone dziś lekcje oznaczamy od razu jako zrobione.
-  for (const s of steps) if (!done.has(s.id) && s.auto?.()) await markDone(s.id);
+  // „Nowe słówka” bez zapisu: po zmianie limitu w Ustawieniach etap ma wrócić jeszcze dziś.
+  for (const s of steps) if (!done.has(s.id) && s.auto?.()) { if (s.id === 'new') done.add(s.id); else await markDone(s.id); }
 
   const listEl = h('ol', { class: 'plan-steps' });
   const runner = h('div', { class: 'plan-runner' });

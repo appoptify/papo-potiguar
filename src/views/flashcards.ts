@@ -12,6 +12,10 @@ import { listen, sttSupported, sttErrorText } from '../lib/stt';
 import { bestScore } from '../lib/grade';
 import type { Dir, DirSetting, Word } from '../lib/types';
 
+const REGION: Record<string, string> = { natal: 'Natal', nordeste: 'Nordeste', wroclaw: 'Wrocław', potoczny: 'gíria' };
+/** Etykieta regionu słówka (pusta dla ogólnych). */
+export const regionLabel = (region: string): string => REGION[region] ?? '';
+
 export interface FlashOpts {
   /** 'all' = powtórki + nowe; 'review' = tylko powtórki; 'new' = tylko nowe. */
   mode: 'all' | 'review' | 'new';
@@ -31,7 +35,7 @@ export async function mountFlashcards(host: HTMLElement, opts: FlashOpts): Promi
   const s = store.getSettings();
   const dir = opts.dir ?? s.cardDir;
   const maxNew = opts.mode === 'review' ? 0 : Math.min(opts.maxNew ?? Infinity, store.newLeftToday());
-  const reviews = opts.items ?? (opts.mode === 'new' ? [] : [...store.dueCards(dir), ...store.unpracticedCards(dir)].slice(0, opts.maxReviews ?? 500));
+  const reviews = opts.items ?? (opts.mode === 'new' ? [] : [...store.dueCards(dir), ...store.unpracticedCards(dir)].slice(0, opts.maxReviews ?? store.maxReviews()));
   const newIds = opts.items ? [] : store.nextNewWords(words, maxNew).map((w) => w.id);
   const q = new Queue(reviews.map((c) => ({ wordId: c.wordId, dir: c.dir })), newIds, dir);
 
@@ -62,12 +66,11 @@ export async function mountFlashcards(host: HTMLElement, opts: FlashOpts): Promi
     counter.textContent = rm(`Powtórki: ${q.reviewRemaining} · Nowe: ${q.newRemaining}`, `Revisões: ${q.reviewRemaining} · Novas: ${q.newRemaining}`);
   };
 
-  const REGION: Record<string, string> = { natal: 'Natal', nordeste: 'Nordeste', wroclaw: 'Wrocław', potoczny: 'gíria' };
   const ptSide = (w: Word) => h('div', { class: 'fc-pt' },
     h('div', { class: 'fc-pt-word', lang: C.tgt }, w.t, ' ', h('button', { class: 'icon-btn', 'aria-label': rm('Odtwórz', 'Ouvir'), onclick: (e: Event) => { e.stopPropagation(); sayT(w.t, w.audio); } }, icon('speaker')),
       h('button', { class: 'icon-btn', 'aria-label': rm('Odtwórz wolniej', 'Ouvir mais devagar'), title: rm('Wolniej', 'Mais devagar'), onclick: (e: Event) => { e.stopPropagation(); sayTSlow(w.t, w.slow_audio); } }, icon('slow'))),
     s.showPron ? h('div', { class: 'fc-pron' }, '„' + w.pron + '”') : null,
-    w.region !== 'geral' && REGION[w.region] ? h('span', { class: 'tag ' + w.region }, REGION[w.region]) : null,
+    regionLabel(w.region) ? h('span', { class: 'tag ' + w.region }, regionLabel(w.region)) : null,
   );
   const plSide = (w: Word) => h('div', { class: 'fc-pl' }, h('span', { class: 'fc-pl-word', lang: C.nat }, w.n), h('span', { class: 'fc-dot' }, ' · '), h('span', { class: 'fc-en', lang: 'en' }, w.en));
   const extras = (w: Word) => h('div', { class: 'fc-extra' },
@@ -239,9 +242,11 @@ export async function mountFlashcards(host: HTMLElement, opts: FlashOpts): Promi
     clear(stage); clear(controls); counter.textContent = '';
     if (opts.onDone) opts.onDone({ reviewed, learned });
     if (!opts.embedded) {
+      const left = store.dueCards(dir).length + store.unpracticedCards(dir).length;
       stage.append(h('div', { class: 'card-box done-box' },
         h('h2', null, reviewed + learned ? rm('Pronto! Tá massa!', 'Gotowe! Super!') : rm('Nada por agora', 'Na razie nic')),
         h('p', null, reviewed + learned ? rm(`Przećwiczone karty: ${reviewed}. Nowe słówka: ${learned}.`, `Cartões praticados: ${reviewed}. Palavras novas: ${learned}.`) : rm('Na teraz nie ma powtórek ani nowych słówek. Wróć później albo włącz Tryb Auto.', 'Agora não há revisões nem palavras novas. Volte mais tarde ou use o Modo Auto.')),
+        reviews.length >= store.maxReviews() && left ? h('p', { class: 'hint' }, rm(`Limit powtórek na sesję osiągnięty. Czeka jeszcze: ${left} — spokojnie mogą poczekać do jutra.`, `Limite de revisões da sessão atingido. Ainda faltam: ${left} — podem esperar até amanhã.`)) : null,
         h('a', { class: 'btn primary big', href: '#/' }, rm('Na start', 'Início'))));
     }
   }

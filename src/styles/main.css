@@ -379,4 +379,28 @@ body.route-auto { background: var(--bg); }
 .g-card.wrong { box-shadow: 5px 5px 0 var(--bad); }
 .dict-input { font: inherit; font-size: 1.3rem; padding: 12px 14px; border-radius: 0; border: var(--b) solid var(--line); background: var(--surface); color: var(--text); width: 100%; }
 @keyframes shake { 0%,100% { transform: translateX(0); } 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
+/* --- Lista słówek --- */
+.wl-search { width: 100%; min-height: 50px; padding: 10px 14px; font: inherit; color: var(--text); background: var(--surface); border: var(--b) solid var(--line); border-radius: 0; -webkit-appearance: none; appearance: none; }
+.wl-search:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+.wl-search::placeholder { color: var(--muted); opacity: 1; font-size: .9em; }
+.wl-filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 0; }
+.wl-filters .chip { min-height: 44px; }
+.wl-count { margin: 12px 0 8px; }
+.wl-list { list-style: none; margin: 0; padding: 0; border-top: var(--b) solid var(--line); }
+.wl-list:empty { display: none; }
+.wl-item { border-bottom: 1.5px solid var(--line); }
+.wl-row { display: flex; align-items: center; gap: 12px; padding: 4px 0; }
+.wl-main { flex: 1; min-width: 0; display: grid; gap: 1px; padding: 8px 0; text-align: left; background: none; border: 0; color: inherit; font: inherit; cursor: pointer; overflow-wrap: anywhere; }
+.wl-t { font-family: var(--slab); font-weight: 700; font-size: 1.15rem; }
+.wl-t .tag { margin: 0 0 0 8px; padding: 1px 6px; font-family: var(--sans); font-size: .62rem; vertical-align: .2em; }
+.wl-pron { color: var(--accent); font-size: .88rem; }
+.wl-n { color: var(--muted); font-size: .92rem; }
+.wl-details { padding: 2px 0 14px; }
+.wl-ex { font-weight: 600; }
+.wl-btns { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+.wl-btns .btn { padding: 8px 12px; font-size: .9rem; border-width: 2px; }
+.wl-details p { margin: 6px 0 0; }
+.wl-status { font-size: .85rem; font-weight: 600; }
+.wl-more { width: 100%; margin-top: 16px; }
+
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

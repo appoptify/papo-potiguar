@@ -6,6 +6,7 @@ import { exportBackup, readBackupFile, applyBackup } from '../lib/backup';
 import { recordingsReady } from '../lib/voice';
 import { downloadAll } from '../lib/offline';
 import type { DirSetting, Settings } from '../lib/types';
+import { NO_LIMIT } from '../lib/load';
 import { course, courseId, switchCourse, rm, type CourseId } from '../lib/course';
 
 export const dirLabels = (): [DirSetting, string][] => {
@@ -24,7 +25,7 @@ const settings: View = async (root) => {
   const toggle = (label: string, key: 'showExamples' | 'showPron' | 'autoReadEnglish' | 'autoExamples' | 'autoListenOnly', hint?: string) =>
     h('label', { class: 'field toggle' }, h('span', null, label, hint ? h('small', { class: 'hint' }, hint) : null),
       h('input', { type: 'checkbox', checked: s[key], onchange: (e: Event) => save({ [key]: (e.target as HTMLInputElement).checked } as Partial<Settings>) }));
-  const range = (label: string, key: 'autoAnswerSec' | 'newPerDay' | 'threshold' | 'ttsRate' | 'ptRate', min: number, max: number, step: number, fmt: (v: number) => string) => {
+  const range = (label: string, key: 'autoAnswerSec' | 'maxReviews' | 'newPerDay' | 'threshold' | 'ttsRate' | 'ptRate', min: number, max: number, step: number, fmt: (v: number) => string) => {
     const out = h('output', null, fmt(s[key]));
     return h('label', { class: 'field' }, h('span', null, label, ' ', out),
       h('input', { type: 'range', min, max, step, value: String(s[key]), oninput: (e: Event) => { const v = Number((e.target as HTMLInputElement).value); out.textContent = fmt(v); save({ [key]: v } as Partial<Settings>); } }));
@@ -88,6 +89,8 @@ const settings: View = async (root) => {
       range(rm('Tempo lektora PT (tymczasowego)', 'Velocidade da voz em polonês (provisória)'), 'ptRate', 0.6, 1.2, 0.05, (v) => Math.round(v * 100) + '%')),
     h('section', { class: 'card-box' }, h('h2', null, rm('Nauka', 'Estudo')),
       range(rm('Nowe słówka dziennie', 'Palavras novas por dia'), 'newPerDay', 5, 50, 5, (v) => String(v)),
+      range(rm('Limit powtórek dziennie', 'Limite de revisões por dia'), 'maxReviews', 60, NO_LIMIT, 20, (v) => (v >= NO_LIMIT ? rm('bez limitu', 'sem limite') : String(v))),
+      h('p', { class: 'hint' }, rm('Gdy czeka dużo powtórek, apka sama daje mniej nowych słówek, żeby zmieścić się w limicie.', 'Quando há muitas revisões, o app dá menos palavras novas para caber no limite.')),
       range(rm('Próg oceny wymowy', 'Rigor da avaliação da pronúncia'), 'threshold', 0.5, 0.95, 0.05, (v) => Math.round(v * 100) + '%'),
       voiceInfo),
     courseBox,

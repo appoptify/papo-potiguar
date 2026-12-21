@@ -56,6 +56,7 @@ export interface DayLog {
   reviewCount: number;   // ocenione powtórki
   autoNew: number;       // nowe wprowadzone w Trybie Auto
   lessons: string[];     // ukończone lekcje
+  load?: number;         // karty czekające na początku dnia (do limitu nowych słówek)
 }
 
 export interface Settings {
@@ -69,6 +70,7 @@ export interface Settings {
   ttsRate: number;            // tempo głosu języka ucznia i EN
   ptRate: number;             // tempo głosu systemowego w języku nauki (gdy brak nagrań)
   newPerDay: number;
+  maxReviews: number;         // limit powtórek dziennie (NO_LIMIT = bez limitu)
   threshold: number;          // 0.5–0.95
   autoListenOnly: boolean;    // wymuś tryb słuchania
 }
@@ -84,6 +86,7 @@ export const DEFAULT_SETTINGS: Settings = {
   ttsRate: 1,
   ptRate: 0.9,
   newPerDay: 30,
+  maxReviews: 120,
   threshold: 0.7,
   autoListenOnly: false,
 };

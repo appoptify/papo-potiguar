@@ -63,6 +63,7 @@ Szczegóły w sekcji 4.
 - Kierunek fiszek; przykładowe zdania wł./wył.; wymowa po polsku wł./wył.
 - Tryb Auto: czas na odpowiedź (3–8 s, domyślnie 4), kierunek (PL/EN→PT, PT→PL/EN, mieszany), czy czytać angielski, tempo lektora PL/EN.
 - Liczba nowych słówek dziennie (domyślnie 30).
+- Limit powtórek dziennie (domyślnie 120; najwyższa pozycja = bez limitu). Gdy czeka dużo powtórek, nowych jest mniej.
 - Próg oceny wymowy (domyślnie 70%).
 - **Kopia zapasowa**: „Eksportuj postępy” (plik `.json`, przez arkusz udostępniania → Zapisz w Plikach / iCloud Drive), „Wczytaj postępy” (wybór pliku), data ostatniej kopii.
 - „Test dźwięku i mikrofonu” (strona diagnostyczna, patrz 6.2).
