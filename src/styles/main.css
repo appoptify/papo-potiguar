@@ -256,13 +256,13 @@ code { font-size: .85em; word-break: break-all; }
 @keyframes pulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(179,38,30,.45); } 50% { box-shadow: 0 0 0 8px rgba(179,38,30,0); } }
 
 /* --- Ustawienia --- */
-.field { display: grid; gap: 6px; padding: 12px 0; border-top: 1.5px solid var(--soft-line); }
+.field { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; padding: 12px 0; border-top: 1.5px solid var(--soft-line); }
 .card-box h2 + .field { border-top: 0; }
 .field > span { font-weight: 600; display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
 .field small { display: block; font-weight: 400; }
 .field.toggle { grid-template-columns: 1fr auto; align-items: center; }
 .field.toggle > span { display: block; }
-.field select { font: inherit; padding: 10px; border-radius: 0; border: 2px solid var(--line); background: var(--surface); color: var(--text); }
+.field select { width: 100%; min-width: 0; font: inherit; padding: 10px; border-radius: 0; border: 2px solid var(--line); background: var(--surface); color: var(--text); }
 .field input[type=checkbox] { width: 26px; height: 26px; accent-color: var(--red); }
 .field input[type=range] { width: 100%; accent-color: var(--red); }
 .field output { color: var(--accent); font-weight: 700; }

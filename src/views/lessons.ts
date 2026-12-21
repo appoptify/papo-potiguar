@@ -94,7 +94,7 @@ export const lessonPlayer: View = async (root, params) => {
             for (let i = 0; i < lesson!.lines.length && alive && stage === 'shadow'; i++) {
               const l = lesson!.lines[i];
               highlight(i);
-              await sayT(l.t, l.audio, { pitch: l.speaker === 'A' ? 1 : 1.12 });
+              if (!(await sayT(l.t, l.audio, { pitch: l.speaker === 'A' ? 1 : 1.12 }))) break; // stuknięto inny głośnik
               await playSound('bip');
               await sleep(1200 + l.t.length * 70);
             }

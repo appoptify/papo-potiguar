@@ -42,7 +42,7 @@ const test: View = (root) => {
   // --- testy ---
   async function testMp3() {
     setStatus('mp3', rm('gra…', 'tocando…'));
-    const ok = await playFile('sounds/test.mp3');
+    const ok = (await playFile('sounds/test.mp3')) === 'ended';
     setStatus('mp3', ok ? 'OK' : rm('nie zagrało', 'não tocou'), ok);
     note('MP3', ok ? 'OK' : 'BŁĄD');
   }

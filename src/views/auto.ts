@@ -5,10 +5,12 @@ import type { View } from '../router';
 import * as store from '../lib/store';
 import { loadWords, loadLessons, wordById } from '../lib/data';
 import { AutoPlan, detectCommand, type AutoItem } from '../lib/auto-plan';
-import { sayT, sayTSlow, sayN, sayEn } from '../lib/voice';
+import * as voice from '../lib/voice';
 import { course, rm } from '../lib/course';
-import { speak, stopSpeaking, unlockSpeech } from '../lib/tts';
-import { playSound, unlockAudio, stopAudio } from '../lib/audio';
+import * as tts from '../lib/tts';
+import { stopSpeaking, unlockSpeech } from '../lib/tts';
+import * as audio from '../lib/audio';
+import { unlockAudio, stopAudio } from '../lib/audio';
 import { listen, sttSupported, getSttStatus, setSttStatus, judgeStt, type SttLang } from '../lib/stt';
 import { bestScore } from '../lib/grade';
 import { keepAwake, releaseAwake } from '../lib/wakelock';
@@ -33,6 +35,13 @@ const auto: View = async (root, params) => {
 
   let alive = true;
   let controller: AbortController | null = null;
+  // Po wyjściu z ekranu reszta bieżącego słówka ma się nie odzywać.
+  const sayT = async (...a: Parameters<typeof voice.sayT>) => { if (alive) await voice.sayT(...a); };
+  const sayTSlow = async (...a: Parameters<typeof voice.sayTSlow>) => { if (alive) await voice.sayTSlow(...a); };
+  const sayN = async (t: string) => { if (alive) await voice.sayN(t); };
+  const sayEn = async (t: string) => { if (alive) await voice.sayEn(t); };
+  const speak = async (...a: Parameters<typeof tts.speak>) => { if (alive) await tts.speak(...a); };
+  const playSound = async (s: audio.Sound) => { if (alive) await audio.playSound(s); };
   const cleanup = () => {
     alive = false; controller?.abort(); stopSpeaking(); stopAudio(); releaseAwake();
     document.body.classList.remove('auto-running');
@@ -156,11 +165,14 @@ const auto: View = async (root, params) => {
         if (endRequested) return { ok: false, heard: '', skipped: true };
         await prompt();
         await playSound('bip');
+        if (!alive) break;
         if (listenOnly) {
           mic(true); await sleep(s.autoAnswerSec * 1000); mic(false);
+          if (!alive) break;
           return { ok: false, heard: '' };
         }
         const r = await listenFor(lang, s.autoAnswerSec * 1000);
+        if (!alive) break; // wyjście z ekranu w trakcie pytania to nie błędna odpowiedź
         if (pauseRequested || endRequested) { if (endRequested) return { ok: false, heard: '', skipped: true }; continue; }
         if (errStreak >= MAX_ERR_STREAK) { await micFailed(); return { ok: false, heard: '' }; }
         const texts = [r.text, ...r.alternatives];
@@ -173,7 +185,7 @@ const auto: View = async (root, params) => {
         if (cmd === 'dontknow') return { ok: false, heard: '' };
         return { ok: false, heard: r.text };
       }
-      return { ok: false, heard: '' };
+      return { ok: false, heard: '', skipped: !alive };
     }
 
     async function feedback(ok: boolean, heard: string, lang: SttLang) {

@@ -114,9 +114,11 @@ export async function mountFlashcards(host: HTMLElement, opts: FlashOpts): Promi
   }
 
   async function playWord(w: Word, withEx: boolean) {
+    const my = turn;
     stopSpeaking();
-    await sayT(w.t, w.audio);
-    if (withEx && showExamples && alive && current?.word === w) { await sleep(400); await sayT(w.ex_t, w.ex_audio); }
+    if (!(await sayT(w.t, w.audio)) || !withEx || !showExamples) return;
+    await sleep(400);
+    if (alive && my === turn) await sayT(w.ex_t, w.ex_audio);
   }
 
   function flip() {
@@ -124,7 +126,7 @@ export async function mountFlashcards(host: HTMLElement, opts: FlashOpts): Promi
     flipped = true;
     stage.querySelector('.flashcard')?.classList.add('flipped');
     if (current.item.dir === 'pl2pt') playWord(current.word, true);
-    else { sayN(current.word.n).then(() => sayEn(current!.word.en)); }
+    else { const w = current.word, my = turn; stopAudio(); sayN(w.n).then(() => { if (alive && my === turn) sayEn(w.en); }); }
   }
 
   async function introDone() {
@@ -162,7 +164,8 @@ export async function mountFlashcards(host: HTMLElement, opts: FlashOpts): Promi
   }
 
   let pendingNext = false;
-  function next() { pendingNext = false; stopSpeaking(); stopAudio(); show(); }
+  let turn = 0; // numer karty: spóźniony dźwięk poprzedniej karty nie może się odezwać na następnej
+  function next() { turn++; pendingNext = false; stopSpeaking(); stopAudio(); show(); }
 
   async function sayIt() {
     if (!current || busy) return;

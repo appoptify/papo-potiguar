@@ -20,6 +20,8 @@ export const assetUrl = (p: string) => (p.startsWith('http') || p.startsWith('/'
 /** Wywołaj w obsłudze stuknięcia (np. „Start”). */
 export async function unlockAudio(): Promise<void> {
   const a = el();
+  if (finishCurrent && !a.paused && a.currentTime > 0) return; // już gra, więc jest odblokowany — nie ucinaj nagrania
+  finishCurrent?.('stopped');
   a.src = assetUrl('sounds/silence.mp3');
   a.volume = 1;
   try { await a.play(); } catch { /* ignoruj */ }
@@ -29,24 +31,30 @@ export async function unlockAudio(): Promise<void> {
   } catch { /* ignoruj */ }
 }
 
-/** Odtwarza plik; resolve po zakończeniu (z limitem czasu jako bezpiecznik). */
-export function playFile(path: string, maxMs = 15000): Promise<boolean> {
+/** 'stopped' = przerwane celowo (stopAudio albo następne nagranie) — wtedy nie wolno mówić głosem zastępczym. */
+export type PlayResult = 'ended' | 'stopped' | 'failed';
+let finishCurrent: ((r: PlayResult) => void) | null = null;
+
+/** Odtwarza plik; resolve po zakończeniu albo przerwaniu (z limitem czasu jako bezpiecznik). */
+export function playFile(path: string, maxMs = 15000): Promise<PlayResult> {
+  finishCurrent?.('stopped');
   const a = el();
   return new Promise((resolve) => {
-    let done = false;
-    const finish = (ok: boolean) => {
-      if (done) return; done = true;
-      clearTimeout(t); a.onended = null; a.onerror = null; resolve(ok);
+    const finish = (r: PlayResult) => {
+      if (finishCurrent !== finish) return; // to nagranie już się skończyło — nie ruszaj następnego
+      finishCurrent = null;
+      clearTimeout(t); a.onended = null; a.onerror = null; resolve(r);
     };
-    const t = setTimeout(() => finish(false), maxMs);
-    a.onended = () => finish(true);
-    a.onerror = () => finish(false);
+    const t = setTimeout(() => finish('failed'), maxMs);
+    finishCurrent = finish;
+    a.onended = () => finish('ended');
+    a.onerror = () => finish('failed');
     a.src = assetUrl(path);
-    a.play().catch(() => finish(false));
+    a.play().catch(() => finish('failed'));
   });
 }
 
-export function stopAudio() { if (player) { player.pause(); player.onended = null; } }
+export function stopAudio() { player?.pause(); finishCurrent?.('stopped'); }
 
 export type Sound = 'bip' | 'ok' | 'err' | 'start';
 export const playSound = (s: Sound) => playFile(`sounds/${s}.mp3`, 3000);
@@ -59,7 +67,8 @@ export function hasRecordings(): Promise<boolean> {
     recordingsAvailable = fetch(assetUrl(PROBE), { method: 'HEAD', cache: 'no-cache' })
       .then((r) => r.ok)
       .catch(async () => {
-        try { return !!(await caches.match(assetUrl(PROBE))); } catch { return false; }
+        // Offline: wystarczy, że cokolwiek jest zapisane; brakujące pliki i tak przejmie głos systemowy.
+        try { return (await (await caches.open('papo-audio-v1')).keys()).length > 0; } catch { return false; }
       });
   }
   return recordingsAvailable;

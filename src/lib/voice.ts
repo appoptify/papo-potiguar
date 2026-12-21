@@ -25,18 +25,21 @@ async function phraseAudio(text: string): Promise<string | undefined> {
   try { return (await phraseMap).get(phraseKey(text)); } catch { return undefined; }
 }
 
-/** Mówi tekst w języku nauki; jeśli jest nagranie (podane albo zwrot apki z phrases.json) — odtwarza MP3. */
-export async function sayT(text: string, audio?: string, opts: { pitch?: number } = {}): Promise<void> {
+/** Zwraca false, gdy nagranie przerwano (następna karta, inny głośnik) — wtedy nie ciągnij dalszych kwestii.
+ * Mówi tekst w języku nauki; jeśli jest nagranie (podane albo zwrot apki z phrases.json) — odtwarza MP3. */
+export async function sayT(text: string, audio?: string, opts: { pitch?: number } = {}): Promise<boolean> {
   if (await recordingsReady()) {
     const file = audio || (await phraseAudio(text));
-    if (file && (await playFile(file))) return;
+    const r = file ? await playFile(file) : 'failed';
+    if (r !== 'failed') return r === 'ended';
   }
   await speak(spoken(text), course().tgt, { rate: safe(() => getSettings().ptRate, 0.9), pitch: opts.pitch });
+  return true;
 }
 
 /** Wolna wymowa (nagranie w tempie 0,8), a bez nagrania — głos systemowy wolniej. */
 export async function sayTSlow(text: string, slowAudio?: string): Promise<void> {
-  if (slowAudio && (await recordingsReady()) && (await playFile(slowAudio))) return;
+  if (slowAudio && (await recordingsReady()) && (await playFile(slowAudio)) !== 'failed') return;
   await speak(spoken(text), course().tgt, { rate: Math.max(0.5, safe(() => getSettings().ptRate, 0.9) * 0.7) });
 }
 

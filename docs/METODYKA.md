@@ -38,7 +38,7 @@ Tak zwane „szybkie metody wywiadów i wojska” to w praktyce programy szkół
 ### Wariant „Auto” — 45 min w aucie
 Powtórki należne → 30 nowych (Pimsleur, porcje po 10) → dryl wzorca głosem → powtórka trudnych z dziś. Wszystko głosem, oba kierunki.
 
-Jeśli w danym dniu Radek zrobił już nowe słówka w aucie, wariant ręczny pomija krok 3 i daje więcej lekcji/dryli.
+Jeśli w danym dniu Radek zrobił już wszystkie nowe słówka w aucie, wariant ręczny pomija krok 3 (gdy zrobił część — zostaje reszta) i daje więcej lekcji/dryli.
 
 ### Co 5. dzień nauki — powtórka
 Zero nowych słówek. Powtórki + trudne słowa (dużo pomyłek) + powtórka 2 ostatnich dialogów.

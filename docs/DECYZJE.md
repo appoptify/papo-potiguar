@@ -97,3 +97,12 @@ Decyzje, które nie wynikały wprost ze SPEC. Każdą można zmienić — napisz
    - **Nagrane** (głos Asia, `eleven_v3` z `language_code pl`; wolne wersje `eleven_multilingual_v2`, tempo 0,8): **5327 plików, 0 nieudanych, 127 434 znaków** w dwóch uruchomieniach — pierwsze zatrzymał limit samego klucza API (70 000 kredytów, ustawiony przez Radka w ElevenLabs); Radek podniósł go do 110 000 i drugie dokończyło resztę. Rejestr projektu: **238 882 / 240 000**. Konto: 81 825 → **25 627** kredytów (ok. 56 tys. na kurs PL, ok. 0,44 kredytu za znak).
    - Cisza przycięta w `public/audio/pl/*`: 193 pliki (głównie słówka, −134 s). Długości bez anomalii.
 54. **Kurs Mariny nazywa się „Cebula Talk”** (prośba Radka) z logo cebuli w tym samym drzeworytowym stylu co słońce Radka (czerwona cebula, `src/views/art.ts` → `cordelOnion`; ikony `public/icons/cebula*`). Przy kursie PL apka podmienia tytuł, ikonę, nazwę na ekranie głównym i manifest (`manifest-pl.webmanifest`, `start_url: ./?kurs=pl`). Link `?kurs=pl` ustawia kurs Mariny tylko w urządzeniu, w którym nie wybrano jeszcze kursu. Uwaga iOS: ikona i nazwa na ekranie głównym biorą się z chwili „Dodaj do ekranu głównego” — Marina ma najpierw przełączyć kurs w Ustawieniach (albo otworzyć adres z `?kurs=pl`), a dopiero potem dodać apkę do ekranu głównego. Nagrania bez zmian.
+
+## Poprawki po przeglądzie apki
+55. **Sześć usterek z przeglądu** (zgoda Radka):
+    - Plan dnia: „Powtórki należne” obejmują też drugi kierunek słówka, którego jeszcze nie ćwiczono (wcześniej nigdy nie wchodził, więc „opanowane” stało na 0).
+    - Plan dnia: etap „Nowe słówka” znika dopiero po wyczerpaniu dziennego limitu, a nie po pierwszym słówku w aucie (zmienia pkt 37).
+    - Plan dnia: lekcja zalicza się po ukończeniu, nie po otwarciu; lekcja ukończona dziś zostaje „lekcją dnia”.
+    - Dźwięk: przerwane nagranie nie jest już dopowiadane głosem systemowym na następnej karcie. Stuknięcie głośnika w trakcie dialogu zatrzymuje odtwarzanie całości. Wyjście z Trybu Auto w trakcie pytania nie zapisuje błędnej odpowiedzi.
+    - Offline: service worker zapisuje nagrania przy pierwszym odtworzeniu i odpowiada na zapytania częściowe (Range → 206), których używa Safari.
+    - Ustawienia: lista wyboru kursu mieści się w ekranie.

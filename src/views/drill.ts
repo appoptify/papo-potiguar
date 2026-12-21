@@ -7,7 +7,7 @@ import { course, rm } from '../lib/course';
 import { sayAndCheck } from '../lib/speech-check';
 import { sttSupported } from '../lib/stt';
 import { stopSpeaking } from '../lib/tts';
-import { playSound } from '../lib/audio';
+import { playSound, stopAudio } from '../lib/audio';
 
 export function mountDrill(host: HTMLElement, lesson: Lesson, onDone: () => void): () => void {
   const items: DrillItem[] = lesson.drill;
@@ -50,17 +50,17 @@ export function mountDrill(host: HTMLElement, lesson: Lesson, onDone: () => void
       h('div', { class: 'row-btns' },
         sttSupported() ? micBtn : null,
         h('button', { class: 'btn', onclick: () => reveal(null) }, icon('eye'), rm(' Pokaż', ' Mostrar')),
-        h('button', { class: 'btn teal', onclick: () => { stopSpeaking(); i++; render(); } }, rm('Dalej →', 'Próximo →')))));
+        h('button', { class: 'btn teal', onclick: () => { stopSpeaking(); stopAudio(); i++; render(); } }, rm('Dalej →', 'Próximo →')))));
     await sayN(d.n);
   }
   render();
-  return () => { alive = false; stopSpeaking(); };
+  return () => { alive = false; stopSpeaking(); stopAudio(); };
 }
 
 export async function playLines(lines: { t: string; audio: string; speaker: string }[], onLine: (i: number) => void, alive: () => boolean, gapMs = 500) {
   for (let i = 0; i < lines.length && alive(); i++) {
     onLine(i);
-    await sayT(lines[i].t, lines[i].audio, { pitch: lines[i].speaker === 'A' ? 1 : 1.12 });
+    if (!(await sayT(lines[i].t, lines[i].audio, { pitch: lines[i].speaker === 'A' ? 1 : 1.12 }))) break; // stuknięto inny głośnik
     await sleep(gapMs);
   }
   onLine(-1);

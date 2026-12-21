@@ -30,15 +30,16 @@ const plan: View = async (root) => {
   const reviewDay = store.isReviewDay();
   const today = store.today();
   const rank = progressRank(words);
-  const lesson = nextLesson(lessons, Math.max(rank, 25));
-  if (lesson && today.lessons.includes(lesson.id)) done.add('lesson');
+  // Lekcja ukończona dziś po raz pierwszy zostaje „lekcją dnia” (nie podmieniamy jej na następną).
+  const before = new Set(store.allDays().filter((d) => d.date < today.date).flatMap((d) => d.lessons || []));
+  const lesson = lessons.find((l) => today.lessons.includes(l.id) && !before.has(l.id)) ?? nextLesson(lessons, Math.max(rank, 25));
   let cleanup: (() => void) | void;
 
   const flash = (opts: Parameters<typeof mountFlashcards>[1]) => (host: HTMLElement, finish: () => void) =>
     mountFlashcards(host, { ...opts, embedded: true, onDone: () => finish() });
 
   const warmupItems = () => store.allCards().filter((c) => c.reps > 0 && c.dir === 'pl2pt').sort((a, b) => b.stability - a.stability).slice(0, 5).map((c) => ({ wordId: c.wordId, dir: c.dir }));
-  const reviewItems = () => { const d = store.dueCards('mixed'); return [...d.filter((c) => c.dir === 'pl2pt'), ...d.filter((c) => c.dir === 'pt2pl')].map((c) => ({ wordId: c.wordId, dir: c.dir })); };
+  const reviewItems = () => { const d = [...store.dueCards('mixed'), ...store.unpracticedCards('mixed')]; return [...d.filter((c) => c.dir === 'pl2pt'), ...d.filter((c) => c.dir === 'pt2pl')].map((c) => ({ wordId: c.wordId, dir: c.dir })); };
 
   const steps: Step[] = [];
   const C = course();
@@ -49,18 +50,19 @@ const plan: View = async (root) => {
     run: (host, finish) => flash({ mode: 'review', items: reviewItems() })(host, finish) });
   if (!reviewDay) {
     steps.push({ id: 'new', title: rm('Nowe słówka', 'Palavras novas'), min: 18,
-      desc: today.autoNew > 0 ? rm('Zrobione dziś w aucie ✓ — więcej lekcji zamiast tego', 'Feito hoje no carro ✓ — mais lições no lugar') : rm(`${store.newLeftToday()} nowych w porcjach po 10: poznaj → rozpoznaj → powiedz`, `${store.newLeftToday()} novas em partes de 10: conheça → reconheça → fale`),
-      auto: () => today.autoNew > 0 || store.newLeftToday() === 0,
+      desc: store.newLeftToday() === 0 ? rm('Zrobione na dziś ✓', 'Feito por hoje ✓') : rm(`${store.newLeftToday()} nowych w porcjach po 10: poznaj → rozpoznaj → powiedz`, `${store.newLeftToday()} novas em partes de 10: conheça → reconheça → fale`),
+      auto: () => store.newLeftToday() === 0,
       run: (host, finish) => {
         let portion = 0;
+        const portions = Math.max(1, Math.ceil(store.newLeftToday() / 10));
         let inner: (() => void) | null = null;
         const runPortion = async () => {
           portion++;
           clear(host);
-          host.append(h('p', { class: 'hint' }, rm(`Porcja ${portion} z 3`, `Parte ${portion} de 3`)));
+          host.append(h('p', { class: 'hint' }, rm(`Porcja ${portion} z ${portions}`, `Parte ${portion} de ${portions}`)));
           const sub = h('div'); host.append(sub);
           inner = await mountFlashcards(sub, { mode: 'new', dir: 'mixed', maxNew: 10, embedded: true, onDone: () => {
-            if (portion < 3 && store.newLeftToday() > 0) setTimeout(runPortion, 50); else finish();
+            if (portion < portions && store.newLeftToday() > 0) setTimeout(runPortion, 50); else finish();
           } });
         };
         runPortion();
@@ -73,11 +75,11 @@ const plan: View = async (root) => {
   if (lesson && !reviewDay) {
     steps.push({ id: 'drill', title: rm('Dryl wzorca', 'Treino de frase'), min: 8, desc: rm(`„${lesson.pattern}” — z lekcji „${lesson.title}”`, `„${lesson.pattern}” — da lição „${lesson.title}”`),
       run: (host, finish) => mountDrill(host, lesson, finish) });
-    steps.push({ id: 'lesson', title: rm('Lekcja-dialog', 'Lição-diálogo'), min: 10, desc: `${lesson.title} — ${lesson.situation}`, href: `#/lekcja?id=${lesson.id}&plan=1` });
+    steps.push({ id: 'lesson', title: rm('Lekcja-dialog', 'Lição-diálogo'), min: 10, desc: `${lesson.title} — ${lesson.situation}`, href: `#/lekcja?id=${lesson.id}&plan=1`, auto: () => today.lessons.includes(lesson.id) });
   }
   if (reviewDay) {
     const last = lastCompleted(lessons, 2);
-    last.forEach((l: Lesson, i) => steps.push({ id: 'relesson' + i, title: rm('Powtórka dialogu', 'Revisão do diálogo'), min: 6, desc: l.title, href: `#/lekcja?id=${l.id}&plan=1&etap=role` }));
+    last.forEach((l: Lesson) => steps.push({ id: 'relesson-' + l.id, title: rm('Powtórka dialogu', 'Revisão do diálogo'), min: 6, desc: l.title, href: `#/lekcja?id=${l.id}&plan=1&etap=role`, auto: () => today.lessons.includes(l.id) }));
   }
   {
     const g = GAMES[(store.studyDayNumber() - 1) % GAMES.length];
@@ -86,7 +88,7 @@ const plan: View = async (root) => {
   steps.push({ id: 'speak', title: rm('Wyzwanie mówienia', 'Desafio de fala'), min: 3, desc: rm('3 pytania po portugalsku — odpowiedz pełnym zdaniem', '3 perguntas em polonês — responda com uma frase completa'), run: (host, finish) => runChallenge(host, rank, finish) });
   steps.push({ id: 'end', title: rm('Zwroty dnia', 'Frases do dia'), min: 2, desc: rm('3–5 zwrotów do zapamiętania', '3–5 frases para guardar'), run: (host, finish) => runEnd(host, words, finish) });
 
-  // Etapy bez treści (np. brak powtórek) oznaczamy od razu jako zrobione.
+  // Etapy bez treści (np. brak powtórek) i ukończone dziś lekcje oznaczamy od razu jako zrobione.
   for (const s of steps) if (!done.has(s.id) && s.auto?.()) await markDone(s.id);
 
   const listEl = h('ol', { class: 'plan-steps' });
@@ -116,7 +118,7 @@ const plan: View = async (root) => {
 
   async function open(s: Step) {
     unlockAudio(); unlockSpeech();
-    if (s.href) { await markDone(s.id); location.hash = s.href; return; }
+    if (s.href) { location.hash = s.href; return; }
     listEl.classList.add('hidden'); clear(header);
     header.append(h('div', { class: 'plan-run-head' }, h('button', { class: 'btn small', onclick: () => { stopSpeaking(); renderList(); } }, rm('← Plan', '← Plano')), h('strong', null, s.title)));
     clear(runner);

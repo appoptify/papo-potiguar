@@ -20,6 +20,26 @@ self.addEventListener('message', (e) => {
   if (e.data === 'skipWaiting') self.skipWaiting();
 });
 
+// Safari pyta o dźwięk kawałkami (Range) i oczekuje odpowiedzi 206 — wycinamy je z całego pliku w cache.
+async function ranged(req, res) {
+  const m = /^bytes=(\d*)-(\d*)$/.exec(req.headers.get('range') || '');
+  if (!m || (!m[1] && !m[2]) || res.status !== 200) return res;
+  const buf = await res.arrayBuffer();
+  const size = buf.byteLength;
+  const start = m[1] ? Number(m[1]) : Math.max(0, size - Number(m[2]));
+  const end = m[1] && m[2] ? Math.min(Number(m[2]), size - 1) : size - 1;
+  if (start > end) return new Response(null, { status: 416, headers: { 'Content-Range': `bytes */${size}` } });
+  return new Response(buf.slice(start, end + 1), {
+    status: 206,
+    headers: {
+      'Content-Type': res.headers.get('Content-Type') || 'audio/mpeg',
+      'Content-Range': `bytes ${start}-${end}/${size}`,
+      'Content-Length': String(end - start + 1),
+      'Accept-Ranges': 'bytes',
+    },
+  });
+}
+
 self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET') return;
@@ -31,10 +51,11 @@ self.addEventListener('fetch', (e) => {
     e.respondWith(
       caches.open(AUDIO_CACHE).then(async (c) => {
         const hit = await c.match(req, { ignoreSearch: true, ignoreVary: true });
-        if (hit) return hit;
-        const res = await fetch(req);
-        if (res.ok && res.status === 200) c.put(req, res.clone());
-        return res;
+        if (hit) return ranged(req, hit);
+        // Pobieramy cały plik (bez nagłówka Range) — tylko pełną odpowiedź 200 da się zapisać.
+        const res = await fetch(url.href);
+        if (res.status === 200) e.waitUntil(c.put(url.href, res.clone()).catch(() => {}));
+        return ranged(req, res);
       })
     );
     return;
@@ -54,5 +75,5 @@ self.addEventListener('fetch', (e) => {
   }
 
   // Reszta (pliki z hashem, ikony): najpierw cache.
-  e.respondWith(caches.match(req, { ignoreVary: true }).then((hit) => hit || fetch(req)));
+  e.respondWith(caches.match(req, { ignoreVary: true }).then((hit) => (hit ? ranged(req, hit) : fetch(req))));
 });
