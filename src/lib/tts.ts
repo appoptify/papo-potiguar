@@ -2,14 +2,15 @@
 export type Lang = 'pl-PL' | 'en-US' | 'pt-BR';
 
 let voicesReady: Promise<SpeechSynthesisVoice[]> | null = null;
+let voicesCache: SpeechSynthesisVoice[] | null = null;
 
 export function loadVoices(): Promise<SpeechSynthesisVoice[]> {
   if (!('speechSynthesis' in window)) return Promise.resolve([]);
   if (!voicesReady) {
     voicesReady = new Promise((resolve) => {
       const v = speechSynthesis.getVoices();
-      if (v.length) return resolve(v);
-      const done = () => resolve(speechSynthesis.getVoices());
+      if (v.length) { voicesCache = v; return resolve(v); }
+      const done = () => { voicesCache = speechSynthesis.getVoices(); resolve(voicesCache); };
       speechSynthesis.addEventListener('voiceschanged', done, { once: true });
       setTimeout(done, 1500);
     });
@@ -25,7 +26,10 @@ const PREFERRED: Record<Lang, RegExp> = {
 };
 
 export async function pickVoice(lang: Lang): Promise<SpeechSynthesisVoice | undefined> {
-  const voices = await loadVoices();
+  return chooseVoice(await loadVoices(), lang);
+}
+
+function chooseVoice(voices: SpeechSynthesisVoice[], lang: Lang): SpeechSynthesisVoice | undefined {
   const base = lang.slice(0, 2);
   const exact = voices.filter((v) => v.lang.replace('_', '-').toLowerCase() === lang.toLowerCase());
   const pool = exact.length ? exact : voices.filter((v) => v.lang.toLowerCase().startsWith(base));
@@ -44,7 +48,14 @@ export interface SpeakOpts { rate?: number; pitch?: number }
 /** Mówi tekst; resolve po zakończeniu. Bezpiecznik czasu — iOS czasem nie wysyła onend. */
 export async function speak(text: string, lang: Lang, opts: SpeakOpts = {}): Promise<void> {
   if (!('speechSynthesis' in window) || !text.trim()) return;
-  const voice = await pickVoice(lang);
+  // Głosy z pamięci: bez czekania mowa rusza jeszcze w geście stuknięcia (iOS).
+  const voice = voicesCache?.length ? chooseVoice(voicesCache, lang) : await pickVoice(lang);
+  // iOS potrafi „zawiesić” kolejkę (speaking/pending bez końca) — wtedy nowa wypowiedź milczy.
+  if (speechSynthesis.paused) speechSynthesis.resume();
+  if (speechSynthesis.speaking || speechSynthesis.pending) {
+    speechSynthesis.cancel();
+    await new Promise((r) => setTimeout(r, 80)); // iOS gubi wypowiedź podaną tuż po cancel()
+  }
   return new Promise((resolve) => {
     const u = new SpeechSynthesisUtterance(text);
     u.lang = lang;

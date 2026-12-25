@@ -1,6 +1,9 @@
 import './styles/main.css';
 import { route, startRouter } from './router';
 import { course, rm } from './lib/course';
+import { installAutoUnlock } from './lib/audio';
+import { recordingsReady } from './lib/voice';
+import { loadVoices, unlockSpeech } from './lib/tts';
 
 document.documentElement.lang = course().nat.slice(0, 2);
 document.title = rm('Papo Potiguar', 'Cebula Talk');
@@ -25,6 +28,12 @@ route('gry', () => import('./views/games').then((m) => m.gameList));
 route('gra', () => import('./views/games').then((m) => m.gameRun));
 route('lekcje', () => import('./views/lessons').then((m) => m.lessonList));
 route('lekcja', () => import('./views/lessons').then((m) => m.lessonPlayer));
+
+// Dźwięk gotowy zanim ktoś stuknie w głośnik: wynik sprawdzenia nagrań i lista głosów w pamięci,
+// a pierwszy dotyk ekranu odblokowuje odtwarzanie (iOS).
+recordingsReady();
+loadVoices();
+installAutoUnlock(unlockSpeech);
 
 startRouter(document.getElementById('app')!);
 

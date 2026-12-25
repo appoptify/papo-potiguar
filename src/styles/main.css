@@ -89,7 +89,9 @@ h2 { font-size: 1.3rem; }
 
 .topbar { display: flex; align-items: center; gap: 12px; margin: 4px 0 16px; padding-bottom: 12px; border-bottom: var(--b) solid var(--line); }
 .topbar h1 { margin: 0; font-size: 1.4rem; flex: 1; text-transform: uppercase; letter-spacing: .02em; }
-.back {
+/* Tylko przycisk „←” w pasku górnym. Wcześniej samo „.back” trafiało też w odwrot fiszki
+   (.fc-face.back) i robiło z niego kwadrat 44 px — treść i głośnik wylewały się poza kartę. */
+.topbar .back {
   display: inline-grid; place-items: center; width: 44px; height: 44px; flex: none;
   background: var(--surface); color: var(--text); text-decoration: none; font-size: 1.3rem; font-weight: 700;
   border: 2px solid var(--line);
@@ -210,23 +212,43 @@ code { font-size: .85em; word-break: break-all; }
 .fc-stage { position: relative; min-height: 400px; perspective: 1400px; }
 .flashcard { position: relative; width: 100%; min-height: 400px; cursor: pointer; touch-action: pan-y; user-select: none; -webkit-user-select: none; transition: transform .25s ease, opacity .25s ease; outline: none; }
 .flashcard:focus-visible .fc-face { outline: 3px solid var(--orange); outline-offset: 3px; }
-.fc-inner { position: relative; width: 100%; min-height: 400px; transition: transform .45s cubic-bezier(.2,.7,.2,1); transform-style: preserve-3d; }
+.fc-inner { position: relative; width: 100%; min-height: 400px; display: grid; transition: transform .45s cubic-bezier(.2,.7,.2,1); transform-style: preserve-3d; }
 .flashcard.flipped .fc-inner { transform: rotateY(180deg); }
 .fc-face {
-  position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden;
+  /* Obie strony w tej samej komórce siatki: karta rośnie do wyższej strony. Wcześniej strony były
+     „absolute” + wyśrodkowane, więc długa treść (zdanie, wskazówka) wypychała górę karty — razem
+     z głośnikiem — poza kartę, gdzie nie dało się jej stuknąć. */
+  position: relative; grid-area: 1 / 1; min-height: 400px; backface-visibility: hidden; -webkit-backface-visibility: hidden;
   background: var(--surface); border: var(--b) solid var(--line); box-shadow: 7px 7px 0 var(--shadow-c);
-  padding: 40px 20px 34px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 10px; overflow: auto;
+  padding: 40px 20px 34px; display: flex; flex-direction: column; align-items: center; justify-content: safe center; text-align: center; gap: 10px;
 }
 .flashcard.intro .fc-face { position: relative; min-height: 400px; }
 .fc-face.back { transform: rotateY(180deg); }
+/* Safari łapie stuknięcia także na odwróconej (niewidocznej) stronie karty — przez to głośnik
+   „nie reagował” albo zamiast grać obracał kartę. Niewidoczna strona nie przyjmuje dotyku. */
+.flashcard:not(.flipped) .fc-face.back, .flashcard.flipped .fc-face.front { pointer-events: none; visibility: hidden; transition: visibility 0s .2s; }
+.flashcard .fc-face { transition: visibility 0s .2s; }
+.fc-audio { display: flex; gap: 10px; justify-content: center; }
+.fc-audio .icon-btn { width: 52px; height: 52px; font-size: 1.25rem; }
+.fc-bar { height: 8px; }
+.fc-bar .bar-fill { transition: width .3s ease; }
+.fc-hint { text-align: center; margin: 0; min-height: 1.2em; }
+.done-actions { display: grid; gap: 10px; margin-top: 8px; }
+.seg { display: grid; grid-template-columns: repeat(3, 1fr); border: var(--b) solid var(--line); margin: 0 0 14px; }
+.seg-btn { min-height: 44px; border: 0; border-right: 2px solid var(--line); background: var(--surface); color: var(--text); font: inherit; font-weight: 700; font-size: .9rem; cursor: pointer; padding: 6px 4px; }
+.seg-btn:last-child { border-right: 0; }
+.seg-btn[aria-pressed="true"] { background: var(--primary); color: var(--primary-text); }
 .fc-label { position: absolute; top: 14px; left: 0; right: 0; font-size: .74rem; color: var(--muted); font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
 .flashcard.intro .fc-label { position: static; color: var(--accent); }
 .fc-tap { position: absolute; bottom: 12px; left: 0; right: 0; font-size: .8rem; color: var(--muted); }
-.fc-pl { font-family: var(--slab); font-size: 2rem; font-weight: 700; line-height: 1.1; }
-.fc-en { color: var(--muted); font-weight: 500; }
+.fc-pl { font-family: var(--slab); font-size: 2rem; font-weight: 700; line-height: 1.1; display: grid; gap: 4px; justify-items: center; }
+.fc-en { color: var(--muted); font-weight: 500; font-family: var(--sans, inherit); font-size: .55em; }
 .fc-pt-word { font-family: var(--slab); font-size: 2.5rem; font-weight: 700; color: var(--accent); line-height: 1.05; }
 .fc-pron { font-size: 1.2rem; color: var(--text); font-weight: 600; }
-.fc-small { transform: scale(.75); opacity: .85; }
+.fc-small { opacity: .85; }
+.fc-small .fc-pt-word { font-size: 1.7rem; }
+.fc-small .fc-pl { font-size: 1.4rem; }
+.fc-small .fc-audio .icon-btn { width: 44px; height: 44px; }
 .fc-extra { width: 100%; display: grid; gap: 8px; margin-top: 6px; padding-top: 12px; border-top: 2px solid var(--line); }
 .fc-ex { padding: 2px 0; text-align: left; }
 .fc-ex-pt { font-weight: 600; }
@@ -238,15 +260,15 @@ code { font-size: .85em; word-break: break-all; }
 .flashcard.to-right::after, .flashcard.to-left::after {
   position: absolute; top: 16px; z-index: 3; padding: 4px 12px; font-family: var(--slab); font-weight: 700; font-size: 1.3rem; text-transform: uppercase; border: 3px solid; background: var(--surface);
 }
-.flashcard.to-right::after { content: 'Sabia!'; right: 16px; color: var(--ok); transform: rotate(6deg); }
-.flashcard.to-left::after { content: 'Não sabia'; left: 16px; color: var(--bad); transform: rotate(-6deg); }
+.flashcard.to-right::after { content: attr(data-yes); right: 16px; color: var(--ok); transform: rotate(6deg); }
+.flashcard.to-left::after { content: attr(data-no); left: 16px; color: var(--bad); transform: rotate(-6deg); }
 .flashcard.out-right { transform: translateX(130%) rotate(14deg) !important; opacity: 0; }
 .flashcard.out-left { transform: translateX(-130%) rotate(-14deg) !important; opacity: 0; }
-.fc-controls { display: grid; grid-template-columns: 1fr auto 1fr; gap: 12px; align-items: center; }
-.fc-btn { min-height: 60px; font-family: var(--slab); font-size: 1.15rem; font-weight: 700; text-transform: uppercase; }
+.fc-controls { display: grid; grid-template-columns: 1fr auto 1fr; gap: 10px; align-items: stretch; }
+.fc-btn { min-height: 60px; font-family: var(--slab); font-size: 1.05rem; font-weight: 700; text-transform: uppercase; padding: 8px 6px; line-height: 1.1; }
 .fc-btn.wide { grid-column: 1 / -1; }
 .btn.coral.fc-btn { background: var(--surface); color: var(--bad); }
-.fc-mic { min-height: 60px; }
+.fc-mic { min-height: 60px; display: grid; place-items: center; gap: 2px; padding: 6px 10px; font-size: .8rem; }
 .fc-mic.listening { background: var(--hl); animation: pulse 1s infinite; }
 .fc-heard { min-height: 1.4em; text-align: center; font-weight: 600; }
 .fc-heard .ok { color: var(--ok); } .fc-heard .bad { color: var(--bad); }

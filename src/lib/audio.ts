@@ -17,9 +17,13 @@ function el(): HTMLAudioElement {
 
 export const assetUrl = (p: string) => (p.startsWith('http') || p.startsWith('/') ? p : BASE + p);
 
+/** Czy wspólny <audio> został już odblokowany dotykiem (iOS). Spada na false po odmowie odtwarzania. */
+let unlocked = false;
+
 /** Wywołaj w obsłudze stuknięcia (np. „Start”). */
 export async function unlockAudio(): Promise<void> {
   const a = el();
+  unlocked = true;
   if (finishCurrent && !a.paused && a.currentTime > 0) return; // już gra, więc jest odblokowany — nie ucinaj nagrania
   finishCurrent?.('stopped');
   a.src = assetUrl('sounds/silence.mp3');
@@ -50,8 +54,23 @@ export function playFile(path: string, maxMs = 15000): Promise<PlayResult> {
     a.onended = () => finish('ended');
     a.onerror = () => finish('failed');
     a.src = assetUrl(path);
-    a.play().catch(() => finish('failed'));
+    a.play().catch((e: DOMException) => {
+      // iOS odmówił (brak dotyku) — następny dotyk ekranu odblokuje dźwięk ponownie.
+      if (e?.name === 'NotAllowedError') unlocked = false;
+      finish('failed');
+    });
   });
+}
+
+/**
+ * Raz na start apki: każdy dotyk ekranu (także przycisk głośnika), gdy dźwięk nie jest jeszcze
+ * odblokowany, odblokowuje go od razu — w tym samym geście. Dzięki temu pierwsze stuknięcie
+ * w głośnik na fiszce gra, zamiast milczeć (iOS wymaga dotyku przed pierwszym odtworzeniem).
+ */
+export function installAutoUnlock(onUnlock?: () => void) {
+  const handler = () => { if (unlocked) return; unlockAudio(); onUnlock?.(); };
+  document.addEventListener('pointerdown', handler, { capture: true, passive: true });
+  document.addEventListener('keydown', handler, { capture: true, passive: true });
 }
 
 export function stopAudio() { player?.pause(); finishCurrent?.('stopped'); }
