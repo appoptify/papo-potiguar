@@ -6,10 +6,10 @@ import { rm } from './course';
 
 export interface CheckResult { ok: boolean; heard: string; score: number; message: string; noStt?: boolean }
 
-export async function sayAndCheck(lang: SttLang, accepted: string[], opts: { threshold?: number; timeoutMs?: number; onInterim?: (t: string) => void; onReady?: () => void } = {}): Promise<CheckResult> {
+export async function sayAndCheck(lang: SttLang, accepted: string[], opts: { threshold?: number; timeoutMs?: number; onInterim?: (t: string) => void; onReady?: () => void; signal?: AbortSignal } = {}): Promise<CheckResult> {
   if (!sttSupported()) return { ok: false, heard: '', score: 0, message: rm('Brak rozpoznawania mowy w tej przeglądarce.', 'Este navegador não reconhece fala.'), noStt: true };
   const s = getSettings();
-  const r = await listen(lang, { timeoutMs: opts.timeoutMs ?? Math.max(4000, s.autoAnswerSec * 1000), extendMs: 9000, onInterim: opts.onInterim, onReady: opts.onReady });
+  const r = await listen(lang, { timeoutMs: opts.timeoutMs ?? Math.max(4000, s.autoAnswerSec * 1000), extendMs: 9000, onInterim: opts.onInterim, onReady: opts.onReady, signal: opts.signal });
   if (!r.text) return { ok: false, heard: '', score: 0, message: sttErrorText(r.error) || rm('Nic nie usłyszałem.', 'Não ouvi nada.') };
   const b = bestScore([r.text, ...r.alternatives], accepted);
   const thr = opts.threshold ?? s.threshold;

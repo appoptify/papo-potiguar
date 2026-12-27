@@ -426,3 +426,11 @@ body.route-auto { background: var(--bg); }
 .wl-more { width: 100%; margin-top: 16px; }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* Gry i dryl: pasek postępu, zablokowane odpowiedzi, przycisk Stop przebiegu lekcji */
+.g-bar { margin: 0 0 12px; }
+.options.answered .option:not(.right):not(.wrong) { opacity: .55; }
+.chip-word:disabled { cursor: default; opacity: .9; }
+.scr-placeholder { color: var(--muted); font-size: .9rem; padding: 0 6px; }
+.g-next { margin-top: 12px; width: 100%; }
+.run-btn.running { background: var(--bad, #b3261e); border-color: var(--bad, #b3261e); color: #fff; }
