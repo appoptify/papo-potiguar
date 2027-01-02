@@ -1,6 +1,6 @@
 /** Postępy: karty SRS, ustawienia, historia dni — w IndexedDB, z pamięcią podręczną. */
 import { getAll, putMany, kvGet, kvSet } from './db';
-import { newCardState, isMastered, rate, gradeFor } from './srs';
+import { newCardState, isMastered, rate, gradeFor, Rating } from './srs';
 import { ymd, DAY } from './dates';
 import { dayLoad, newAllowance, reviewCap } from './load';
 import { DEFAULT_SETTINGS, type CardState, type DayLog, type Dir, type DirSetting, type Settings, type Word } from './types';
@@ -104,8 +104,32 @@ export async function grade(wordId: string, dir: Dir, ok: boolean, now = Date.no
   const wasNew = c.reps === 0;
   const next = rate(c, gradeFor(ok), now);
   await saveCard(next);
+  // Pierwsza dobra odpowiedź w jednym kierunku: drugi kierunek tego słówka dopiero od jutra.
+  // Wcześniej trafiał do następnej sesji od razu — to samo słówko wracało zaraz „od drugiej strony”.
+  if (wasNew && ok) {
+    const other = card(wordId, dir === 'pl2pt' ? 'pt2pl' : 'pl2pt');
+    if (other && other.reps === 0 && other.due < now + DAY) await saveCard({ ...other, due: now + DAY });
+  }
   if (!wasNew) await logDay({ reviewCount: 1 });
   return next;
+}
+
+/**
+ * „Znam to” na karcie nowego słówka: oba kierunki od razu z długim odstępem (FSRS „Easy”, ~tydzień),
+ * bez nauki w tej sesji. Słówko nie zjada dziennego limitu nowych (refund — gdy już je dziś policzono).
+ */
+export async function markKnown(wordId: string, refund = false, now = Date.now()): Promise<void> {
+  const fresh = !isIntroduced(wordId);
+  const out: CardState[] = [];
+  (['pl2pt', 'pt2pl'] as Dir[]).forEach((d, i) => {
+    const c = card(wordId, d) ?? newCardState(wordId, d, now);
+    if (c.reps > 0) return;
+    // drugi kierunek o jeden dzień później, żeby oba nie wracały tego samego dnia
+    out.push(rate(c, Rating.Easy, now + i * DAY));
+  });
+  for (const c of out) need(cards).set(c.key, c);
+  if (out.length) await putMany('cards', out);
+  if (refund && !fresh && today().newCount > 0) await logDay({ newCount: -1 });
 }
 
 /** Tryb słuchania: tylko licznik „przesłuchane”, bez zmiany SRS. */
@@ -123,8 +147,8 @@ export function dueCards(dir: DirSetting = 'mixed', now = Date.now()): CardState
 }
 
 /** Wprowadzone, ale jeszcze nieprzećwiczone karty (np. drugi kierunek). */
-export function unpracticedCards(dir: DirSetting = 'mixed'): CardState[] {
-  return allCards().filter((c) => c.reps === 0 && matchDir(c, dir));
+export function unpracticedCards(dir: DirSetting = 'mixed', now = Date.now()): CardState[] {
+  return allCards().filter((c) => c.reps === 0 && c.due <= now && matchDir(c, dir));
 }
 
 /** Ile nowych wolno jeszcze wprowadzić dziś. */

@@ -15,6 +15,14 @@ describe('mini-gry', () => {
     expect(new Set(p.map((w) => w.id)).size).toBe(10);
     for (const id of intro) expect(p.some((w) => w.id === id)).toBe(true);
   });
+  it('pula: najpierw słówka najdawniej widziane w grach', () => {
+    const intro = new Set(W.slice(0, 40).map((w) => w.id));
+    const seen = new Map(W.slice(0, 28).map((w, i) => [w.id, 1000 + i] as [string, number]));
+    const p = gamePool(W, intro, 12, rng, seen);
+    // ostatnio grane (w0007–w0028) nie wracają; większość puli to nigdy niewidziane (w0029–w0040)
+    for (const w of W.slice(6, 28)) expect(p.some((x) => x.id === w.id)).toBe(false);
+    expect(p.filter((x) => W.slice(28, 40).some((w) => w.id === x.id)).length).toBeGreaterThanOrEqual(6);
+  });
   it('dopasuj pary: te same id po obu stronach', () => {
     const m = makeMatch(W.slice(0, 20), 6, rng);
     expect(m.left.map((x) => x.id).sort()).toEqual(m.right.map((x) => x.id).sort());

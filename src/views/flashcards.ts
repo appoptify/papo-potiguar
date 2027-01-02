@@ -50,6 +50,7 @@ export async function mountFlashcards(host: HTMLElement, opts: FlashOpts): Promi
   const reviews = opts.items ?? (opts.mode === 'new' ? [] : [...store.dueCards(dir), ...store.unpracticedCards(dir)].slice(0, opts.maxReviews ?? store.maxReviews()));
   const newIds = opts.items ? [] : store.nextNewWords(words, maxNew).map((w) => w.id);
   const q = new Queue(reviews.map((c) => ({ wordId: c.wordId, dir: c.dir })), newIds, dir);
+  const queuedNew = new Set(newIds);
 
   const C = course();
   let showExamples = s.showExamples;
@@ -87,7 +88,7 @@ export async function mountFlashcards(host: HTMLElement, opts: FlashOpts): Promi
 
   host.append(h('div', { class: 'fc-wrap' },
     h('div', { class: 'fc-top' }, counter, exToggle), bar, stage, heard, controls, hint,
-    touch ? null : h('p', { class: 'hint fc-keys' }, rm('Klawisze: spacja = obróć / dalej · → wiedziałem · ← nie wiedziałem · R = odtwórz · W = wolniej · M = mikrofon', 'Teclas: espaço = virar / próximo · → sabia · ← não sabia · R = ouvir · W = devagar · M = microfone'))));
+    touch ? null : h('p', { class: 'hint fc-keys' }, rm('Klawisze: spacja = obróć / dalej · → wiedziałem · ← nie wiedziałem · K = znam (nowe) · R = odtwórz · W = wolniej · M = mikrofon', 'Teclas: espaço = virar / próximo · → sabia · ← não sabia · K = já sei (novas) · R = ouvir · W = devagar · M = microfone'))));
 
   const updateTop = () => {
     counter.textContent = rm(`Powtórki: ${q.reviewRemaining} · Nowe: ${q.newRemaining}`, `Revisões: ${q.reviewRemaining} · Novas: ${q.newRemaining}`);
@@ -146,8 +147,10 @@ export async function mountFlashcards(host: HTMLElement, opts: FlashOpts): Promi
     clear(controls);
     const mic = sttSupported() ? micBtn : h('span');
     if (phase === 'intro') {
-      controls.append(btn('primary wide', rm('Dalej', 'Próximo'), () => introDone(), rm('Dalej →', 'Próximo →')));
-      hint.textContent = rm('Posłuchaj i powtórz na głos. Za chwilę to słówko wróci jako pytanie.', 'Ouça e repita em voz alta. Daqui a pouco essa palavra volta como pergunta.');
+      controls.append(
+        btn('', rm('Znam to słówko', 'Já conheço essa palavra'), () => known(), '✓ ', rm('Znam', 'Já sei')),
+        btn('primary', rm('Dalej', 'Próximo'), () => introDone(), rm('Ucz się →', 'Aprender →')));
+      hint.textContent = rm('Posłuchaj i powtórz na głos. „Ucz się” — wróci za chwilę jako pytanie. „Znam” — wróci dopiero za ok. tydzień.', 'Ouça e repita em voz alta. „Aprender” — volta daqui a pouco como pergunta. „Já sei” — só volta em mais ou menos uma semana.');
     } else if (phase === 'front') {
       controls.append(
         btn('coral', rm('Nie wiem', 'Não sei'), () => answer(false), '✗ ', rm('Nie wiem', 'Não sei')),
@@ -192,14 +195,37 @@ export async function mountFlashcards(host: HTMLElement, opts: FlashOpts): Promi
     if (alive && my === turn) await sayT(w.ex_t, w.ex_audio);
   }
 
-  function flip() {
-    if (!current || phase !== 'front') return;
+  /** Czyta odpowiedź z odwrotu: słówko w języku nauki (nagranie) albo znaczenie w języku ucznia. */
+  async function playAnswer(w: Word, dir: Dir, withEx: boolean, my = turn) {
+    if (dir === 'pl2pt') return playWord(w, withEx, my);
+    stopAudio();
+    await sayN(w.n);
+    if (alive && my === turn) await sayEn(w.en);
+  }
+
+  /** Obraca kartę; zwraca obietnicę końca czytania odpowiedzi. */
+  function flip(): Promise<void> {
+    if (!current || phase !== 'front') return Promise.resolve();
     phase = 'back';
     stage.querySelector('.flashcard')?.classList.add('flipped');
     renderControls();
-    const w = current.word, my = turn;
-    if (current.item.dir === 'pl2pt') playWord(w, true, my);
-    else { stopAudio(); sayN(w.n).then(() => { if (alive && my === turn) sayEn(w.en); }); }
+    return playAnswer(current.word, current.item.dir, true, turn);
+  }
+
+  /** „Znam to” na nowym słówku: bez pytań w tej sesji, w zamian kolejne nowe słówko. */
+  async function known() {
+    if (!current || phase !== 'intro' || busy) return;
+    busy = true;
+    const w = current.word;
+    try {
+      await store.markKnown(w.id, true).catch(() => { /* */ });
+      if (!opts.items && opts.mode !== 'review' && store.newLeftToday() > q.newRemaining) {
+        const more = words.find((x) => !store.isIntroduced(x.id) && !queuedNew.has(x.id));
+        if (more) { queuedNew.add(more.id); q.addNew(more.id, dir); }
+      }
+      steps++;
+    } finally { busy = false; }
+    next();
   }
 
   function introDone() {
@@ -218,19 +244,24 @@ export async function mountFlashcards(host: HTMLElement, opts: FlashOpts): Promi
     const my = turn;
     const card = stage.querySelector('.flashcard') as HTMLElement | null;
     try {
+      if (!ok && phase === 'front') {
+        // „Nie wiem” przed obróceniem: pokaż i przeczytaj odpowiedź od razu — jeszcze w geście
+        // stuknięcia (wcześniej czytanie ruszało dopiero po zapisie oceny i na iOS milczało,
+        // a przy kierunku „co to znaczy?” odpowiedź w ogóle nie była czytana).
+        phase = 'shown';
+        card?.classList.add('flipped');
+        renderControls();
+        playAnswer(word, item.dir, false, my);
+        const c = await store.grade(word.id, item.dir, false).catch(() => null);
+        q.rated(item, c ? c.due : Date.now());
+        reviewed++; steps++;
+        if (my === turn) updateTop();
+        return;
+      }
       const c = await store.grade(word.id, item.dir, ok).catch(() => null);
       q.rated(item, c ? c.due : Date.now());
       reviewed++; steps++;
       if (my !== turn) return;
-      if (!ok && phase === 'front') {
-        // „Nie wiem” przed obróceniem: pokaż odpowiedź i poczekaj na „Dalej”.
-        phase = 'shown';
-        card?.classList.add('flipped');
-        renderControls(); updateTop();
-        playSound('err');
-        if (item.dir === 'pl2pt') await playWord(word, false, my);
-        return;
-      }
       card?.classList.add(ok ? 'out-right' : 'out-left');
       playSound(ok ? 'ok' : 'err');
       await sleep(240);
@@ -268,8 +299,13 @@ export async function mountFlashcards(host: HTMLElement, opts: FlashOpts): Promi
     const ok = b.score >= s.threshold;
     clear(heard);
     heard.append(h('span', { class: ok ? 'ok' : 'bad' }, `${ok ? rm('✓ Dobrze!', '✓ Isso!') : rm('✗ Usłyszałem:', '✗ Ouvi:')} „${r.text}” (${Math.round(b.score * 100)}%)`));
-    if (phase === 'front') flip();
-    if (ok) { await sleep(1200); if (alive && my === turn && phase === 'back') answer(true); }
+    // Po mikrofonie iOS potrzebuje chwili, zanim dźwięk znów gra głośno (przełącza tryb audio).
+    await sleep(300);
+    if (!alive || my !== turn) return;
+    const reading = phase === 'front' ? flip() : Promise.resolve();
+    // Dobra odpowiedź: dalej dopiero po przeczytaniu odpowiedzi (najwyżej ~7 s). Wcześniej karta
+    // przeskakiwała po 1,2 s i ucinała nagranie — odpowiedzi prawie nie było słychać.
+    if (ok) { await Promise.race([reading, sleep(7000)]); await sleep(500); if (alive && my === turn && phase === 'back') answer(true); }
   }
 
   function attachSwipe(card: HTMLElement) {
@@ -322,6 +358,7 @@ export async function mountFlashcards(host: HTMLElement, opts: FlashOpts): Promi
     else if (k === 'r') sayT(current.word.t, current.word.audio);
     else if (k === 'w') sayTSlow(current.word.t, current.word.slow_audio);
     else if (k === 'm') sayIt();
+    else if (k === 'k' && phase === 'intro') known();
   }
   window.addEventListener('keydown', onKey);
 

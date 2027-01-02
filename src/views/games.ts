@@ -29,7 +29,14 @@ export async function mountGame(host: HTMLElement, type: GameType, onDone?: () =
   let alive = true;
   const C = course();
   let practiced = new Set<string>();
-  let pool = gamePool(all, introduced, 12);
+  // Kiedy słówko ostatnio było w grze — następne gry biorą najpierw te dawno niewidziane.
+  const seenKey = `papo.gameSeen.${C.id}`;
+  const seen = new Map<string, number>(Object.entries((() => { try { return JSON.parse(localStorage.getItem(seenKey) || '{}'); } catch { return {}; } })()));
+  const mark = (id: string) => {
+    practiced.add(id); seen.set(id, Date.now());
+    try { localStorage.setItem(seenKey, JSON.stringify(Object.fromEntries(seen))); } catch { /* pełna pamięć — trudno */ }
+  };
+  let pool = gamePool(all, introduced, 12, Math.random, seen);
   const area = h('div', { class: 'game' });
   host.append(area);
   unlockAudio(); unlockSpeech();
@@ -63,7 +70,7 @@ export async function mountGame(host: HTMLElement, type: GameType, onDone?: () =
         onDone ? null : h('a', { class: 'btn', href: '#/gry' }, rm('Inna gra', 'Outro jogo')))));
   }
   /** Nowa runda w tym samym ekranie — dzięki temu wyjście z gry nadal ją sprząta. */
-  function again() { practiced = new Set(); pool = gamePool(all, introduced, 12); run(); }
+  function again() { practiced = new Set(); pool = gamePool(all, introduced, 12, Math.random, seen); run(); }
 
   // --- Dopasuj pary ---
   function runPairs() {
@@ -86,7 +93,7 @@ export async function mountGame(host: HTMLElement, type: GameType, onDone?: () =
         }
         const other = selected; selected = null; other.classList.remove('sel');
         if (other.dataset.id === it.id) {
-          [b, other].forEach((x) => x.classList.add('done')); practiced.add(it.id);
+          [b, other].forEach((x) => x.classList.add('done')); mark(it.id);
           matched++;
           (bar.firstChild as HTMLElement).style.width = `${Math.round((matched / m.left.length) * 100)}%`;
           // Para trafiona: słówko jeszcze raz (utrwalenie) zamiast samego „ding”.
@@ -125,7 +132,7 @@ export async function mountGame(host: HTMLElement, type: GameType, onDone?: () =
           if (!ok) opts.querySelectorAll('.option').forEach((x, k) => { if (q.options[k].id === q.answerId) x.classList.add('right'); });
           opts.classList.add('answered');
           word.textContent = q.word.t + ' — „' + q.word.pron + '”'; word.classList.add('shown');
-          practiced.add(q.word.id);
+          mark(q.word.id);
           card.append(nextBtn(() => { i++; show(); }));
         };
         return b;
@@ -161,7 +168,7 @@ export async function mountGame(host: HTMLElement, type: GameType, onDone?: () =
           if (!ok) opts.querySelectorAll('.option').forEach((x) => { if (same(x.textContent || '')) x.classList.add('right'); });
           opts.classList.add('answered');
           gap.textContent = c.gap; gap.classList.add('filled');
-          practiced.add(c.word.id);
+          mark(c.word.id);
           sleep(350).then(() => { if (live(my)) sayT(c.word.ex_t, c.word.ex_audio); }); // po „ding”, nie zamiast
           card.append(h('div', { class: 'row-btns' },
             h('button', { class: 'btn', onclick: () => sayT(c.word.ex_t, c.word.ex_audio) }, icon('speaker'), rm(' Zdanie', ' Frase')),
@@ -200,7 +207,7 @@ export async function mountGame(host: HTMLElement, type: GameType, onDone?: () =
         playSound(ok ? 'ok' : 'err');
         result.textContent = ok ? '✓ ' + pick(C.content.praise) : rm('✗ Poprawnie: ', '✗ O certo é: ') + s.word.ex_t;
         result.className = 'drill-result ' + (ok ? 'ok' : 'bad');
-        practiced.add(s.word.id);
+        mark(s.word.id);
         render();
         sleep(350).then(() => { if (live(my)) sayT(s.word.ex_t, s.word.ex_audio); });
         actions.replaceChildren(
@@ -243,7 +250,7 @@ export async function mountGame(host: HTMLElement, type: GameType, onDone?: () =
         done = true;
         const ok = yes === t.isTrue;
         feedback(ok);
-        practiced.add(t.w.id);
+        mark(t.w.id);
         card.classList.add('tf-done', ok ? 'right' : 'wrong');
         info.textContent = (ok ? '✓ ' : '✗ ') + `${t.w.t} = ${t.w.n}`;
         await sleep(300);
@@ -281,7 +288,7 @@ export async function mountGame(host: HTMLElement, type: GameType, onDone?: () =
       const reveal = (ok: boolean | null) => {
         checked = true; input.readOnly = true;
         if (ok !== null) playSound(ok ? 'ok' : 'err');
-        practiced.add(w.id);
+        mark(w.id);
         result.className = 'drill-result ' + (ok ? 'ok' : 'bad');
         result.textContent = (ok ? '✓ ' : ok === null ? '' : '✗ ') + `${w.t} — ${w.n}`;
         actions.replaceChildren(nextBtn(() => { i++; show(); }));

@@ -232,7 +232,7 @@ const auto: View = async (root, params) => {
       if (listenOnly) await store.markHeard(w.id, dir);
       else {
         await store.grade(w.id, dir, res.ok);
-        if (res.ok) okCount++; else { badCount++; plan.failed(item, Date.now()); }
+        if (res.ok) { okCount++; plan.passed(item); } else { badCount++; plan.failed(item, Date.now()); }
       }
     }
 

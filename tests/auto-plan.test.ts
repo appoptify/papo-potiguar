@@ -77,4 +77,14 @@ describe('komendy głosowe', () => {
     expect(detectCommand(['dalej'])).toBeNull();
     expect(detectCommand(['eu não sei onde fica a praia'])).toBeNull();
   });
+  it('dobra odpowiedź na pierwsze pytanie — bez pytania po 2 min, zostaje po 10 min', () => {
+    const p = new AutoPlan({ reviews: [], newIds: ['n1'], drills: [], dir: 'pl2pt', hard: () => [] });
+    const intro = p.next(0)!; expect(intro.type).toBe('intro');
+    p.introduced('n1', 0);
+    const t0 = p.next(30_000)!; expect(t0.type === 'test' && t0.step).toBe(0);
+    p.passed(t0);
+    const rest: number[] = [];
+    for (let it = p.next(10 * 60_000); it; it = p.next(10 * 60_000)) if (it.type === 'test') rest.push(it.step);
+    expect(rest).toEqual([2]);
+  });
 });

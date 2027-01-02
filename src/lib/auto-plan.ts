@@ -93,6 +93,15 @@ export class AutoPlan {
     });
   }
 
+  /**
+   * Dobra odpowiedź na pierwsze pytanie o nowe słówko (po ~30 s): pytanie po ~2 min odpada,
+   * zostaje tylko to po ~10 min. Znane słówka nie wracają trzy razy w jednej sesji.
+   */
+  passed(item: AutoItem) {
+    if (item.type !== 'test' || item.step !== 0) return;
+    this.scheduled = this.scheduled.filter((s) => !(s.item.type === 'test' && s.item.wordId === item.wordId && s.item.step === 1));
+  }
+
   /** Po błędzie — dodatkowy powrót po minucie (raz na słówko i krok). */
   failed(item: AutoItem, now: number) {
     if (item.type === 'test' || item.type === 'review' || item.type === 'hard') {

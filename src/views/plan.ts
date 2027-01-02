@@ -5,7 +5,7 @@ import type { View } from '../router';
 import { topbar } from './ui';
 import * as store from '../lib/store';
 import { kvGet, kvSet } from '../lib/db';
-import { ymd } from '../lib/dates';
+import { ymd, DAY } from '../lib/dates';
 import { loadWords, loadLessons, loadChallenges, wordById } from '../lib/data';
 import { nextLesson, lastCompleted, progressRank } from '../lib/lessons';
 import { mountFlashcards } from './flashcards';
@@ -39,7 +39,21 @@ const plan: View = async (root) => {
   const flash = (opts: Parameters<typeof mountFlashcards>[1]) => (host: HTMLElement, finish: () => void) =>
     mountFlashcards(host, { ...opts, embedded: true, onDone: () => finish() });
 
-  const warmupItems = () => store.allCards().filter((c) => c.reps > 0 && c.dir === 'pl2pt').sort((a, b) => b.stability - a.stability).slice(0, 5).map((c) => ({ wordId: c.wordId, dir: c.dir }));
+  // Rozgrzewka: 5 łatwych słówek, ale za każdym razem innych. Wcześniej brała 5 najmocniejszych —
+  // czyli codziennie te same — i potrafiła dublować powtórki należne z następnego etapu.
+  const warmupItems = (() => {
+    let picked: { wordId: string; dir: 'pl2pt' }[] | null = null;
+    return () => {
+      if (picked) return picked;
+      const now = Date.now();
+      const easy = store.allCards()
+        .filter((c) => c.reps > 0 && c.state === 2 && c.dir === 'pl2pt' && c.due > now + DAY && now - (c.last_review ?? 0) > 2 * DAY)
+        .sort((a, b) => b.stability - a.stability).slice(0, 40);
+      for (let i = easy.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [easy[i], easy[j]] = [easy[j], easy[i]]; }
+      picked = easy.slice(0, 5).map((c) => ({ wordId: c.wordId, dir: 'pl2pt' as const }));
+      return picked;
+    };
+  })();
   const reviewItems = () => { const d = [...store.dueCards('mixed'), ...store.unpracticedCards('mixed')].slice(0, store.maxReviews()); return [...d.filter((c) => c.dir === 'pl2pt'), ...d.filter((c) => c.dir === 'pt2pl')].map((c) => ({ wordId: c.wordId, dir: c.dir })); };
 
   const steps: Step[] = [];

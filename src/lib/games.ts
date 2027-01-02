@@ -13,11 +13,24 @@ export const shuffle = <T>(a: T[], rng: Rng = Math.random): T[] => {
 };
 
 /** Pula słówek do gier: najpierw poznane (najświeższe), dopełnione najczęstszymi. */
-export function gamePool(words: Word[], introduced: Set<string>, n: number, rng: Rng = Math.random): Word[] {
-  const known = words.filter((w) => introduced.has(w.id));
-  const recent = shuffle(known.slice(-60), rng);
-  const out = recent.slice(0, n);
-  for (const w of words) { if (out.length >= n) break; if (!out.includes(w)) out.push(w); }
+/**
+ * Pula słówek do gry. Najpierw poznane, które najdawniej były w grach (albo nigdy) — żeby kolejne
+ * gry nie kręciły się wokół tych samych 12 słówek; dopełnienie kolejnymi słówkami wg częstości.
+ * lastSeen: id słówka → kiedy ostatnio było w grze (ms).
+ */
+export function gamePool(words: Word[], introduced: Set<string>, n: number, rng: Rng = Math.random, lastSeen: Map<string, number> = new Map()): Word[] {
+  const known = shuffle(words.filter((w) => introduced.has(w.id)), rng)
+    .sort((a, b) => (lastSeen.get(a.id) ?? 0) - (lastSeen.get(b.id) ?? 0));
+  // Z najdawniej widzianych bierzemy trochę szerszą grupę i losujemy — kolejność nie jest sztywna.
+  const out = shuffle(known.slice(0, Math.max(n, Math.ceil(n * 1.5))), rng).slice(0, n);
+  if (out.length < n) {
+    // Dopełnienie: z najczęstszych jeszcze niepoznanych (okno ~3× potrzeba), też najpierw dawno niewidziane.
+    const need = n - out.length;
+    const fill = shuffle(words.filter((w) => !introduced.has(w.id)).slice(0, need * 3), rng)
+      .sort((a, b) => (lastSeen.get(a.id) ?? 0) - (lastSeen.get(b.id) ?? 0));
+    out.push(...fill.slice(0, need));
+    for (const w of words) { if (out.length >= n) break; if (!out.includes(w)) out.push(w); }
+  }
   return shuffle(out, rng);
 }
 

@@ -35,6 +35,11 @@ export class Queue {
     return this.later.shift() ?? null;
   }
 
+  /** Dokłada kolejne nowe słówko na koniec sesji (np. w miejsce tego, które okazało się znane). */
+  addNew(wordId: string, dir: DirSetting) {
+    this.main.push({ wordId, dir: this.pickDir(dir), intro: true, dueAt: 0, kind: 'new' });
+  }
+
   /** Po pokazaniu nowego słówka (poznaj) — wraca jako pytanie po ~30 s. */
   introduced(item: QItem, now = Date.now()) {
     this.later.push({ ...item, intro: false, dueAt: now + INTRO_GAP_MS, kind: 'again' });
